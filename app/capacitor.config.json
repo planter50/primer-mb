@@ -1,0 +1,10 @@
+{
+  "appId": "io.github.planter50.primermb",
+  "appName": "Primer",
+  "webDir": "www",
+  "backgroundColor": "#0e3a32",
+  "plugins": {
+    "SystemBars": { "insetsHandling": "css", "style": "DARK", "initialViewportFitValueHint": "cover" },
+    "LocalNotifications": { "smallIcon": "ic_stat_primer", "iconColor": "#0b6b57" }
+  }
+}
