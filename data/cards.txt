@@ -1,0 +1,252 @@
+nucleic | A260 factor for double-stranded DNA | 50 ug/mL
+nucleic | Hydrogen bonds in an A-T pair | 2
+nucleic | Hydrogen bonds in a G-C pair | 3
+nucleic | Purines | Adenine and guanine (two rings)
+nucleic | Pyrimidines | Cytosine, uracil, thymine (one ring)
+nucleic | Bond that joins nucleotides in a strand | Phosphodiester, from 3' OH to 5' phosphate
+nucleic | Base pairs per turn in B-DNA | About 10.5
+nucleic | Why alkali destroys RNA | The 2' OH attacks the backbone
+chrom | Size of the haploid human genome | About 3.1 to 3.2 billion base pairs
+chrom | DNA in one diploid human cell | About 6.6 pg
+chrom | Haploid genome copies in 1 ng of human DNA | About 300
+chrom | DNA around one nucleosome | About 147 base pairs
+chrom | Human telomere repeat | TTAGGG
+chrom | Size of the mitochondrial genome | 16,569 base pairs
+chrom | Acrocentric chromosomes | 13, 14, 15, 21 and 22
+repl | Proofreading activity | 3' to 5' exonuclease
+repl | Activity that cuts a TaqMan probe | 5' to 3' exonuclease
+repl | Repair of ultraviolet damage | Nucleotide excision repair
+repl | Repair lost in Lynch syndrome | Mismatch repair
+repl | Repair that uses BRCA1 and BRCA2 | Homologous recombination
+trans | Makes messenger RNA | RNA polymerase II
+trans | Makes most ribosomal RNA | RNA polymerase I
+trans | Makes transfer RNA | RNA polymerase III
+trans | Sequence at the ends of an intron | GT at the start, AG at the end
+trans | Drug that blocks bacterial RNA polymerase | Rifampin
+trans | Two bands of intact total RNA | 28S and 18S, about 2 to 1
+protein | Stop codons | UAA, UAG, UGA
+protein | Start codon | AUG, methionine
+protein | Bacterial ribosome | 70S (50S and 30S)
+protein | Human ribosome | 80S (60S and 40S)
+protein | Bacterial ribosome binding site | Shine-Dalgarno sequence
+mut | Transition | Purine to purine, or pyrimidine to pyrimidine
+mut | Transversion | Purine to pyrimidine, or the reverse
+mut | c. in HGVS | Coding DNA, position 1 is the A of ATG
+mut | p. in HGVS | Protein
+mut | c.88+2T>G | In the intron, 2 bases after coding base 88
+mut | Certainty behind "likely pathogenic" | Greater than 90%
+mut | Five classes of inherited variants | Pathogenic, likely pathogenic, uncertain, likely benign, benign
+genetics | Hardy-Weinberg carriers | 2pq
+genetics | Risk to a child of two recessive carriers | 25%
+genetics | Carrier risk for the healthy sibling of an affected child | 2 in 3
+genetics | Proof against X-linked inheritance | Father-to-son transmission
+genetics | Penetrance | Share of people with the genotype who show the condition
+microbe | mecA | Methicillin resistance, PBP2a
+microbe | vanA | Vancomycin resistance
+microbe | blaKPC, NDM, VIM, IMP, OXA-48 | Carbapenem resistance
+microbe | rpoB | Rifampin resistance
+microbe | katG and inhA | Isoniazid resistance
+microbe | Gene for naming bacteria | 16S rRNA
+microbe | Region for naming molds | ITS
+microbe | Transformation, transduction, conjugation | Free DNA, phage, direct contact
+enzymes | HpaII and MspI | Both cut CCGG. HpaII is blocked by CpG methylation
+enzymes | Average distance between 6-base cutter sites | 4,096 bases
+enzymes | Star activity | Cutting at wrong sites from too much glycerol or enzyme
+enzymes | What UNG needs to work | Old amplicons made with dUTP
+enzymes | ExoSAP | Removes primers and dNTPs after PCR
+enzymes | Tth polymerase with manganese | Works as a reverse transcriptase
+design | Wallace rule | Tm = 2 x (A + T) + 4 x (G + C)
+design | Primer length | 18 to 25 bases
+design | Primer GC content | 40 to 60%
+design | Starting annealing temperature | About 5 C below the lower primer Tm
+design | TaqMan probe Tm | 8 to 10 C above the primers
+design | Most important end of a primer | The 3' end
+extract | DNA in silica extraction | Binds in high salt, comes off in low salt
+extract | Phenol at pH 8 | DNA and RNA stay in the aqueous layer
+extract | Acid phenol | RNA stays in the aqueous layer, DNA leaves
+extract | What proteinase K does | Digests proteins, including nucleases
+extract | Never mix with guanidinium salts | Bleach
+extract | Source of DNA in blood | White cells
+quant | A260 factor for RNA | 40 ug/mL
+quant | A260 factor for single-stranded DNA | About 33 ug/mL
+quant | A260/A280 of pure DNA and RNA | 1.8 and 2.0
+quant | Low A260/A280 | Protein
+quant | Low A260/A230 | Guanidine, phenol, carbohydrate
+quant | Best RNA measure for fixed tissue | DV200
+quant | RIN scale | 1 is degraded, 10 is intact
+gel | DNA runs toward | The positive electrode (anode)
+gel | Fastest plasmid form | Supercoiled
+gel | Method for fragments over 50 kb | Pulsed-field gel electrophoresis
+gel | Stutter | A peak one repeat shorter, from polymerase slippage
+gel | Pull-up | A false peak at the same size in another color
+hyb | High stringency | High temperature, low salt
+hyb | SNoW DRoP | Southern DNA, Northern RNA, Western protein
+hyb | Break-apart FISH, abnormal | One fused, one red and one green signal
+hyb | Dual-fusion FISH, abnormal | One red, one green, two fusions
+hyb | Hybrid capture detects | RNA-DNA hybrids
+manip | Bisulfite changes | Unmethylated C to U, read as T
+manip | Methylated C after bisulfite | Stays C
+manip | Lookalike of a heterozygote in RFLP | Partial digestion
+manip | Label for the 5' end | T4 polynucleotide kinase
+manip | Biotin partner | Streptavidin
+other | Array CGH, one copy lost | Log2 ratio of -1
+other | Array CGH, one copy gained | Log2 ratio of +0.58
+other | Missed by a chromosomal microarray | Balanced rearrangements
+other | MALDI-TOF identifies by | Ribosomal protein masses
+pcr | Copies after n cycles | Start x 2^n
+pcr | Usual magnesium in PCR | 1.5 to 2.5 mM
+pcr | Too much magnesium | Nonspecific products
+pcr | Extension speed of Taq | About 1,000 bases a minute at 72 C
+pcr | Failed internal control with a negative target | Invalid, repeat
+qpcr | Slope for 100% efficiency | -3.32
+qpcr | Efficiency formula | 10^(-1/slope) - 1
+qpcr | Tenfold more target | Ct about 3.3 cycles lower
+qpcr | Fold change formula | 2 to the power of minus delta delta Ct
+qpcr | Accepted slopes | -3.6 to -3.1
+qpcr | Passive reference dye | ROX
+pcrvar | Primer for degraded RNA | Random hexamers
+pcrvar | MLPA ratio of 0.5 | One copy deleted
+pcrvar | Main danger of nested PCR | Contamination when the tube is opened
+pcrvar | No-RT control | Shows signal from contaminating DNA
+digital | Copies per droplet | -ln(share of negative droplets)
+digital | All droplets positive | Saturated, so dilute
+iso | TMA enzymes | Reverse transcriptase and T7 RNA polymerase
+iso | LAMP | 4 to 6 primers, Bst polymerase, 60 to 65 C
+iso | Signal amplification methods | Branched DNA and hybrid capture
+iso | Label in hybridization protection | Acridinium ester
+sanger | What a ddNTP lacks | The 3' OH
+sanger | Sanger detection limit | About 15 to 20%
+sanger | Pyrosequencing enzymes in order | Polymerase, sulfurylase, luciferase, apyrase
+sanger | Double peaks from one point onward | Heterozygous insertion or deletion
+ngs | VAF of a germline heterozygote | About 50%
+ngs | Ion Torrent detects | Hydrogen ions
+ngs | Nanopore detects | Changes in current
+ngs | UMI | Tag on each original molecule, removes duplicates and errors
+ngs | Best for unknown fusions | RNA sequencing
+bioinf | FASTQ | Reads with quality scores
+bioinf | BAM | Aligned reads
+bioinf | VCF | Variants
+bioinf | Q30 | 1 error in 1,000
+bioinf | gnomAD | How common a variant is in the population
+bioinf | COSMIC | Somatic variants in cancer
+contam | Work direction | Clean to dirty: reagents, specimens, amplification, detection
+contam | Pressure in the reagent room | Positive
+contam | Pressure in the amplicon room | Negative
+contam | Destroys DNA on a bench | Fresh 10% bleach
+contam | Three kinds of contamination | Biological, amplified and non-amplified nucleic acid
+specimen | Best tube for molecular tests | EDTA, lavender top
+specimen | Tube that inhibits PCR | Heparin, green top
+specimen | Label for patient samples in transit | UN3373, Category B
+specimen | Storage of extracted RNA | -70 C or colder
+specimen | Fixative for molecular work | 10% neutral buffered formalin
+math | Dilution formula | C1 x V1 = C2 x V2
+math | Grams for a solution | M x liters x molecular weight
+math | Oligo stock at 100 uM | Add nmol x 10 in uL
+math | Extra volume in a master mix | About 10%
+math | 1% solution | 1 g in 100 mL
+valid | Sensitivity | TP / (TP + FN)
+valid | Specificity | TN / (TN + FP)
+valid | PPV | TP / (TP + FP)
+valid | NPV | TN / (TN + FN)
+valid | Verification covers | Accuracy, precision, reportable range, reference interval
+valid | Extra studies for a modified test | Analytical sensitivity and specificity
+valid | Limit of detection | Lowest amount found in 95% of replicates
+qc | 1-3s | One control beyond 3 SD. Reject
+qc | 2-2s | Two in a row beyond 2 SD, same side. Systematic error
+qc | R-4s | Two controls more than 4 SD apart. Random error
+qc | CV | SD / mean x 100
+qc | Calibration verification | At least every 6 months
+qc | Proficiency testing rule | Treat like patient samples, never share or refer
+trouble | One sample inhibited | Dilute, clean up or add BSA
+trouble | Heterozygote typed as homozygous | Allele dropout
+trouble | No size standard in one capillary | Injection failure
+regs | Runs CLIA | CMS
+regs | Decides test complexity | FDA
+regs | Complexity of a laboratory-developed test | High
+regs | Competency checks | Twice in the first year, then yearly
+regs | Test records kept | 2 years
+regs | Pathology reports kept | 10 years
+regs | GINA covers | Health insurance and employment, not life insurance
+safety | Phenol and chloroform | Chemical fume hood
+safety | Aerosols from patient samples | Class II biosafety cabinet
+safety | Eye splash | Rinse for 15 minutes
+safety | Acid and water | Add acid to water
+safety | RACE | Rescue, alarm, confine, extinguish
+bact | MRSA assay target | SCCmec and orfX junction
+bact | C. difficile toxin B gene | tcdB
+bact | Epidemic C. difficile strain | Ribotype 027 (NAP1, BI)
+bact | MLST compares | About 7 housekeeping genes
+resp | Target for all influenza A | Matrix gene
+resp | Pertussis target | IS481
+resp | HSV encephalitis | PCR of spinal fluid
+sti | HPV E6 | Breaks down p53
+sti | HPV E7 | Blocks RB
+sti | HPV types in most cervical cancers | 16 and 18
+sti | Wait before a NAAT test of cure | About 4 weeks
+viral | Real change in HIV load | More than 0.5 log
+viral | Order of HIV markers | RNA, p24 antigen, antibody
+viral | HIV gene for resistance testing | pol
+viral | Hepatitis C cure | No RNA 12 weeks after treatment
+viral | CMV resistance gene | UL97
+heme | Philadelphia chromosome | t(9;22), BCR::ABL1
+heme | p210 and p190 | CML, and Ph-positive ALL
+heme | MR3 | 0.1% or less on the International Scale
+heme | t(15;17) | PML::RARA, acute promyelocytic leukemia
+heme | JAK2 V617F | Polycythemia vera, about 95%
+heme | KIT D816V | Systemic mastocytosis
+heme | T315I | Resistance to most ABL1 inhibitors
+lymph | t(14;18) | BCL2, follicular lymphoma
+lymph | t(11;14) | Cyclin D1, mantle cell lymphoma
+lymph | t(8;14) | MYC, Burkitt lymphoma
+lymph | MYD88 L265P | Waldenstrom macroglobulinemia
+lymph | Clonal pattern | One or two sharp peaks that repeat
+solid | HER2 positive by FISH | Ratio 2.0 or more and 4 or more copies
+solid | KRAS mutation in colon cancer | No benefit from cetuximab or panitumumab
+solid | EGFR T790M | Resistance to early EGFR drugs
+solid | EWSR1::FLI1 | Ewing sarcoma, t(11;22)
+solid | SS18::SSX | Synovial sarcoma, t(X;18)
+solid | IDH1 mutation with 1p/19q loss | Oligodendroglioma
+hered | Lynch genes | MLH1, MSH2, MSH6, PMS2 (and EPCAM)
+hered | MLH1 pairs with | PMS2
+hered | MSH2 pairs with | MSH6
+hered | MSI-high | 2 or more of 5 markers unstable
+hered | Li-Fraumeni | TP53
+hered | Familial adenomatous polyposis | APC
+recess | F508del | c.1521_1523del, loss of phenylalanine
+recess | CF screening set since 2023 | At least 100 variants
+recess | R117H needs | Reflex to poly-T (5T, 7T, 9T)
+recess | HFE C282Y | c.845G>A, hemochromatosis
+recess | Gaucher enzyme | Glucocerebrosidase, GBA1
+hemo | Hemoglobin S | GAG to GTG, glutamate to valine
+hemo | Hemoglobin C | GAG to AAG, glutamate to lysine
+hemo | MstII and HbS | The sickle change destroys the site
+hemo | Three alpha genes lost | HbH disease
+hemo | Four alpha genes lost | Hb Bart, hydrops fetalis
+coag | Factor V Leiden | c.1601G>A, R506Q, APC resistance
+coag | Prothrombin variant | G20210A in the 3' UTR, more protein
+repeat | Fragile X | CGG, FMR1, 5' UTR
+repeat | Fragile X full mutation | Over 200 repeats, methylated
+repeat | Huntington | CAG, HTT. 40 or more is full penetrance
+repeat | Myotonic dystrophy 1 | CTG, DMPK, 3' UTR
+repeat | Friedreich ataxia | GAA, FXN, recessive
+imprint | Prader-Willi | Paternal copy of 15q11-q13 missing
+imprint | Angelman | Maternal copy missing, UBE3A
+imprint | First test for Prader-Willi | DNA methylation analysis
+imprint | Becker | In-frame DMD deletion
+imprint | SMA | No SMN1 exon 7. SMN2 copies modify it
+ident | CODIS core loci | 20
+ident | Paternity index for one needed copy | 0.5 / p
+ident | Probability of paternity | CPI / (CPI + 1)
+ident | Marker for the maternal line | Mitochondrial DNA
+engraft | Percent donor | Donor / (donor + recipient) x 100
+engraft | HLA genes | Chromosome 6p21
+engraft | Two siblings with the same HLA | 25%
+engraft | HLA-B27 | Ankylosing spondylitis
+pgx | Clopidogrel | CYP2C19, a prodrug
+pgx | Warfarin | CYP2C9 and VKORC1
+pgx | Codeine | CYP2D6, a prodrug
+pgx | Carbamazepine | HLA-B*15:02 and HLA-A*31:01
+pgx | Abacavir | HLA-B*57:01
+pgx | Fluorouracil | DPYD
+pgx | Irinotecan | UGT1A1*28, seven TA repeats
+pgx | Mercaptopurine | TPMT and NUDT15

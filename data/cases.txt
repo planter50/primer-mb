@@ -1,0 +1,422 @@
+# ntc | The water that turned positive | contam | easy
+> It is Tuesday morning. You are reviewing a chlamydia real-time PCR run of 40 patients before the results are released.
+## Positive Ct 25.1 | Negative none | Water Ct 33.4 | Run in-house PCR
+Six patients are positive, with Ct values from 19 to 35. The no-template control has a clear S-shaped curve at Ct 33.4. What do you do first?
++ Hold every result from this run :: The water control should show nothing. Any positive could be false until you find the cause.
+~ Repeat only the six positive samples :: Repeating is part of the answer, but the reagents may be contaminated, so the whole run is in doubt.
+- Release the negatives and hold the positives :: A run with a failed control is not acceptable for any patient.
+- Subtract the water signal from each sample :: Contamination is random from well to well. It cannot be subtracted.
+## Positive Ct 25.0 | Water Ct 33.9 | Retest none | Reagents lot A and B
+You test the same master mix aliquot again and get the same curve in water. A fresh aliquot from the same lot gives a clean water control. What does this tell you?
++ The opened aliquot was contaminated :: The lot is fine. The problem started when that aliquot was handled in your lab.
+~ The new lot must be sent back to the maker :: The fresh aliquot from the same lot is clean, so the maker is not the source.
+- The primers form dimers in every reaction :: Dimers would show up with the fresh aliquot as well, and a probe would not detect them.
+- The instrument has a bad optical filter :: A faulty filter would affect all wells and not one aliquot.
+## Wipes pending | Aliquot discarded | Room reagents
+You throw out the aliquot. What should you do about the lab itself?
++ Clean with 10% bleach and run wipe tests :: Bleach destroys amplicons, and wipe tests show whether any are left.
+~ Clean with 70% ethanol and carry on :: Ethanol disinfects, but amplicons survive it.
+- Leave the ultraviolet lamp on for one hour :: Ultraviolet light is weak against short, dry amplicons. It can help, but not alone.
+- Move the thermal cycler into the reagent room :: That would bring amplicons to the cleanest place in the lab.
+## Wipes positive | Site P20 pipette | Room reagents
+The wipe from a P20 pipette in the reagent room is positive. A new employee says that he borrowed it for the detection room last week. What is the fix?
++ Replace the pipette and retrain on one-way work :: Each area needs its own tools. The cause was a habit, so the fix has to include training.
+~ Wash the pipette with bleach and put it back :: Cleaning may work, but it does nothing to stop the next time.
+- Ask the employee to wear two pairs of gloves :: Gloves do not clean a pipette that has been in the amplicon room.
+- Add ten more water controls to every run :: More controls find contamination, but they do not prevent it.
+## end
+You repeated all 40 samples with fresh reagents. Four of the six positives were confirmed, and two were false. The event, cause and correction were documented, and nobody received a wrong result.
+
+# ic | The quiet tube | trouble | easy
+> A stool sample from a child is tested for norovirus by RT-PCR. The nurse calls to ask for the result.
+## Positive Ct 27.2 | Water none | Target none | Internal none
+All run controls are correct. The patient's target and internal control are both blank. What do you tell the nurse?
++ The result is not ready, the test must be repeated :: With no internal control, a negative result cannot be trusted.
+~ It is probably negative, but you will confirm it :: This may be acted on as a result. Do not give a guess.
+- It is negative, since the run controls passed :: Run controls do not show what happened in this tube.
+- It is positive, since the internal control failed :: A very strong target can suppress the internal control, but here the target is blank too.
+## Sample stool | Volume good | Extraction silica column
+What is the most likely reason?
++ Inhibitors from stool in the extract :: Bile salts and complex sugars are classic PCR inhibitors.
+~ The child has no virus in the stool :: That would leave the internal control working.
+- The primers are the wrong ones for norovirus :: The positive control amplified with the same primers.
+- The thermal cycler did not heat :: Every other well worked.
+## Extract 60 uL | Left 40 uL | Run 1 hour
+What is the fastest useful next step?
++ Run the extract again, undiluted and at 1:10 :: Dilution weakens the inhibitor. It takes one run and uses material you already have.
+~ Ask for a new stool sample :: You may need one later, but it takes longer, and it may contain the same inhibitors.
+- Add twice as much extract :: That adds twice as much inhibitor.
+- Run 15 more cycles :: Cycles do not help an enzyme that is blocked.
+## Neat none | Diluted Ct 24.8 | Internal Ct 28.1
+At 1:10, the internal control is normal and norovirus is detected at Ct 24.8. What do you report?
++ Norovirus detected :: The controls and the internal control are valid, and the target is clear.
+~ Indeterminate, since the first test failed :: The repeat is valid, so there is no reason to hold it.
+- Negative, since the first result was blank :: The first result was invalid and does not count.
+- Norovirus at a tenfold lower level :: This is a yes or no test. No amount is reported.
+## end
+The ward isolated the child in time to stop a spread. Dilution is a simple first step whenever one sample fails and everything else works.
+
+# leiden | A peak in between | coag | medium
+> A 34-year-old woman had a blood clot in her leg after a long flight. Factor V Leiden is ordered by melting curve analysis.
+## Normal 65 C | Variant 57 C | Patient 65 C and 61 C | Water none
+The probe matches the normal sequence. The patient shows one peak at 65 C and one at 61 C. What does this mean?
++ One normal copy and a different change under the probe :: A peak at 61 C fits neither control. Something other than Leiden is there.
+~ Heterozygous for factor V Leiden :: A Leiden peak would be at 57 C, as in the control.
+- Homozygous normal, since 65 C is present :: The second peak shows that the other copy is not normal.
+- A failed run, since the peak is unexpected :: The controls are where they belong, so the run is valid.
+## Status waiting
+What do you do next?
++ Sequence the region around the probe :: Sequencing shows exactly which base has changed.
+~ Repeat the same assay on a new extract :: A repeat will probably show the same 61 C peak. It does not name the variant.
+- Report the closest control result :: Guessing could give the patient a wrong diagnosis.
+- Raise the probe concentration :: This changes the peak height and not the melting temperature.
+## Change 3 bases away | Leiden base normal | Copies one
+Sequencing finds a change three bases away from the Leiden position. A database lists it as benign. How do you report factor V Leiden?
++ Factor V Leiden not detected, with a note about the other variant :: This answers the question asked and explains the odd curve.
+~ Factor V Leiden not detected, with no comment :: This is true, but the next lab may be puzzled by the same peak.
+- Heterozygous for factor V Leiden :: The Leiden position is normal.
+- Compound heterozygous for factor V Leiden :: There is no Leiden variant on either copy.
+## Request MTHFR | Reason blood clot
+The doctor asks you to add MTHFR genotyping. What is the best answer?
++ Explain that guidelines advise against it here :: The common variants do not help in a clotting workup. Prothrombin G20210A would be a useful test.
+~ Run it, since the sample is available :: It adds cost and may alarm the patient without any benefit.
+- Refuse to talk to the doctor about tests :: Helping with test choice is part of the lab's work.
+- Run it in place of prothrombin testing :: Prothrombin G20210A is the useful one of the two.
+## end
+The prothrombin test was normal. The report prevented a false label of factor V Leiden, which would have followed the patient for life.
+
+# cml | Rising again | heme | medium
+> A 52-year-old man has taken imatinib for chronic myeloid leukemia for four years. His blood arrives for BCR::ABL1 monitoring.
+## Transcript p210 | Last 0.02% IS | Tube EDTA | Age 3 days
+The tube is three days old and was kept at room temperature. The test needs RNA. What do you do?
++ Ask for a new sample :: RNA in unpreserved blood breaks down within a day or two, so the result could be falsely low.
+~ Extract at once and check the ABL1 control level :: If the sample cannot be replaced, this is the way. Here a new tube is easy to get.
+- Extract the DNA and test that instead :: DNA breakpoints differ in each patient. The test measures RNA.
+- Report 0.02% again, since he has been stable :: A result has to be measured.
+## ABL1 45,000 | Ratio 0.9% IS | Last 0.02% IS
+The new sample has a good number of reference copies. The result is 0.9% IS. Six months ago it was 0.02%. What does this mean?
++ He has lost his major molecular response :: MR3 is 0.1% or less. The rise is more than 1 log.
+~ It is within the normal variation of the test :: Variation is up to about threefold. This is a 45-fold rise.
+- He has entered blast crisis :: That is diagnosed by blasts in the blood or marrow.
+- He never had chronic myeloid leukemia :: The diagnosis is not in doubt.
+## Doses taken | Rise confirmed
+The rise is confirmed in a second sample, and he takes every dose. What should be tested?
++ The ABL1 kinase domain for mutations :: Mutations are a common cause of resistance, and they decide the next drug.
+~ BCR::ABL1 by FISH :: FISH would only confirm that the fusion is there.
+- JAK2 V617F :: This belongs to other blood disorders.
+- HLA typing of his siblings :: This may matter later, but it does not explain the rise.
+## Mutation T315I | VAF 38%
+Sequencing shows T315I. Why is this result urgent?
++ Most kinase inhibitors do not work against it :: Ponatinib and asciminib are options. Staying on imatinib would let the disease grow.
+~ It means that the dose of imatinib should be doubled :: T315I blocks imatinib at any dose.
+- It proves that the sample is contaminated :: At 38% on a clean run, this is a real finding.
+- It shows that the disease is inherited :: The mutation is only in the leukemia.
+## end
+He changed to another drug, and three months later BCR::ABL1 was 0.05%. A steady lab trend gave the first warning, long before he felt ill.
+
+# mrsa | Screen and culture disagree | bact | easy
+> A patient is screened for MRSA before heart surgery. The nurse in charge is confused by two results.
+## PCR positive | Culture MSSA | Site nose
+The PCR for the SCCmec and orfX junction is positive. The culture grows S. aureus that is sensitive to oxacillin. What is the best explanation?
++ The strain has an empty cassette without mecA :: The junction is there, but the resistance gene has been lost.
+~ The PCR was contaminated :: This is possible, but the controls were clean and only one patient is affected. Test for mecA to find out.
+- The culture plate was read too early :: MSSA grew well and was tested for susceptibility.
+- PCR cannot detect S. aureus in the nose :: It is designed for that sample.
+## Isolate available
+How can you prove it?
++ Test the isolate for mecA or PBP2a :: If both are absent, the strain is truly methicillin susceptible.
+~ Repeat the junction PCR on the isolate :: It would be positive again and answer nothing new.
+- Test the isolate for vanA :: This is about vancomycin.
+- Repeat the nasal culture in a week :: Surgery cannot wait, and the isolate is already in hand.
+## mecA negative | PBP2a negative | Junction positive
+How do you report the final result to the ward?
++ Methicillin-susceptible S. aureus, with an explanation of the PCR result :: This helps the team to choose the best antibiotic, cefazolin, and avoids needless isolation.
+~ MRSA positive by PCR, to be safe :: This leads to isolation and a weaker drug for this strain.
+- No S. aureus found :: The patient carries S. aureus, which matters before heart surgery.
+- Vancomycin-resistant S. aureus :: There is no evidence of this.
+## end
+The patient received cefazolin and did well. The lab added a comment about empty cassettes to its reports.
+
+# vload | Two numbers | viral | medium
+> A 29-year-old woman started HIV treatment eight weeks ago. Her viral load arrives in your lab.
+## Start 250,000 | Now 1,300 | Units copies/mL | Method same
+What is the change in logs?
++ About 2.3 log lower :: 250,000 is 5.4 log and 1,300 is 3.1 log.
+~ About 1 log lower :: One log would be a fall to 25,000.
+- About 190 log lower :: 190 is the fold change, not the log change.
+- About 0.5 log lower :: This would be a fall to about 80,000.
+## Now 1,300 | Next 26,000 | Weeks 20
+At week 20, her load is 26,000 copies/mL. She says that she missed many doses. What test should be done?
++ HIV genotype for drug resistance :: The load is high enough to sequence, and missed doses let resistant virus grow.
+~ Repeat the viral load tomorrow :: Confirming the rise is sensible, but it should not delay the genotype.
+- HIV antibody test :: She has known HIV. Antibody stays positive.
+- Western blot for HIV-2 :: Her virus is HIV-1, as the load shows.
+## Sequence pol | Finding M184V | Drug lamivudine
+What does M184V mean?
++ Methionine at position 184 of reverse transcriptase is now valine :: This causes resistance to lamivudine and emtricitabine.
+~ The virus is resistant to all drugs :: Other classes may still work.
+- Base 184 of the genome has been lost :: The letters stand for amino acids.
+- Her own DNA has a mutation in HLA-B :: The sequence belongs to the virus.
+## Now below 20 | Status detected | Weeks 32
+On new treatment, the report says "detected, below 20 copies/mL". She asks what it means. What do you tell the clinic?
++ Virus was found, but too little to count :: This is an excellent result. The amount is under the limit of quantification.
+~ She is cured of HIV :: The virus stays in resting cells and returns if treatment stops.
+- The test failed and must be repeated :: The controls passed, so the result is valid.
+- She has exactly 20 copies in each milliliter :: The number is below 20 and cannot be given.
+## end
+She stayed below 20 copies/mL. Log changes, resistance testing and the wording of low results are favorite exam topics.
+
+# lynch | Cancer at 41 | hered | medium
+> A 41-year-old man has colon cancer. His tumor block arrives for mismatch repair testing.
+## MLH1 lost | PMS2 lost | MSH2 present | MSH6 present
+Immunohistochemistry shows loss of MLH1 and PMS2. Which gene is most likely at fault?
++ MLH1 :: PMS2 is unstable without its partner MLH1, so both disappear together.
+~ PMS2 :: If only PMS2 were broken, MLH1 would still be present.
+- MSH2 :: MSH2 and MSH6 are both present.
+- APC :: APC is not a mismatch repair gene.
+## Tumor MSI-high
+What should be tested before germline testing?
++ MLH1 promoter methylation or BRAF V600E in the tumor :: Either one points to a sporadic tumor.
+~ Germline MLH1 at once :: At 41 this is reasonable, but the tumor test sorts most cases and costs less.
+- KRAS codon 12 in blood :: This is a somatic marker for treatment.
+- Chromosomal microarray on blood :: It would miss small changes in MLH1.
+## BRAF wild type | Methylation absent
+Neither is found. What does this mean?
++ Lynch syndrome is likely, so offer germline testing :: Nothing explains the loss of MLH1 as an acquired event.
+~ The tumor test must be wrong :: The staining and the instability agree with each other.
+- The cancer is sporadic :: A sporadic tumor with MLH1 loss usually has methylation.
+- His children have no added risk :: If this is Lynch syndrome, each child has a 50% risk.
+## Germline MLH1 c.350C>T | Class pathogenic | Sister healthy
+A pathogenic MLH1 variant is found in his blood. His healthy sister asks what to do. What is the best answer?
++ Offer counseling and a test for this one variant :: A clear yes or no is possible, because the family's variant is known.
+~ Test her with the largest panel available :: It may add uncertain findings. The known variant is what matters.
+- Wait until she has symptoms :: Regular colonoscopy prevents cancer in carriers.
+- Test her tumor block :: She has no tumor.
+## end
+The sister carries the variant. Her first colonoscopy removed a large polyp. Good laboratory logic helped a whole family.
+
+# chim | Day 100 | engraft | medium
+> A 45-year-old woman received stem cells from an unrelated donor for acute leukemia. You run STR chimerism on day 100.
+## Locus D3S1358 | Donor 15,17 | Recipient 15,18 | Sample blood
+Donor and recipient share allele 15. Which peaks can you use?
++ 17 for the donor and 18 for the recipient :: Only alleles that are not shared show whose cells are present.
+~ 15 and 17 for the donor, 18 for the recipient :: Allele 15 comes from both people, so it would raise the donor share falsely.
+- 15 only, since it is the tallest :: A shared allele says nothing.
+- None, since the locus is not informative :: It is partly informative, because one allele of each person is unique.
+## Allele17 9,600 | Allele18 400
+What is the percent donor at this locus?
++ 96% :: 9,600 / (9,600 + 400) = 0.96.
+~ 92% :: This subtracts the recipient share twice.
+- 4% :: This is the recipient share.
+- 24% :: This is the ratio of the two peaks and not a percentage.
+## Now 96% | Before 100% | Loci 8
+Eight loci agree at about 96%. On day 60, it was 100%. What do you suggest?
++ Repeat soon, with T cells and myeloid cells separated :: This shows which cell line has recipient cells coming back.
+~ Report 96% with no comment :: The number is right, but the fall is important.
+- Report full donor chimerism :: Values below about 95 to 98% with a falling trend are mixed.
+- Report failure of the graft :: 96% donor is far from failure.
+## Tcells 100% | Myeloid 78% | Marker FLT3-ITD
+T cells are 100% donor, but myeloid cells are only 78%. Her leukemia had FLT3-ITD. What is the main concern?
++ Relapse of the leukemia :: Acute myeloid leukemia returns in the myeloid line. Test for FLT3-ITD now.
+~ Graft rejection by T cells :: Rejection usually shows as recipient T cells.
+- Contamination with donor DNA :: That would raise the donor share.
+- An identical twin donor :: The donor and recipient have different alleles.
+## end
+FLT3-ITD was found at a low level. Treatment started weeks before the blood counts changed. Sorting the cells made the difference.
+
+# ffpe | A handful of C to T | bioinf | hard
+> An NGS panel on a six-year-old melanoma block shows 212 variants, most of them C to T at 1 to 4%.
+## Input 12 ng | Age 6 years | Variants 212 | Depth 900x
+What is the most likely source of these low-level changes?
++ Cytosine damage from fixation and storage :: Cytosine turns into uracil, which is read as T.
+~ A tumor with a very high mutation rate :: Sunlight causes C to T in melanoma, but true mutations would share similar, higher fractions.
+- Methylation of the promoter regions :: Without bisulfite, methylation does not change the sequence.
+- Index hopping from another sample :: That would bring in the other sample's variants and not random C to T.
+## Status waiting
+How can this be reduced in a repeat library?
++ Treat the DNA with UNG before PCR and use more input :: UNG removes uracil, and more molecules dilute the errors.
+~ Sequence twice as deep :: Deeper reads count the same damaged molecules again.
+- Fix the tissue again in fresh formalin :: This adds damage.
+- Raise the number of PCR cycles :: More cycles copy the errors and add new ones.
+## Variants 9 | BRAF V600E 22% | Strand both
+After the repeat, nine variants are left, with BRAF V600E at 22% on both strands. The pathologist estimated 45% tumor cells. Does this fit?
++ Yes, a heterozygous mutation would be near 22% :: Half of 45% is 22.5%.
+~ No, it should be 45% :: Only one of the two copies carries the mutation.
+- No, it should be 50% :: That is true for a germline variant.
+- It cannot be judged without the patient's age :: Tumor share and copy number are what matter.
+## BRAF V600E 22% | TERT c.-124C>T 3% | Coverage 60x
+A TERT promoter change is seen at 3% with a depth of only 60x. The validated limits are 5% and 250x. What do you report?
++ BRAF V600E, and TERT as not evaluable :: The TERT position fails the lab's own limits, so it is neither positive nor negative.
+~ BRAF V600E and TERT, with a comment :: Results outside the validated range should not be reported as found.
+- TERT not detected :: Low coverage cannot support a negative result.
+- Neither, since the block is old :: BRAF passes every limit.
+## end
+The patient could start targeted treatment. Always ask whether a low-level call is chemistry, chance or biology.
+
+# preg | Two peaks, one parent | recess | hard
+> A couple is tested for cystic fibrosis carrier status. She is 14 weeks pregnant.
+## Mother F508del/normal | Father none | Panel 100 variants
+The mother carries F508del. The father's screen finds nothing. He is of Northern European descent, with a prior carrier risk of 1 in 25 and a detection rate of 90%. What is his remaining risk?
++ About 1 in 240 :: One in ten carriers is missed. 1/25 x 0.1 divided by 0.964 is about 1 in 240.
+~ Zero :: A panel never finds every variant.
+- 1 in 25 :: This was the risk before the test.
+- 1 in 4 :: This is the risk for a child of two carriers.
+## Father 1 in 240 | Mother carrier
+What is the chance that the baby has cystic fibrosis?
++ About 1 in 960 :: 1 x 1/240 x 1/4 = 1/960.
+~ About 1 in 240 :: This is the chance that he is a carrier, before he passes anything on.
+- 1 in 4 :: He would have to be a carrier.
+- 1 in 2 :: This is the baby's chance of getting F508del from the mother.
+## Baby born | Sweat high | Genotype F508del/F508del
+The baby is born with signs of cystic fibrosis. A probe test shows two copies of F508del. The father has none. What should you think of?
++ The father's copy has a deletion or a change under the primers :: Only the mother's allele amplifies, so it looks homozygous.
+~ The father is not the biological father :: This is possible, but it would still leave the question of a second F508del. Look for technical causes first.
+- The baby has a new mutation in both copies :: This is extremely unlikely.
+- The test is not suitable for babies :: DNA does not change with age.
+## Status waiting
+Which test sorts this out?
++ CFTR sequencing with deletion analysis such as MLPA :: This finds a change at the primer site or a missing exon.
+~ Repeat the same probe test :: The same primers will fail again.
+- A chloride test on the father :: Carriers have normal sweat chloride.
+- Karyotype of the baby :: The change is far too small to see.
+## end
+MLPA showed that the baby's paternal copy lacked exons 2 and 3. The father carries this deletion, which the panel does not include. His parents and siblings were offered testing.
+
+# newtest | Bringing in a new test | valid | medium
+> Your laboratory will start testing for influenza A, influenza B and RSV. You are asked to plan the studies.
+## Kit FDA cleared | Sample nasopharyngeal | Use as labeled
+The kit is FDA cleared, and you will follow the insert exactly. What does CLIA require before patient testing?
++ Verify accuracy, precision and reportable range, and check the reference interval :: These show that the test works in your hands as the maker claims.
+~ Establish everything, including the limit of detection :: This is needed only for modified or laboratory-developed tests, although some accreditors ask you to confirm it.
+- Nothing, since the kit is cleared :: The lab must still verify it.
+- A new approval by the FDA for your laboratory :: The clearance belongs to the kit.
+## Samples 60 | Agree 57 | Differ 3
+You compare 60 samples with your old method. Three weak RSV samples are positive only with the new test. What now?
++ Test these three by a third method :: An independent method shows which test is right.
+~ Count them as false positives of the new test :: A more sensitive test may find what the old one missed.
+- Leave them out of the report :: Removing results that do not fit is not acceptable.
+- Change the cutoff until they are negative :: This would also modify the test.
+## Request saliva | From urgent care
+An urgent care clinic wants to send saliva. The insert lists only nasopharyngeal swabs. What does this mean?
++ It becomes a modified test that needs full validation :: A new specimen type is outside the clearance.
+~ It is allowed with a comment on the report :: A comment does not replace a validation.
+- It is allowed, since both come from the airway :: Saliva has other inhibitors and a different viral load.
+- It is allowed for children only :: Age is not the problem.
+## Status live | Staff 4 people
+The test goes live. How often must the staff's competency be checked in the first year?
++ Twice :: Then once a year after that.
+~ Once :: This is right only after the first year.
+- Every week :: This is not required.
+- Only if there is an error :: Competency checks are planned and not a punishment.
+## end
+The verification was signed by the laboratory director before the first patient was tested. Third-method testing confirmed all three RSV samples as positive.
+
+# hivbaby | Six weeks old | viral | easy
+> A six-week-old baby was born to a mother with HIV. The clinic sends blood and asks for an HIV test.
+## Order antigen/antibody | Age 6 weeks | Mother HIV positive
+The order is for the usual antigen/antibody combination test. What do you do?
++ Call the clinic and suggest an HIV nucleic acid test :: The mother's antibodies are in the baby's blood, so an antibody test can be positive without infection.
+~ Run the ordered test and add a comment :: The result would confuse everyone and waste blood from a small baby.
+- Run a Western blot :: This also detects the mother's antibodies.
+- Reject the sample without calling :: Time matters, and the clinic needs advice.
+## Tube heparin | Volume 0.5 mL
+The sample came in a green heparin tube. What is the problem?
++ Heparin inhibits PCR :: The result could be falsely negative. Ask for EDTA.
+~ The volume is too small for any test :: Small volumes can work with some methods. The additive is the real problem.
+- Heparin turns RNA into DNA :: It does not do that.
+- Green tubes are only for urine :: They are blood tubes for chemistry and cytogenetics.
+## Tube EDTA | Result not detected
+On a new EDTA sample, HIV RNA is not detected. Can HIV be ruled out?
++ Not yet, the test has to be repeated at a later age :: Guidelines ask for negative tests at several ages, since early levels may be too low.
+~ Yes, one negative nucleic acid test is enough :: Medicine given to the baby can keep the virus below the limit for a while.
+- No, since the mother is positive :: Most babies of treated mothers are not infected.
+- Yes, if an antibody test is negative too :: The antibody test would be positive because of the mother.
+## end
+Tests at four months were also negative, and the baby was free of HIV. Choosing the right test was the lab's most useful act.
+
+# her2 | Two plus | solid | easy
+> A breast cancer biopsy is scored 2+ for HER2 by immunohistochemistry. The block arrives for FISH.
+## IHC 2+ | Block FFPE | Fixation 30 hours
+Why is FISH needed?
++ A score of 2+ is unclear, so gene copies must be counted :: 3+ is positive, and 0 or 1+ is negative.
+~ To confirm that the biopsy contains cancer :: The pathologist has already done this.
+- FISH shows whether the cancer is inherited :: HER2 amplification is an acquired change.
+- FISH replaces the need for any staining :: The stain comes first and is cheaper.
+## Cells 20 | HER2 134 | CEP17 42
+You count 20 cells. What is the ratio?
++ 3.2, amplified :: 134 / 42 = 3.19, and 134 / 20 = 6.7 copies per cell.
+~ 6.7, amplified :: This is the number of copies per cell and not the ratio.
+- 0.31, not amplified :: This is the ratio upside down.
+- 1.0, not amplified :: This would need equal numbers of signals.
+## Request oncologist | Ratio 3.2
+The oncologist asks what the result means for treatment. What can you say?
++ The tumor meets the criteria for HER2-targeted drugs such as trastuzumab :: The final decision belongs to the oncologist and the patient.
+~ The patient must start trastuzumab today :: The lab reports the marker. It does not prescribe.
+- The tumor will respond to cetuximab :: Cetuximab targets EGFR.
+- The patient should have BRCA1 surgery :: These are different genes.
+## end
+The patient received trastuzumab with chemotherapy. HER2 testing was one of the first companion diagnostics, and it is still one of the most common.
+
+# mix | Whose biopsy? | ident | hard
+> A prostate biopsy shows cancer. After surgery, no cancer is found in the removed prostate. The hospital suspects that samples were switched.
+## Block biopsy
+Which test can show whose tissue is in the block?
++ STR profiles of the block and the patient's blood :: STRs can match a sample to one person.
+~ ABO blood group on the tissue :: Many people share a blood group, so it could exclude but never prove.
+- KRAS and TP53 sequencing :: Tumor mutations do not identify a person.
+- Mitochondrial sequencing :: All relatives on the mother's side share the same type.
+## Blood 11,14 | Block 9,12 | Loci 16 of 16 differ
+All 16 loci differ. What does this show?
++ The block is not from this patient :: Even a few clear differences would exclude him.
+~ The tumor has microsatellite instability :: Instability shifts some loci by a repeat or so. It does not change all of them.
+- The block was fixed too long :: Damage causes missing alleles and not new ones.
+- The blood sample is contaminated :: Contamination adds alleles. It does not replace all of them.
+## Suspects 3 | Handled same day
+Three other men had biopsies on the same day. What do you need to go on?
++ Approval from the hospital's risk office and the laboratory director :: Other patients' samples are involved, so the next steps need permission and careful records.
+~ Blood from all three, taken by you today :: You may need it, but not before the right people have agreed.
+- A search of their records out of interest :: Looking without a work reason breaks privacy law.
+- Nothing, the case is closed :: Someone else has cancer and does not know it.
+## Match patient B | Loci 16 of 16 match
+One of the three matches at all 16 loci. What matters most now?
++ Patient B is told quickly and gets treatment :: He has an untreated cancer. Corrected reports go to both men's doctors.
+~ The report is corrected at the end of the month :: Every day counts for patient B.
+- The original report is deleted :: The first report must be kept, clearly marked as corrected.
+- Only the first patient is told :: Both men are affected.
+## end
+The switch happened when two cassettes were labeled at the same time. The lab now labels one patient at a time and scans every cassette.
+
+# tb | Fast answer, slow growth | bact | medium
+> A sputum sample from a man with a cough for two months is sent for tuberculosis testing.
+## Sample sputum | Smear 2+ | Lab BSL-2
+Where should you open and process this sample?
++ In a class II biosafety cabinet with respiratory protection as your policy says :: Tuberculosis spreads through the air.
+~ In a chemical fume hood :: It removes vapors but does not filter germs from the exhaust or protect the sample.
+- On an open bench with gloves :: Vortexing sputum makes aerosols.
+- In the PCR setup hood :: That area must stay free of samples.
+## MTB detected | rpoB mutation | Time 2 hours
+The cartridge test reports M. tuberculosis with an rpoB mutation. What does this mean?
++ Tuberculosis with probable rifampin resistance :: It is a warning of multidrug resistance.
+~ Tuberculosis that is sensitive to all drugs :: rpoB mutations cause rifampin resistance.
+- A nontuberculous mycobacterium :: The test detects the tuberculosis complex.
+- Contamination from the positive control :: The cartridge is closed, and the smear is positive too.
+## Result critical | Time 2 hours
+What do you do with this result?
++ Call the care team now and notify public health :: This is a critical and reportable result.
+~ Wait for the culture before telling anyone :: Culture can take weeks, and the patient can infect others.
+- Send it by mail with the daily reports :: A critical result needs direct contact.
+- Report it only if the culture is positive :: The molecular result stands on its own and is confirmed later.
+## Culture ordered
+Why is a culture still needed?
++ It gives full susceptibility testing :: The cartridge tests for only one drug or a few.
+~ It is faster than PCR :: It takes one to six weeks.
+- It shows whether the patient has HIV :: This is a different test.
+- It is needed to repeat the PCR :: The PCR can be repeated from sputum.
+## Month 5 | PCR positive | Culture negative
+After five months of treatment he feels well. Culture is negative, but a doctor ordered a PCR, and it is positive. What do you say?
++ DNA from dead bacteria can remain for months :: Smear and culture are used to follow treatment.
+~ Treatment has failed :: The culture and the patient say otherwise.
+- The culture was wrong :: Two negative cultures and a well patient fit together.
+- He has a new infection :: There is no evidence of this.
+## end
+The first result changed his treatment within a day. Knowing what a molecular test cannot tell you is as important as its speed.

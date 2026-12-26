@@ -1,0 +1,585 @@
+@recess
+ap1 Which gene is changed in cystic fibrosis?
+= CFTR
+- HFE
+- HBB
+- GBA1
+: It codes for a chloride channel on chromosome 7.
+
+ap1 What is the most common CFTR variant?
+= F508del
+- G551D
+- R117H
+- W1282X
+: Three bases are deleted, and one phenylalanine is lost.
+
+ap2 Which HFE genotype causes most cases of hereditary hemochromatosis?
+= C282Y/C282Y
+- H63D/H63D
+- C282Y/normal
+- S65C/normal
+: Even with this genotype, many people never become ill.
+
+ap2 A CF carrier screen finds R117H. Which reflex test is needed?
+= Length of the poly-T tract
+- Number of CGG repeats
+- Methylation of the promoter
+- Copy number of SMN1
+: R117H is more serious when 5T lies on the same copy.
+
+ap2 How many variants are in the minimum set for CF carrier screening that the ACMG published in 2023?
+= 100
+- 23
+- 25
+- 2,000
+: The older set of 23 worked best for people of Northern European and Ashkenazi descent.
+
+ap2 Which enzyme is missing in Gaucher disease?
+= Glucocerebrosidase
+- Hexosaminidase A
+- Phenylalanine hydroxylase
+- Glucose-6-phosphate dehydrogenase
+: The gene is GBA1. Hexosaminidase A is missing in Tay-Sachs disease.
+
+ap3 Why is GBA1 difficult to genotype?
+= A nearby pseudogene is almost identical
+- The gene has no introns
+- The gene is on the Y chromosome
+- The gene is methylated in all tissues
+: Primers must be placed where the gene and GBAP1 differ.
+
+ap3 A healthy woman of Northern European descent (carrier rate 1 in 25) has a negative screen that finds 90% of variants. What is her remaining risk of being a carrier?
+= About 1 in 240
+- Zero
+- About 1 in 25
+- About 1 in 2,500
+: Of 250 such women, 10 are carriers and 9 are found. One carrier remains among 241 negatives.
+
+ap3 A baby with typical CF is typed as homozygous F508del. The mother carries F508del, but the father has no F508del. What is the best explanation?
+= The father's copy failed to amplify or has a large deletion
+- The baby inherited both copies of the gene from the father
+- The mother is not the biological mother
+- F508del is a common sequencing artifact
+: One true F508del allele and one undetected allele look homozygous. Uniparental disomy from the mother is another, rarer explanation.
+
+ap2 Match the variant to its condition.
+[Cystic fibrosis] G542X
+[Hemochromatosis] C282Y
+[Gaucher disease] N370S
+: G551D and N1303K are also CFTR variants.
+
+@hemo
+ap1 Which base change causes hemoglobin S?
+= GAG to GTG in HBB
+- GAG to AAG in HBB
+- CTG expansion in HBB
+- Deletion of HBA1
+: Glutamate becomes valine. GAG to AAG gives hemoglobin C.
+
+ap1 How many alpha-globin genes does a healthy person have?
+= Four
+- One
+- Two
+- Three
+: There are two on each chromosome 16.
+
+ap2 After MstII digestion, a sample shows only the large uncut band. The digestion control worked. What is the genotype?
+= S/S
+- A/A
+- A/S
+- A/C
+: The sickle change destroys the site on both copies.
+
+ap2 Which kind of mutation is most common in alpha-thalassemia?
+= Large deletions
+- Single base changes
+- Repeat expansions
+- Promoter methylation
+: Gap-PCR or MLPA finds them. Beta-thalassemia is mostly due to point mutations.
+
+ap2 A person has lost three alpha-globin genes. What is the condition?
+= Hemoglobin H disease
+- Silent carrier state
+- Hydrops fetalis
+- Beta-thalassemia major
+: The extra beta chains form tetramers called HbH.
+
+ap2 How does gap-PCR detect a deletion?
+= Primers on both sides give a product only when the DNA between is missing
+- A probe inside the deletion gives a signal only when the DNA is missing
+- Two primers inside the deletion give a shorter product when it is there
+- An enzyme cuts the deletion and leaves a gap that is filled in
+: In the normal copy, the primers are too far apart.
+
+ap3 Two parents each have two alpha-globin genes deleted on the same chromosome (--/aa). What is the risk of hydrops fetalis in each pregnancy?
+= 25%
+- 0%
+- 50%
+- 100%
+: The child must inherit the -- chromosome from both parents.
+
+ap3 A patient with anemia is typed as homozygous HbS by PCR-RFLP, but the father has no HbS. The father has small red cells. What is most likely?
+= The child has HbS and a beta-globin gene deletion
+- The child has two copies of HbS from the mother's mother
+- The father has hemoglobin C that hides HbS
+- The assay cannot detect HbS in adults
+: Only one HbS copy is present, with nothing on the other chromosome. Small red cells in the father point to a thalassemia deletion.
+
+ap2 Which hemoglobin is raised in a carrier of beta-thalassemia?
+= HbA2
+- HbS
+- HbH
+- Hb Bart
+: Values above about 3.5% are typical. HbF may also be slightly raised.
+
+ap2 The first CRISPR therapy for sickle cell disease works by raising which hemoglobin?
+= HbF
+- HbA2
+- HbC
+- HbH
+: It disrupts an enhancer of BCL11A, the gene that switches off gamma-globin.
+
+@coag
+ap1 Which variant causes resistance to activated protein C?
+= Factor V Leiden
+- Prothrombin G20210A
+- MTHFR C677T
+- HFE C282Y
+: The cutting site for activated protein C is lost.
+
+ap1 Where in the gene is the prothrombin G20210A variant?
+= 3' untranslated region
+- First exon
+- Promoter
+- Splice donor site
+: The protein is normal, but more of it is made.
+
+ap2 A melting curve uses a probe that matches normal F5. A sample has one peak, 8 C lower than the normal control. What is the genotype?
+= Homozygous for factor V Leiden
+- Homozygous normal
+- Heterozygous for factor V Leiden
+- No amplification
+: A mismatch makes the hybrid melt sooner. A heterozygote would show both peaks.
+
+ap2 A patient takes an anticoagulant that disturbs clotting tests. Which test for factor V Leiden is reliable?
+= DNA test
+- APC resistance clotting test
+- Prothrombin time
+- Protein C activity
+: Drugs do not change the genotype.
+
+ap2 Which test does the ACMG advise against in a clotting workup?
+= MTHFR genotyping
+- Factor V Leiden genotyping
+- Prothrombin G20210A genotyping
+- Antithrombin activity
+: The common variants do not raise clotting risk in a useful way.
+
+ap3 A melting curve for factor V shows a peak 4 C away from both controls. What should be done?
+= Sequence the region
+- Report the nearest genotype
+- Report a failed run
+- Repeat with double the DNA
+: Another variant under the probe changes the melting temperature.
+
+ap3 A woman received a liver transplant from a donor with factor V Leiden. Her blood DNA is normal. What is her clotting risk?
+= Raised, since the donor's liver makes her factor V
+- Normal, since her blood DNA is normal
+- Normal, since factor V is made by platelets only
+- Raised, since her blood cells will change over time
+: The liver makes most of the factor V in plasma.
+
+ap2 Which person has the highest risk of a vein clot?
+= Homozygous for factor V Leiden
+- Heterozygous for factor V Leiden
+- Heterozygous for prothrombin G20210A
+- Heterozygous for MTHFR C677T
+: Two copies raise the risk much more than one.
+
+ap3 Match the feature to the variant.
+[Factor V Leiden] Arginine to glutamine | APC resistance
+[Prothrombin G20210A] No change in protein sequence | Higher level of the clotting factor
+: Both can be tested in one real-time PCR run.
+
+@repeat
+ap1 Which repeat expands in fragile X syndrome?
+= CGG
+- CAG
+- CTG
+- GAA
+: It lies in the 5' untranslated region of FMR1.
+
+ap1 In which gene is the CAG repeat of Huntington disease?
+= HTT
+- FMR1
+- DMPK
+- FXN
+: The repeat codes for a run of glutamines.
+
+ap2 A woman has 90 CGG repeats in FMR1. What is she?
+= A premutation carrier
+- Normal
+- Affected with a full mutation
+- In the intermediate range
+: 55 to 200 is a premutation. Her children could inherit a full mutation.
+
+ap2 A healthy adult has 43 CAG repeats in HTT. What does this mean?
+= He will develop Huntington disease if he lives a normal life span
+- He will never develop the disease, but his children might
+- He has reduced penetrance, so the outcome is uncertain
+- He has a normal result that needs no follow-up
+: 40 or more repeats is fully penetrant.
+
+ap2 Which method shows both size and methylation of a large FMR1 expansion?
+= Southern blot with a methylation-sensitive enzyme
+- Standard PCR with a gel
+- Sanger sequencing of the repeat
+- Array CGH of the X chromosome
+: Large GC-rich repeats are hard to amplify.
+
+ap2 What is anticipation?
+= Earlier or worse disease in later generations
+- Disease seen only when the father passes it on
+- Milder disease in each new generation
+- Disease that skips every second generation
+: Longer repeats usually cause earlier disease.
+
+ap3 A girl has one FMR1 PCR peak at 30 repeats. What must be considered?
+= A second allele too large to amplify
+- A second allele on the Y chromosome
+- A deletion of both FMR1 copies
+- A failed size standard
+: Two alleles of 30 repeats are also possible. Triplet-primed PCR or a Southern blot tells them apart.
+
+ap3 Parents ask for Huntington testing of their healthy 10-year-old, because a grandparent was affected. What is the usual advice?
+= Wait until the child is an adult and can decide
+- Test now, since early treatment prevents disease
+- Test now, but do not tell the child
+- Test the child in place of the parents
+: No treatment prevents the disease, and the child loses the right to choose.
+
+ap2 From which parent does a premutation expand to a full FMR1 mutation?
+= The mother
+- The father
+- Either, with equal chance
+- Neither, since it arises only in the child
+: Fathers pass on a premutation of about the same size to all daughters.
+
+ap2 Match the disorder to its repeat.
+[CAG] Huntington disease
+[CGG] Fragile X syndrome
+[CTG] Myotonic dystrophy type 1
+[GAA] Friedreich ataxia
+: Friedreich ataxia is the recessive one.
+
+@imprint
+ap1 Which chromosome region is involved in Prader-Willi and Angelman syndromes?
+= 15q11-q13
+- 7q31
+- Xp21
+- 5q13
+: The same region gives two different conditions, depending on the parent of origin.
+
+ap1 Loss of the paternal copy of 15q11-q13 causes which condition?
+= Prader-Willi syndrome
+- Angelman syndrome
+- Fragile X syndrome
+- Duchenne muscular dystrophy
+: P for Prader-Willi, P for paternal.
+
+ap2 Which test should come first when Prader-Willi syndrome is suspected?
+= DNA methylation analysis
+- Whole exome sequencing
+- Karyotype
+- Repeat sizing
+: It finds more than 99% of cases, whatever the cause.
+
+ap2 A child has Prader-Willi syndrome with no deletion. Both copies of chromosome 15 come from the mother. What is this?
+= Maternal uniparental disomy
+- Paternal uniparental disomy
+- Maternal mosaicism
+- Balanced translocation
+: No active paternal copy is present.
+
+ap2 A deletion in DMD removes 176 bases of coding sequence. What is predicted?
+= A frameshift and Duchenne
+- An in-frame change and Becker
+- No effect on the protein
+- A gain of function
+: 176 cannot be divided by 3, so the frame is broken.
+
+ap2 What is found in about 95% of patients with spinal muscular atrophy?
+= No copies of SMN1 exon 7
+- No copies of SMN2
+- Expansion of a repeat in SMN1
+- Methylation of SMN1
+: SMN2 remains and makes a little protein. More copies mean milder disease.
+
+ap3 A woman has two copies of SMN1 but has a child with SMA. What is the best explanation?
+= Both copies are on one chromosome (2+0)
+- She has no copies of SMN2
+- The child is not biologically hers
+- SMN1 copy number changes with age
+: Dosage tests cannot see how the copies are arranged. A new mutation is another possibility.
+
+ap3 Why can a simple multiplex PCR miss a woman who carries a DMD deletion?
+= Her normal X gives a product for every exon
+- Her deletion is always too small to matter
+- Women do not carry the DMD gene
+- The deleted X inhibits the polymerase
+: A method that counts copies, such as MLPA, is needed.
+
+ap3 Methylation analysis is normal in a child with strong signs of Angelman syndrome. What should be tested next?
+= UBE3A sequence
+- SNRPN repeat length
+- CFTR variants
+- DMD exon copies
+: About 10% of cases have a variant in UBE3A, which does not change methylation.
+
+ap2 Match the condition to the best first test.
+[Methylation analysis] Angelman syndrome
+[Exon copy number] Duchenne muscular dystrophy
+[SMN1 dosage] Spinal muscular atrophy
+[Repeat analysis] Fragile X syndrome
+: The type of change decides the method.
+
+@ident
+ap1 What is the most common type of marker in forensic DNA profiles?
+= Short tandem repeats
+- Restriction fragments
+- Ribosomal RNA genes
+- Mitochondrial tRNA genes
+: They vary a lot between people and give short products.
+
+ap1 What does the amelogenin marker show?
+= Sex
+- Eye color
+- Ethnic origin
+- Age
+: The X and Y copies differ by 6 bases.
+
+ap2 A small peak is seen four bases shorter than a strong allele at a tetranucleotide locus. What is it?
+= Stutter
+- Pull-up
+- A second donor in every case
+- An off-ladder dye
+: The polymerase slipped by one repeat.
+
+ap2 A profile has three or four alleles at many loci. What does this mean?
+= DNA from more than one person
+- DNA from an identical twin
+- Too little DNA in the tube
+- A single male donor
+: One person has at most two alleles per locus, apart from rare exceptions.
+
+ap2 A child is 9, 14 and the mother is 9, 11. Which allele must the father have?
+= 14
+- 9
+- 11
+- 9 or 11
+: The mother gave the 9, so 14 came from the father.
+
+ap2 Which marker follows only the maternal line?
+= Mitochondrial DNA
+- Y-chromosome STRs
+- Autosomal STRs
+- HLA class I genes
+: All children of a mother share it.
+
+ap3 Three independent loci have genotype frequencies of 0.1, 0.05 and 0.02. What is the combined frequency?
+= 1 in 10,000
+- 1 in 100
+- 1 in 1,000
+- 1 in 6
+: Multiply: 0.1 x 0.05 x 0.02 = 0.0001.
+
+ap3 A tested man lacks the needed paternal allele at 1 of 21 loci. What should the lab do?
+= Test more loci, since it may be a mutation
+- Report that he is excluded
+- Report that he is the father with certainty
+- Repeat the test on the mother only
+: A single mismatch can be a mutation. Two or more usually exclude.
+
+ap3 A breast biopsy shows cancer, but the later surgery specimen shows none. How can the lab help?
+= Compare STR profiles of the biopsy and the patient's blood
+- Measure HER2 in both of the specimens
+- Test both samples for microsatellite instability
+- Compare the mitochondrial DNA of both blocks with a relative
+: This shows whether the biopsy belongs to this patient.
+
+ap2 The combined paternity index is 999. What is the probability of paternity with even prior odds?
+= 99.9%
+- 99.0%
+- 90.0%
+- 100%
+: 999 / (999 + 1) = 0.999.
+
+ap2 Put the steps of STR typing in order.
++ Extract and quantify the DNA
++ Amplify the loci in a multiplex PCR
++ Separate by capillary electrophoresis
++ Compare with the size standard and allelic ladder
++ Assign the alleles
+: Quantifying first avoids overload and dropout.
+
+@engraft
+ap1 What does chimerism testing measure after a stem cell transplant?
+= The share of donor and recipient cells
+- The number of leukemic mutations
+- The strength of the HLA antibodies
+- The dose of the drug in blood
+: It shows whether the donor cells have taken.
+
+ap1 On which chromosome are the HLA genes?
+= 6
+- 9
+- 14
+- 17
+: They lie at 6p21.
+
+ap2 At an informative locus, donor-only area is 6,000 and recipient-only area is 2,000. What is the percent donor?
+= 75%
+- 25%
+- 33%
+- 60%
+: 6,000 / 8,000 = 0.75.
+
+ap2 What makes an STR locus informative for chimerism?
+= Donor and recipient differ in at least one allele
+- Donor and recipient share both alleles
+- Both people are homozygous for the same allele
+- The locus lies on the Y chromosome
+: Shared alleles cannot show whose cells are present.
+
+ap2 What is the chance that two full siblings have identical HLA haplotypes?
+= 25%
+- 50%
+- 75%
+- 100%
+: Each parent passes on one of two haplotypes.
+
+ap2 In HLA-A*02:01, what does 02 stand for?
+= Allele group
+- Specific protein
+- Silent change
+- Copy number
+: The second field, 01, is the specific protein.
+
+ap3 Which HLA method is needed to match an unrelated stem cell donor?
+= High-resolution typing by sequencing
+- Low-resolution typing by antibodies
+- Typing of HLA-A only
+- ABO blood grouping
+: The match is judged at the protein level at A, B, C and DRB1.
+
+ap3 Donor chimerism falls from 100% to 88% within a month in a patient treated for leukemia. What is the main concern?
+= Relapse or loss of the graft
+- Contamination with donor DNA
+- Expected recovery of the marrow
+- Reaction to the PCR reagents
+: Rising recipient cells need prompt attention. Test for the leukemia marker as well.
+
+ap3 Why is STR chimerism testing not possible after a transplant from an identical twin?
+= Donor and recipient have the same alleles
+- Twins do not carry STR loci
+- Twin cells never engraft
+- The donor cells lack DNA
+: No locus is informative.
+
+ap2 Which HLA allele is linked to ankylosing spondylitis?
+= B27
+- B*57:01
+- DQ2
+- A*31:01
+: DQ2 and DQ8 are linked to celiac disease.
+
+ap2 Match the HLA class to its features.
+[Class I] HLA-A, B and C | Shows peptides to CD8 T cells
+[Class II] HLA-DR, DQ and DP | Shows peptides to CD4 T cells
+: Class I is on all cells with a nucleus.
+
+@pgx
+ap1 Which gene matters most for clopidogrel?
+= CYP2C19
+- CYP2D6
+- VKORC1
+- TPMT
+: The enzyme turns the prodrug into its active form.
+
+ap1 Which HLA allele should be tested before carbamazepine in people of Southeast Asian descent?
+= HLA-B*15:02
+- HLA-B*57:01
+- HLA-B*58:01
+- HLA-B27
+: It carries a high risk of Stevens-Johnson syndrome.
+
+ap2 Which two genes explain most of the genetic difference in warfarin dose?
+= VKORC1 and CYP2C9
+- CYP2D6 and CYP2C19
+- TPMT and NUDT15
+- UGT1A1 and DPYD
+: VKORC1 is the drug's target, and CYP2C9 breaks the drug down.
+
+ap2 A patient is CYP2C19 *2/*2. What is the phenotype?
+= Poor metabolizer
+- Normal metabolizer
+- Rapid metabolizer
+- Ultrarapid metabolizer
+: Both copies have no function.
+
+ap2 A mother who breastfeeds is a CYP2D6 ultrarapid metabolizer and takes codeine. What is the danger?
+= Too much morphine reaches the baby
+- The codeine has no effect on pain
+- The mother develops a skin reaction
+- The baby's red cells burst
+: Codeine is a prodrug that CYP2D6 turns into morphine.
+
+ap2 Which gene should be tested before fluorouracil?
+= DPYD
+- CYP2C9
+- HLA-B
+- VKORC1
+: Low enzyme activity can lead to fatal toxicity.
+
+ap2 What does UGT1A1*28 have in its promoter?
+= Seven TA repeats
+- Six TA repeats
+- A deleted TATA box
+- Fifty-five CGG repeats
+: Six is normal. Seven lowers the amount of enzyme and raises the risk from irinotecan.
+
+ap3 A pharmacogenomic report shows CYP2D6 *1/*1, but the patient has severe side effects from a drug that CYP2D6 clears. What could explain this?
+= A strong CYP2D6 inhibitor is also being taken
+- The *1 allele means that no enzyme is made
+- The drug has changed the patient's genotype
+- The report was made from white blood cells
+: This is phenoconversion. A rare variant that the panel does not test is another possibility.
+
+ap3 Why must a CYP2D6 assay measure copy number?
+= The gene can be deleted or duplicated
+- The gene lies on the X chromosome
+- The gene is silenced by methylation
+- The gene expands over generations
+: *5 is a deletion, and extra copies make an ultrarapid metabolizer.
+
+ap3 Which marker is somatic and not germline?
+= ERBB2 amplification for trastuzumab
+- CYP2C19 *2 for clopidogrel
+- HLA-B*57:01 for abacavir
+- VKORC1 -1639G>A for warfarin
+: It is present only in the tumor, so tumor tissue must be tested.
+
+ap3 Which TWO patients are at risk of a drug effect that is too weak?
+= CYP2D6 poor metabolizer taking codeine
+= CYP2C19 poor metabolizer taking clopidogrel
+- CYP2C9 *3/*3 patient taking warfarin
+- TPMT-deficient patient taking mercaptopurine
+- DPYD-deficient patient taking capecitabine
+: Codeine and clopidogrel are prodrugs. The other three build up and cause harm.
+
+ap2 Match the drug to the gene.
+[Mercaptopurine] TPMT
+[Abacavir] HLA-B*57:01
+[Clopidogrel] CYP2C19
+[Codeine] CYP2D6
+: CPIC publishes a free guideline for each pair.

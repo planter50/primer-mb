@@ -1,0 +1,639 @@
+@nucleic
+sc1 Which base is found in RNA but not in DNA?
+= Uracil
+- Thymine
+- Cytosine
+- Adenine
+: RNA uses uracil in place of thymine.
+
+sc1 What kind of bond joins one nucleotide to the next in a DNA strand?
+= Phosphodiester
+- Hydrogen
+- Peptide
+- Glycosidic
+: The bond links the 3' OH of one sugar to the 5' phosphate of the next. Hydrogen bonds hold the two strands together.
+
+sc1 Which two bases are purines?
+= Adenine and guanine
+- Cytosine and thymine
+- Adenine and thymine
+- Guanine and cytosine
+: Pure As Gold: purines are A and G, with two rings each.
+
+sc2 Which 20-base duplex melts at the highest temperature?
+= One with 14 G-C pairs
+- One with 10 G-C pairs
+- One with 6 G-C pairs
+- One with 14 A-T pairs
+: G-C pairs have three hydrogen bonds and stack better, so they are harder to separate.
+
+sc2 Why is RNA broken down by sodium hydroxide while DNA is only denatured?
+= RNA has a 2' OH that attacks its own backbone
+- RNA has weaker phosphodiester bonds between its purines
+- RNA has uracil, which is cut out at high pH
+- RNA is always shorter, so it falls apart sooner
+: Under alkaline conditions the 2' OH reacts with the neighboring phosphate and cuts the strand. DNA has no 2' OH.
+
+sc2 A double-stranded genome contains 30% cytosine. What percentage is adenine?
+= 20%
+- 30%
+- 40%
+- 70%
+: G equals C, so together they are 60%. The remaining 40% is split between A and T.
+
+sc2 At which end of a strand can DNA polymerase add a nucleotide?
+= The end with a free 3' OH
+- The end with a free 5' phosphate
+- The end with a free 5' OH
+- Either end, if magnesium is present
+: Synthesis always extends from a 3' OH.
+
+sc2 DNA is heated slowly while absorbance at 260 nm is followed. What happens as the strands separate?
+= Absorbance rises
+- Absorbance falls
+- Absorbance stays the same
+- Absorbance moves to 280 nm
+: Single strands absorb more, because the bases are no longer stacked. This is the hyperchromic effect.
+
+sc1 A sugar joined to a base, with no phosphate, is called what?
+= A nucleoside
+- A nucleotide
+- A nucleosome
+- An oligonucleotide
+: Add one or more phosphates and it becomes a nucleotide.
+
+sc3 A single-stranded virus genome is 31% A, 19% U, 27% G and 23% C. What does this tell you?
+= The base ratios fit a single strand, since A does not equal U
+- The sample is mixed with host DNA, since the ratios do not match
+- The genome is double stranded, since the total is 100%
+- The measurement is wrong, since G must equal C in any virus
+: Chargaff's rule applies to double strands only.
+
+sc2 Sort each feature.
+[DNA] Deoxyribose | Thymine | Usually double stranded
+[RNA] Ribose | Uracil | Broken down by alkali
+: The 2' OH of ribose explains most differences in handling.
+
+@chrom
+sc1 Which proteins does DNA wrap around to form a nucleosome?
+= Histones
+- Topoisomerases
+- Transcription factors
+- Single-strand binding proteins
+: Eight histones form the core, and about 147 base pairs wrap around them.
+
+sc1 What repeat is found at the ends of human chromosomes?
+= TTAGGG
+- CGG
+- TATAAA
+- CCGG
+: Telomeres are thousands of copies of TTAGGG.
+
+sc2 Why are histones well suited to bind DNA?
+= They are rich in lysine and arginine, which are positive
+- They are rich in aspartate and glutamate, which are negative
+- They contain zinc fingers that read each base in turn
+- They carry a 5' cap that pairs with the promoter
+: The positive amino acids are attracted to the negative phosphate backbone.
+
+sc2 About how many haploid genome copies are in 5 ng of human DNA?
+= 1,500
+- 150
+- 5,000
+- 33,000
+: 1 ng is about 300 haploid copies, so 5 ng is about 1,500.
+
+sc2 What does the location 13q12 mean?
+= Long arm of chromosome 13, region 1, band 2
+- Short arm of chromosome 13, region 1, band 2
+- Long arm of chromosome 12, region 1, band 3
+- Chromosome 13, exon number 12
+: The letter q is the long arm, and p is the short arm.
+
+sc2 Which change opens chromatin and usually increases transcription?
+= Histone acetylation
+- CpG methylation of the promoter
+- Loss of all histone lysines
+- Addition of histone H1
+: Acetyl groups cancel the positive charge of lysine, so histones hold DNA less tightly.
+
+sc3 A mother has a mitochondrial variant in 20% of her blood cells' mitochondria. Her son has it in 85% and is ill. What explains the difference?
+= Heteroplasmy, with an uneven share passed on through the egg
+- Anticipation, with a repeat that grew in the next generation
+- Uniparental disomy of the mitochondrial chromosome
+- A second copy that was inherited from his father
+: An egg receives a small, random set of mitochondria, so the proportion can jump between generations.
+
+sc1 How many base pairs are in the human mitochondrial genome?
+= About 16,500
+- About 1,650
+- About 165,000
+- About 3.2 billion
+: It is a circle of 16,569 base pairs with 37 genes.
+
+sc2 Which chromosomes are acrocentric and carry ribosomal RNA genes on their short arms?
+= 13, 14, 15, 21 and 22
+- 1, 3, 16, 19 and 20
+- 4, 5, X, 9 and 11
+- 2, 6, 7, 8 and 12
+: They can fuse at the centromere, which is called a Robertsonian translocation.
+
+sc2 What usually causes trisomy 21?
+= Nondisjunction in meiosis
+- A balanced inversion
+- Unequal crossing over in one gene
+- Expansion of a trinucleotide repeat
+: Two copies of chromosome 21 fail to separate and go into the same egg or sperm.
+
+sc3 A bacterium that was sensitive to ampicillin becomes resistant after growing with another species. Its chromosome sequence is unchanged. What is most likely?
+= It gained a plasmid carrying a beta-lactamase gene
+- It lost its 16S ribosomal RNA genes to the other species
+- It developed a point mutation in its chromosomal DNA
+- It integrated a prophage in the middle of its chromosome
+: Plasmids are extrachromosomal and pass between bacteria by conjugation.
+
+sc2 Put these in order from smallest to largest.
++ Base pair
++ Codon
++ Exon
++ Gene
++ Chromosome
++ Genome
+: A codon is three bases, and an exon is usually 100 to 200 bases.
+
+@repl
+sc1 Which enzyme joins Okazaki fragments?
+= DNA ligase
+- DNA helicase
+- Primase
+- Topoisomerase
+: Ligase makes the final phosphodiester bond between fragments.
+
+sc1 Which enzyme separates the two strands at the replication fork?
+= Helicase
+- Ligase
+- Primase
+- Gyrase
+: In PCR, the 95 C step does the same job.
+
+sc2 What does semiconservative replication mean?
+= Each daughter molecule has one old and one new strand
+- One daughter molecule is all old and the other all new
+- Only half of the genome is copied in each cycle
+- Old and new pieces alternate along both strands
+: The classic experiment by Meselson and Stahl showed this with heavy nitrogen.
+
+sc2 Which activity gives a DNA polymerase the ability to proofread?
+= 3' to 5' exonuclease
+- 5' to 3' exonuclease
+- Endonuclease
+- RNase H
+: It steps back and removes the base just added when the pairing is wrong.
+
+sc2 Loss of which repair system causes microsatellite instability?
+= Mismatch repair
+- Nucleotide excision repair
+- Base excision repair
+- Homologous recombination
+: Slipped repeats are no longer corrected, so their lengths change.
+
+sc2 Which repair system removes thymine dimers made by sunlight?
+= Nucleotide excision repair
+- Mismatch repair
+- Direct ligation
+- Homologous recombination
+: A patch of the strand is cut out and filled in. Xeroderma pigmentosum is a defect in this system.
+
+sc2 Why is the lagging strand made in fragments?
+= Polymerase works only 5' to 3', and this strand opens the other way
+- Its primers are made of DNA, which has to be replaced often
+- Ligase cannot follow the fork on the leading strand
+- Its template is methylated, so the polymerase keeps stopping
+: As the fork opens, new primers have to be laid down again and again.
+
+sc3 A lab uses a polymerase without 3' to 5' exonuclease activity to clone a 3 kb gene. Several clones contain random base changes. What is the best fix?
+= Use a proofreading polymerase and fewer cycles
+- Use more magnesium and more cycles
+- Add UNG and dUTP to the reaction
+- Raise the primer concentration tenfold
+: Errors build up with each cycle. Proofreading enzymes such as Pfu correct most of them.
+
+sc2 During which phase of the cell cycle is nuclear DNA copied?
+= S
+- G1
+- G2
+- M
+: S stands for synthesis.
+
+sc2 Put the steps at a replication fork in order.
++ Helicase opens the helix
++ Primase lays down an RNA primer
++ Polymerase extends the primer
++ RNA primers are replaced by DNA
++ Ligase seals the gaps
+: On the lagging strand, this sequence repeats for each fragment.
+
+sc3 Match each repair defect to its result.
+[Mismatch repair] Lynch syndrome | Unstable microsatellites
+[Nucleotide excision repair] Xeroderma pigmentosum | Extreme sensitivity to sunlight
+[Homologous recombination] BRCA2-related cancer | Response to PARP inhibitors
+: Knowing the pathway tells you the test and, often, the treatment.
+
+@trans
+sc1 Which enzyme makes messenger RNA in human cells?
+= RNA polymerase II
+- RNA polymerase I
+- RNA polymerase III
+- Reverse transcriptase
+: Polymerase I makes most ribosomal RNA, and polymerase III makes transfer RNA.
+
+sc1 What is removed from a primary transcript during splicing?
+= Introns
+- Exons
+- The 5' cap
+- The poly(A) tail
+: Introns stay IN the nucleus, and exons EXit.
+
+sc2 The coding strand of a gene reads 5'-ATG GCT TAA-3'. What is the mRNA?
+= 5'-AUG GCU UAA-3'
+- 5'-UAC CGA AUU-3'
+- 5'-UUA AGC CAU-3'
+- 5'-AAU UCG GUA-3'
+: The mRNA matches the coding strand, with U in place of T.
+
+sc2 Which bases start and end nearly every human intron in the DNA?
+= GT at the start and AG at the end
+- AG at the start and GT at the end
+- AT at the start and TA at the end
+- CG at the start and GC at the end
+: Changes at these positions usually disturb splicing.
+
+sc2 How does rifampin stop bacteria?
+= It blocks RNA polymerase
+- It blocks DNA gyrase
+- It binds the 30S ribosome
+- It breaks the cell wall
+: It binds the beta subunit, which is coded by rpoB. Mutations there cause resistance.
+
+sc2 Which RNA makes up most of the total RNA in a cell?
+= Ribosomal RNA
+- Messenger RNA
+- Transfer RNA
+- MicroRNA
+: That is why the 28S and 18S bands stand out on a gel. mRNA is only a few percent.
+
+sc2 What does the 5' cap do for a messenger RNA?
+= Protects it and helps the ribosome bind
+- Marks the end of the coding region
+- Pairs with the anticodon of the first tRNA
+- Carries the signal that removes introns
+: The cap is a 7-methylguanosine joined through an unusual 5' to 5' bond.
+
+sc3 A variant changes the first base of intron 4 from G to A. The protein is much shorter than normal. What is the best explanation?
+= Exon 4 is spliced wrongly, which shifts the reading frame
+- The promoter is silenced, which stops all transcription
+- The stop codon in the last exon is changed to a coding one
+- The mRNA lacks a cap, so it is translated from the middle
+: The GT at the start of the intron is the splice donor. Losing it leads to a skipped exon or a kept intron.
+
+sc2 What does a microRNA usually do?
+= Lowers the amount of protein made from a target mRNA
+- Raises transcription from an upstream enhancer
+- Adds amino acids to the end of a new protein
+- Cuts introns out of the primary transcript
+: It pairs with the 3' untranslated region and blocks translation or triggers breakdown.
+
+sc3 In E. coli, what happens to the lac operon when lactose is present and glucose is absent?
+= It is transcribed at a high level
+- It is fully shut off by the repressor
+- It is transcribed only at a low level
+- It is copied onto a plasmid
+: Lactose removes the repressor, and low glucose allows the activator CAP to help the polymerase.
+
+sc2 Which TWO are added to eukaryotic mRNA after transcription begins?
+= 5' cap
+= Poly(A) tail
+- TATA box
+- Shine-Dalgarno sequence
+- Sigma factor
+: The TATA box is part of the promoter, and the last two are bacterial.
+
+@protein
+sc1 Which codon starts translation?
+= AUG
+- UGA
+- UAA
+- GUA
+: AUG codes for methionine.
+
+sc1 Which of these is a stop codon?
+= UAG
+- UGG
+- AUG
+- UAC
+: The three stop codons are UAA, UAG and UGA.
+
+sc2 What does it mean that the genetic code is degenerate?
+= Most amino acids have more than one codon
+- One codon can stand for several amino acids
+- Codons overlap by one base in most genes
+- The code changes from tissue to tissue
+: The third base often makes no difference, so many single base changes are silent.
+
+sc2 Which ribosome is found in bacteria?
+= 70S, made of 50S and 30S
+- 80S, made of 60S and 40S
+- 70S, made of 40S and 30S
+- 60S, made of 40S and 20S
+: S values do not add up, because they measure how fast a particle sinks.
+
+sc2 Which molecule carries the anticodon?
+= Transfer RNA
+- Messenger RNA
+- Ribosomal RNA
+- RNA polymerase
+: The anticodon pairs with the codon on the message.
+
+sc2 An mRNA of 5'-AUG UUU GGC UAA-3' is translated. How many amino acids are in the product?
+= 3
+- 4
+- 12
+- 2
+: AUG, UUU and GGC each add one. UAA stops and adds nothing.
+
+sc2 Which level of structure describes an alpha helix?
+= Secondary
+- Primary
+- Tertiary
+- Quaternary
+: Hydrogen bonds along the backbone form helices and sheets.
+
+sc2 Which amino acid can form a covalent bridge that holds a folded protein together?
+= Cysteine
+- Glycine
+- Proline
+- Lysine
+: Two cysteines form a disulfide bond.
+
+sc3 In bacteria, where does the ribosome bind to begin translation?
+= The Shine-Dalgarno sequence, a few bases before AUG
+- The 7-methylguanosine cap at the 5' end of the message
+- The TATA box, about 30 bases before the start
+- The poly(A) tail, which loops back to the start
+: It pairs with 16S rRNA. In eukaryotes the ribosome starts at the cap and scans.
+
+sc3 A tyrosine kinase inhibitor is designed for a leukemia protein. What does a tyrosine kinase do?
+= Adds phosphate groups to tyrosines on proteins
+- Removes tyrosine residues from the ends of proteins
+- Joins tyrosine to its matching transfer RNA
+- Cuts proteins next to each tyrosine residue
+: BCR::ABL1 is always on, so it keeps signaling the cell to divide.
+
+sc2 Put the steps of translation in order.
++ Small subunit binds the mRNA
++ Initiator tRNA pairs with AUG
++ Large subunit joins
++ Peptide bonds form as the ribosome moves
++ A stop codon brings in release factors
+: Start, build, stop.
+
+@mut
+sc1 A single base change turns a codon for an amino acid into a stop codon. What is this called?
+= Nonsense variant
+- Missense variant
+- Silent variant
+- Transition variant
+: The protein ends early.
+
+sc1 Which change is a transversion?
+= A to T
+- A to G
+- C to T
+- G to A
+: A transversion swaps a purine for a pyrimidine. A to G and C to T are transitions.
+
+sc2 A deletion removes 4 bases within an exon. What is the result?
+= A frameshift
+- An in-frame deletion
+- A missense change
+- A silent change
+: Four is not a multiple of three, so every codon after it is read wrongly.
+
+sc2 What does the prefix c. mean in c.35G>A?
+= Coding DNA reference sequence
+- Chromosomal position on the genome
+- Complementary DNA strand
+- Codon number in the protein
+: Position 1 is the A of the ATG start codon.
+
+sc2 Where is the variant c.316+1G>A?
+= The first base of the intron after coding base 316
+- The last base of the exon that contains base 316
+- The first base of the coding sequence after ATG
+- The first base after the stop codon of the gene
+: The + sign counts into the intron from the end of the exon.
+
+sc2 What does p.Trp24Ter mean?
+= Tryptophan 24 is replaced by a stop
+- Tryptophan 24 is replaced by threonine
+- Twenty-four tryptophans are deleted
+- Tryptophan is inserted after position 24
+: Ter means termination. It is also written with an asterisk or X.
+
+sc2 Which class of variant should not be used on its own to change a patient's care?
+= Variant of uncertain significance
+- Likely pathogenic variant
+- Pathogenic variant
+- Tier I somatic variant
+: The evidence is not enough either way. It may be reclassified later.
+
+sc3 A variant changes GGT to GGC in the middle of an exon. RNA studies show normal splicing. What is the best description?
+= A synonymous variant that is unlikely to matter
+- A frameshift variant that is likely to matter
+- A nonsense variant that shortens the protein
+- A splice variant that skips the entire exon
+: Both codons mean glycine. Silent changes matter only when they affect splicing or RNA stability.
+
+sc3 In the ACMG and AMP system, about how certain is a call of "likely pathogenic"?
+= More than 90%
+- More than 50%
+- Exactly 75%
+- More than 99.9%
+: "Likely" was defined as greater than 90% certainty in either direction.
+
+sc2 Match each HGVS term to its meaning.
+[del] Bases are lost
+[dup] A segment is copied next to itself
+[delins] Bases are lost and others put in their place
+[fs] The reading frame shifts
+: These short forms appear in almost every variant name.
+
+sc2 Which variant is a missense change?
+= c.350G>A p.(Arg117His)
+- c.1624G>T p.(Gly542Ter)
+- c.1521_1523del p.(Phe508del)
+- c.68_69del p.(Glu23ValfsTer17)
+: One amino acid is swapped for another. The others are nonsense, in-frame deletion and frameshift.
+
+sc3 A lab reports a somatic variant with an approved drug for the patient's tumor type. Which tier fits?
+= Tier I
+- Tier II
+- Tier III
+- Tier IV
+: Tier I has strong clinical significance. Tier III is unknown and Tier IV is benign or likely benign.
+
+@genetics
+sc1 Two carriers of the same recessive condition have a child. What is the chance that the child is affected?
+= 25%
+- 50%
+- 75%
+- 100%
+: One quarter affected, one half carriers, one quarter with neither variant.
+
+sc1 Which pattern is ruled out when a father passes the condition to his son?
+= X-linked
+- Autosomal dominant
+- Autosomal recessive
+- Polygenic
+: A father gives his son a Y chromosome, not an X.
+
+sc2 A healthy man has a brother with cystic fibrosis. What is the chance that he is a carrier?
+= 2 in 3
+- 1 in 2
+- 1 in 4
+- 1 in 25
+: He is not affected, so only three outcomes remain, and two of them are carriers.
+
+sc2 A recessive disease affects 1 in 10,000 people. About how common are carriers?
+= 1 in 50
+- 1 in 100
+- 1 in 200
+- 1 in 5,000
+: q is 1/100. Carriers are 2pq, which is about 2 x 0.01 = 0.02.
+
+sc2 A person has two different pathogenic variants in the same gene, one on each copy. What is this called?
+= Compound heterozygous
+- Homozygous
+- Hemizygous
+- Double homozygous
+: The variants are in trans, so neither copy works properly.
+
+sc2 A condition is passed from an affected mother to all of her children and never from an affected father. Which pattern fits?
+= Mitochondrial
+- X-linked recessive
+- Autosomal dominant
+- Imprinted autosomal
+: Mitochondria come from the egg.
+
+sc3 Of 100 people with a dominant variant, 70 show the disease. What does this describe?
+= Penetrance of 70%
+- Expressivity of 70%
+- Heteroplasmy of 70%
+- Allele frequency of 70%
+: Penetrance is the share who show the condition. Expressivity is how it varies among them.
+
+sc3 The allele frequency of a dominant variant is 0.01 in a population in Hardy-Weinberg equilibrium. About how many people carry at least one copy?
+= 2%
+- 1%
+- 0.01%
+- 4%
+: p squared + 2pq = 0.0001 + 0.0198 = about 2%.
+
+sc2 A woman carries an X-linked recessive variant, and her partner is unaffected. What is the chance that a son is affected?
+= 50%
+- 25%
+- 100%
+- 0%
+: Each son gets one of her two X chromosomes. The risk is 25% for each pregnancy when the sex is not known.
+
+sc3 Two pathogenic variants are found in a recessive gene. Testing the parents shows that both variants came from the mother. What does this mean?
+= The variants are in cis, so one copy still works
+- The variants are in trans, so the child is affected
+- The father is excluded as the biological parent
+- The child is homozygous for both of the variants
+: Both variants lie on the same copy. Parental testing shows the phase.
+
+sc2 Match the condition to its pattern of inheritance.
+[Autosomal dominant] Huntington disease
+[Autosomal recessive] Cystic fibrosis | Sickle cell disease
+[X-linked recessive] Duchenne muscular dystrophy
+: These four are among the most tested examples.
+
+@microbe
+sc1 Which gene makes Staphylococcus aureus resistant to methicillin?
+= mecA
+- vanA
+- rpoB
+- katG
+: It codes for PBP2a, which beta-lactams bind poorly.
+
+sc1 Which gene is most often sequenced to identify an unknown bacterium?
+= 16S rRNA
+- 18S rRNA
+- mecA
+- Cytochrome b
+: It has conserved regions for primers and variable regions that tell species apart.
+
+sc2 A bacteriophage carries a gene from one bacterium to another. What is this called?
+= Transduction
+- Transformation
+- Conjugation
+- Transposition
+: Transformation is uptake of free DNA, and conjugation needs contact between cells.
+
+sc2 Which virus needs a reverse transcription step before PCR?
+= Hepatitis C virus
+- Hepatitis B virus
+- Cytomegalovirus
+- Adenovirus
+: Hepatitis C has an RNA genome. The other three carry DNA.
+
+sc2 Two influenza A viruses infect the same pig cell and swap genome segments. What is this change called?
+= Antigenic shift
+- Antigenic drift
+- Phase variation
+- Transduction
+: Reassortment gives a sudden, large change. Drift is slow point mutation.
+
+sc2 Which gene group should you look for in a carbapenem-resistant Klebsiella?
+= blaKPC and NDM
+- mecA and mecC
+- vanA and vanB
+- erm and mef
+: These code for carbapenemases. VIM, IMP and OXA-48 are others.
+
+sc3 A two-target SARS-CoV-2 test shows strong amplification of ORF1ab but none of the S gene in many samples from one town. What is the best explanation?
+= A variant with a deletion under the S gene probe
+- Contamination of the S gene primers with amplicon
+- Heparin in the samples that blocks only one target
+- A loss of all viral RNA during the extraction step
+: A failure limited to one target, with the other strong, points to a sequence change in the virus.
+
+sc2 Why do RNA viruses usually change faster than DNA viruses?
+= Their polymerases do little or no proofreading
+- Their genomes are always larger than DNA genomes
+- Their genes are methylated in the host cell
+- Their capsids let mutagens reach the genome
+: Coronaviruses are a partial exception, since they have a proofreading enzyme.
+
+sc2 Which region is preferred to identify a mold by sequencing?
+= Internal transcribed spacer (ITS)
+- 16S ribosomal RNA gene
+- Insertion sequence IS481
+- Protein A (spa) gene
+: Fungi have 18S, 5.8S and 28S rRNA. The spacers between them vary between species.
+
+sc3 A Gram-positive coccus carries vanA. Which organism and resistance fit best?
+= Enterococcus faecium, resistant to vancomycin
+- Staphylococcus aureus, resistant to oxacillin
+- Streptococcus pyogenes, resistant to penicillin
+- Klebsiella pneumoniae, resistant to imipenem
+: vanA changes the cell wall target from D-Ala-D-Ala to D-Ala-D-Lac.
+
+sc2 Which TWO viruses have DNA genomes?
+= Human papillomavirus
+= Epstein-Barr virus
+- Hepatitis C virus
+- Respiratory syncytial virus
+- Norovirus
+: The other three have RNA genomes and need reverse transcription.

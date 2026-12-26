@@ -1,0 +1,641 @@
+@enzymes
+sc1 Which enzyme copies RNA into DNA?
+= Reverse transcriptase
+- RNA polymerase
+- DNA ligase
+- Terminal transferase
+: The product is called complementary DNA, or cDNA.
+
+sc1 Which metal ion does Taq polymerase need?
+= Magnesium
+- Calcium
+- Iron
+- Potassium
+: Mg2+ is a cofactor. EDTA binds it and can stop the reaction.
+
+sc2 Which activity of Taq polymerase cuts a hydrolysis (TaqMan) probe?
+= 5' to 3' exonuclease
+- 3' to 5' exonuclease
+- RNase H
+- Endonuclease
+: The enzyme meets the probe as it extends the primer and cuts it from the 5' end.
+
+sc2 What does uracil-N-glycosylase protect against?
+= Carryover of old amplicons made with dUTP
+- Contamination with DNA from another patient
+- Breakdown of RNA by enzymes on the skin
+- Inhibition of the polymerase by heme
+: It removes uracil from earlier PCR products. Natural DNA contains thymine and is left alone.
+
+sc2 An enzyme cuts G^AATTC. What kind of ends does it leave?
+= 5' overhangs
+- 3' overhangs
+- Blunt ends
+- Hairpin ends
+: EcoRI cuts between G and A on each strand, which leaves AATT single stranded at the 5' ends.
+
+sc2 About how often does an enzyme with a 6-base recognition site cut random DNA?
+= Every 4,096 bases
+- Every 256 bases
+- Every 1,296 bases
+- Every 65,536 bases
+: 4 to the power of 6 is 4,096.
+
+sc3 A digest shows unexpected extra fragments. The reaction had 12% glycerol and ran overnight with excess enzyme. What happened?
+= Star activity
+- Partial digestion
+- Methylation of the site
+- Heat inactivation
+: Too much glycerol, enzyme and time make restriction enzymes less specific. Partial digestion would leave larger pieces.
+
+sc3 HpaII does not cut a CCGG site, but MspI does. What does this show?
+= The inner cytosine is methylated
+- The site has been destroyed by a mutation
+- The DNA is single stranded at this site
+- The HpaII buffer had too much magnesium
+: Both enzymes recognize CCGG. HpaII is blocked by CpG methylation, and MspI is not.
+
+sc2 Which enzyme joins adapters to DNA fragments in an NGS library?
+= DNA ligase
+- Polynucleotide kinase
+- Alkaline phosphatase
+- Topoisomerase I
+: It forms a bond between a 3' OH and a 5' phosphate.
+
+sc2 Which TWO enzymes clean up a PCR product before Sanger sequencing?
+= Exonuclease I
+= Shrimp alkaline phosphatase
+- T4 DNA ligase
+- Reverse transcriptase
+- RNase H
+: The exonuclease removes leftover primers, and the phosphatase inactivates leftover dNTPs.
+
+sc2 Match the enzyme to its job.
+[Adds a 5' phosphate] Polynucleotide kinase
+[Removes a 5' phosphate] Alkaline phosphatase
+[Adds bases to a 3' end with no template] Terminal transferase
+[Digests proteins during extraction] Proteinase K
+: Kinases add phosphates, and phosphatases take them away.
+
+@design
+sc1 What length is typical for a PCR primer?
+= 18 to 25 bases
+- 5 to 10 bases
+- 50 to 75 bases
+- 100 to 150 bases
+: Long enough to be unique in the genome, short enough to bind quickly.
+
+sc1 What GC content is best for a primer?
+= 40 to 60%
+- 10 to 20%
+- 20 to 30%
+- 80 to 95%
+: Extremes make the Tm too low or lead to strong hairpins.
+
+sc2 Using the Wallace rule, what is the Tm of the primer ATGCATGCATGCATGCAT?
+= 52 C
+- 36 C
+- 60 C
+- 72 C
+: It has 10 A or T and 8 G or C. 2 x 10 + 4 x 8 = 52.
+
+sc2 Two primers have Tm values of 64 C and 60 C. What annealing temperature is a sensible start?
+= 55 C
+- 64 C
+- 70 C
+- 42 C
+: Start about 5 C below the lower Tm.
+
+sc2 Where in a primer does a mismatch do the most harm to amplification?
+= At the 3' end
+- At the 5' end
+- In the exact middle
+- Anywhere, with equal effect
+: The polymerase needs a paired 3' end to start. Allele-specific PCR uses this.
+
+sc2 The top strand at the right end of a target reads 5'-CCATGGTA-3'. Which reverse primer fits?
+= 5'-TACCATGG-3'
+- 5'-CCATGGTA-3'
+- 5'-GGTACCAT-3'
+- 5'-ATGGTACC-3'
+: The reverse primer is the reverse complement of the top strand.
+
+sc2 A gel shows a bright band below 50 bp in every lane, including the water control. What is it?
+= Primer-dimer
+- Genomic DNA
+- Contaminating amplicon
+- Uncut plasmid
+: Primers with matching 3' ends copy each other. It needs no template.
+
+sc3 How should the Tm of a TaqMan probe compare with that of its primers?
+= About 8 to 10 C higher
+- About 8 to 10 C lower
+- Exactly the same
+- At least 30 C higher
+: The probe has to be in place before the polymerase starts to extend.
+
+sc2 Which change raises the Tm of a duplex?
+= More salt in the buffer
+- More formamide in the buffer
+- A mismatch near the center
+- A shorter overlap between the strands
+: Salt shields the negative backbones. The other three lower the Tm.
+
+sc3 A new GBA1 assay reports many false heterozygotes. Sequencing shows that a pseudogene is also amplified. What is the best fix?
+= Move primers to bases that differ from the pseudogene
+- Lower the annealing temperature by several degrees
+- Double the number of cycles for the true gene
+- Add more template so that the gene outcompetes it
+: Primers whose 3' ends match only the real gene will not extend on the pseudogene.
+
+sc3 Why should you check a primer site for known SNPs?
+= A SNP under a primer can make one allele drop out
+- A SNP raises the amount of product from both alleles
+- A SNP makes the primer bind to its own 3' end
+- A SNP changes the color of the reporter dye
+: If one allele does not amplify, a heterozygote looks homozygous.
+
+@extract
+te1 Where is DNA after extraction with phenol and chloroform at pH 8?
+= Upper aqueous layer
+- Lower organic layer
+- White interphase
+- Pellet at the bottom
+: Proteins are held in the interphase and the organic layer.
+
+te1 Which blood cells provide the DNA in a whole blood extraction?
+= White blood cells
+- Red blood cells
+- Platelets
+- All cells equally
+: Mature human red cells and platelets have no nucleus.
+
+te2 In a silica column method, when does DNA bind to the silica?
+= In high chaotropic salt
+- In low-salt buffer
+- In pure water
+- In 70% ethanol with no salt
+: High salt removes water from both surfaces, so DNA sticks. Low salt releases it.
+
+te2 What is the job of proteinase K?
+= To digest proteins, including nucleases
+- To remove RNA from a DNA preparation
+- To cut DNA into pieces that fit the column
+- To bind magnesium and stop DNases
+: It works well with SDS at about 56 C.
+
+te2 Which substance from blood inhibits Taq polymerase?
+= Heme
+- Glucose
+- Sodium
+- Cholesterol
+: Heme from red cells is a classic inhibitor. That is why red cells are lysed and washed away first.
+
+te2 What does EDTA in TE buffer do for stored DNA?
+= Binds magnesium, so DNases cannot work
+- Keeps the pH steady at 8.0 during storage
+- Digests any protein that is still present
+- Breaks down RNA that came through the column
+: Tris keeps the pH. EDTA takes away the cofactor of DNases.
+
+te2 Total RNA is needed, but the prep contains genomic DNA. Which step solves this?
+= Treat with DNase, then remove the enzyme
+- Treat with RNase A, then heat the tube
+- Wash the column with more ethanol buffer
+- Elute with a larger volume of water
+: On-column DNase is common. RNase A would destroy the RNA you want.
+
+te2 At which pH does phenol extraction keep RNA in the aqueous layer and move DNA out of it?
+= Acid, about 4.5
+- Neutral, about 7.0
+- Alkaline, about 8.0
+- Strongly alkaline, about 12
+: At acid pH, the phosphates of DNA are neutralized and it moves to the interphase.
+
+te3 DNA from an FFPE block gives good results for a 100 bp amplicon and none for a 600 bp amplicon. Why?
+= Formalin has broken the DNA into short pieces
+- Formalin has turned the DNA into RNA
+- Paraffin prevents primers from binding to long targets
+- The 600 bp primers are always less specific
+: Design short amplicons for fixed tissue.
+
+te3 A column elution fails in PCR, but works after sitting open at 56 C for ten minutes. What was the likely problem?
+= Leftover ethanol from the wash
+- Leftover RNase from the lysis
+- Too much DNA on the column
+- Too little proteinase K at the start
+: Ethanol inhibits PCR and also makes samples float out of gel wells. A dry spin prevents it.
+
+te2 Which method is best suited to an automated extractor for 96 samples?
+= Magnetic beads
+- Phenol-chloroform
+- Cesium chloride gradient
+- Boiling with Chelex
+: Magnets hold the beads while robots change liquids. No spinning is needed.
+
+te2 Put the steps of a silica column extraction in order.
++ Lyse the cells
++ Load in high salt with ethanol
++ Wash with ethanol buffer
++ Spin the empty column dry
++ Elute in low-salt buffer
+: Bind, wash, dry, elute.
+
+@quant
+te1 At which wavelength do nucleic acids absorb most strongly?
+= 260 nm
+- 230 nm
+- 280 nm
+- 320 nm
+: Proteins absorb at 280 nm, and many salts and solvents at 230 nm.
+
+te1 What A260/A280 ratio is expected for pure DNA?
+= 1.8
+- 1.0
+- 1.4
+- 2.8
+: Pure RNA is about 2.0.
+
+te2 A DNA sample diluted 1:50 has an A260 of 0.20. What is the concentration of the stock?
+= 500 ug/mL
+- 400 ug/mL
+- 250 ug/mL
+- 10 ug/mL
+: 0.20 x 50 ug/mL x 50 = 500 ug/mL.
+
+te2 An RNA sample diluted 1:25 has an A260 of 0.40. What is the concentration of the stock?
+= 400 ug/mL
+- 500 ug/mL
+- 330 ug/mL
+- 16 ug/mL
+: 0.40 x 40 x 25 = 400. Using 50 would give 500, which is the DNA factor.
+
+te2 A DNA prep has an A260/A280 of 1.45. What is the most likely contaminant?
+= Protein
+- RNA
+- Sodium chloride
+- Magnesium
+: Protein absorbs at 280 nm, which lowers the ratio.
+
+te2 A DNA prep has an A260/A280 of 1.8 and an A260/A230 of 0.6. What should you suspect?
+= Leftover guanidine salt
+- Leftover proteinase
+- Degraded DNA
+- Contaminating RNA
+: Guanidine, phenol and carbohydrates absorb near 230 nm.
+
+te2 Why is fluorometry preferred before NGS library preparation?
+= The dye reports only double-stranded DNA
+- The dye shows the purity ratio of the sample
+- The instrument also measures fragment size
+- The method needs no standards or blank
+: Absorbance also counts RNA, free nucleotides and single strands.
+
+te2 What does an RNA integrity number of 2 mean?
+= The RNA is badly degraded
+- The RNA is almost fully intact
+- The RNA is contaminated with DNA
+- The RNA has two ribosomal bands
+: The scale runs from 1 (degraded) to 10 (intact).
+
+te3 A lab must judge RNA from FFPE tissue before sequencing. Which measure is most useful?
+= DV200, the share of fragments over 200 bases
+- RIN, based on the two ribosomal RNA bands
+- A260/A280, the ratio of nucleic acid to protein
+- A320, the background from cloudiness
+: Fixed RNA has no clear ribosomal bands, so RIN is low for every sample.
+
+te2 A run of total RNA on a gel shows 28S and 18S bands of equal brightness and a smear below them. What does this mean?
+= Partial degradation
+- Perfect quality
+- DNA contamination
+- Too little dye in the gel
+: In intact RNA the 28S band is about twice as bright as the 18S band.
+
+te3 A sample reads 120 ng/uL on a spectrophotometer and 18 ng/uL with a double-strand dye. PCR yields are low. What should you do?
+= Trust the dye value and add more sample
+- Trust the absorbance and add less sample
+- Average the two values and carry on
+- Repeat the PCR with fewer cycles
+: Much of the absorbance comes from something other than double-stranded DNA.
+
+te2 Match the reading to its meaning.
+[Protein present] A260/A280 of 1.4
+[Salt or phenol present] A260/A230 of 0.9
+[Clean DNA] A260/A280 of 1.8 with A260/A230 of 2.1
+[RNA in the DNA prep] A260/A280 of 2.1
+: Use both ratios together.
+
+@gel
+te1 Toward which electrode does DNA move in a gel?
+= Positive (anode)
+- Negative (cathode)
+- Whichever is closer to the wells
+- Neither, unless a dye is added
+: The phosphate backbone is negative.
+
+te1 Which fragment travels farthest in an agarose gel?
+= 200 bp
+- 500 bp
+- 1,000 bp
+- 5,000 bp
+: Small pieces slip through the pores more easily.
+
+te2 You need a sharp view of 100 and 150 bp products. Which gel is best?
+= 3% agarose
+- 0.7% agarose
+- 1% agarose
+- Pulsed-field agarose
+: More agarose means smaller pores and better separation of small fragments.
+
+te2 Uncut plasmid is run on a gel. Which form usually runs fastest?
+= Supercoiled
+- Linear
+- Nicked circle
+- Multimers
+: It is the most compact.
+
+te2 What does ethidium bromide do?
+= Slides between base pairs and glows under ultraviolet light
+- Breaks the hydrogen bonds between paired strands
+- Adds weight to the sample, so that it sinks in the well
+- Binds the phosphates and gives DNA a positive charge
+: It is a mutagen, so handle it with nitrile gloves.
+
+te2 Which method separates DNA fragments of 500 kb?
+= Pulsed-field gel electrophoresis
+- Capillary electrophoresis
+- 12% polyacrylamide gel
+- 2% agarose gel
+: A field that keeps changing direction lets very large molecules separate.
+
+te3 A gel was run in distilled water by mistake. What do you expect to see?
+= DNA hardly moves from the wells
+- DNA runs off the end of the gel
+- Bands are sharp but upside down
+- Small fragments move slower than large ones
+: Without ions, almost no current flows through the gel.
+
+te3 A capillary run shows no sample peaks and no size standard peaks in one well. What is the most likely cause?
+= Failed injection
+- No template in the PCR
+- Wrong primers in the PCR
+- Homozygous deletion
+: The size standard is added to every well. If it is missing too, nothing entered the capillary.
+
+te2 What does a denaturing gel contain that a native gel does not?
+= Urea or formamide
+- Ethidium bromide
+- Glycerol
+- Bovine serum albumin
+: They keep strands apart, so that DNA separates by length alone.
+
+te3 A strong green peak has a small red peak at exactly the same size. What is the red peak?
+= Pull-up from overlapping dye colors
+- A true allele from a second person
+- Stutter from polymerase slippage
+- A primer-dimer in the red channel
+: Reduce the product or repeat the spectral calibration. Stutter would be one repeat shorter.
+
+te2 Put uncut plasmid forms in order from fastest to slowest in a usual agarose gel.
++ Supercoiled
++ Linear
++ Nicked circle
+: The tight form runs ahead, and the open circle drags.
+
+@hyb
+te1 What does a Southern blot detect?
+= DNA
+- RNA
+- Protein
+- Lipid
+: Southern DNA, Northern RNA, Western protein.
+
+te1 Which change makes hybridization conditions more stringent?
+= Higher temperature
+- Higher salt
+- Less formamide
+- Longer wash at room temperature
+: Hot and not salty is strict.
+
+te2 A blot shows a strong band and high background everywhere. Which step was probably left out?
+= Prehybridization with blocking DNA
+- Denaturation with sodium hydroxide
+- Restriction digestion of the sample
+- Transfer from the gel to the membrane
+: Blocking fills empty sites on the membrane, so the probe cannot stick to them.
+
+te2 Why is the gel treated with sodium hydroxide before a Southern transfer?
+= To make the DNA single stranded
+- To cut the DNA into small pieces
+- To remove proteins from the gel
+- To fix the DNA to the membrane
+: A probe can bind only to single strands. Acid depurination is what breaks large pieces.
+
+te2 In interphase FISH with dual-fusion BCR and ABL1 probes, what is the typical pattern in a CML cell?
+= One red, one green and two fusions
+- Two red and two green
+- Two red, two green and two fusions
+- One fusion only
+: The normal chromosomes 9 and 22 give one red and one green. The two derivative chromosomes give fusions.
+
+te2 A break-apart probe for ALK shows separate red and green signals beside one fused signal. What does this mean?
+= One copy of ALK is rearranged
+- Both copies of ALK are normal
+- Both copies of ALK are deleted
+- ALK is amplified many times
+: The probes lie on both sides of the gene and are split when it breaks.
+
+te3 Why is contamination with amplicons rare in a branched DNA assay?
+= It multiplies the signal and never copies the target
+- It destroys all uracil-containing DNA before each run
+- It is always run in a room with negative pressure
+- It uses a polymerase with high fidelity
+: Branched probes carry many labels. The number of target molecules does not change.
+
+te2 In a reverse dot blot, what is fixed to the membrane?
+= Unlabeled probes
+- Labeled patient DNA
+- Restriction enzymes
+- Antibodies to DNA
+: Labeled PCR product is added and binds to the matching spots, so one strip can test many variants.
+
+te2 Which method captures RNA-DNA hybrids with an antibody?
+= Hybrid capture
+- Southern blot
+- Branched DNA
+- Ligase chain reaction
+: An RNA probe binds HPV DNA, and the antibody recognizes the hybrid.
+
+te3 A probe binds well to its target, but also to a related gene with 85% identity. Which wash would remove the extra signal?
+= 65 C in 0.1x SSC
+- 42 C in 2x SSC
+- 25 C in 5x SSC
+- 37 C in 6x SSC
+: High temperature and low salt keep only the best matches.
+
+te2 Put the steps of a Southern blot in order.
++ Digest the DNA
++ Run the gel
++ Denature in the gel
++ Transfer to a membrane
++ Hybridize with the probe
++ Wash and detect
+: Digest, separate, transfer, probe.
+
+@manip
+te1 What does bisulfite do to an unmethylated cytosine?
+= Changes it to uracil
+- Changes it to guanine
+- Adds a methyl group to it
+- Leaves it unchanged
+: After PCR, uracil is read as T. Methylated cytosine stays C.
+
+te1 Which enzyme adds a labeled phosphate to the 5' end of an oligonucleotide?
+= T4 polynucleotide kinase
+- Terminal transferase
+- Alkaline phosphatase
+- Klenow fragment
+: Terminal transferase works on the 3' end.
+
+te2 After bisulfite treatment and PCR, a CpG site reads TG. What was the state of that cytosine?
+= Unmethylated
+- Methylated
+- Deleted
+- Hydroxylated
+: C became U and was then copied as T.
+
+te2 A 400 bp product contains one site for an enzyme, 150 bp from one end. The variant destroys the site. What does a heterozygote show?
+= 400, 250 and 150 bp
+- 250 and 150 bp
+- 400 bp only
+- 400 and 250 bp
+: The normal copy is cut into 250 and 150, and the variant copy stays at 400.
+
+te2 Which labeling method uses random hexamers and the Klenow fragment?
+= Random priming
+- Nick translation
+- 3' end labeling
+- 5' end labeling
+: Hexamers bind all over the template, and Klenow extends them with labeled nucleotides.
+
+te3 After bisulfite sequencing, cytosines outside CpG sites are still read as C in every sample. What is the likely problem?
+= Incomplete conversion
+- Complete methylation of the genome
+- Too many PCR cycles
+- Loss of the methylated strand
+: Cytosines outside CpG sites are rarely methylated, so they should all have changed to T.
+
+te3 A PCR-RFLP control known to have two normal copies shows a faint uncut band. What should you do?
+= Repeat the digestion, since it was incomplete
+- Report the control as a heterozygote
+- Accept the run, since the cut bands are stronger
+- Lower the amount of enzyme and repeat
+: Partial digestion looks like a heterozygote. Patient results from this run cannot be trusted.
+
+te2 Biotin on a probe is detected with which partner?
+= Streptavidin
+- Digoxigenin
+- Luciferase
+- Protein A
+: The binding is one of the strongest in nature. Streptavidin carries an enzyme or a dye.
+
+te2 In blue-white screening, what does a white colony mean?
+= The plasmid contains an insert
+- The plasmid has no insert
+- The cell took up no plasmid
+- The insert carries lacZ
+: The insert interrupts lacZ, so no blue color forms. Cells with no plasmid die on the antibiotic.
+
+te3 Methylation of the MGMT promoter is found in a glioblastoma. What does it predict?
+= Better response to temozolomide
+- Resistance to all alkylating drugs
+- Benefit from anti-HER2 therapy
+- A germline cancer syndrome
+: MGMT repairs the damage made by the drug. When its promoter is silenced, the damage stays.
+
+te2 Put the steps of a bisulfite methylation test in order.
++ Denature the DNA
++ Treat with sodium bisulfite
++ Desulfonate and clean up
++ Amplify with primers for converted DNA
++ Read C or T at each CpG
+: Only single-stranded DNA reacts, so it has to be denatured first.
+
+@other
+te1 What does MALDI-TOF measure to identify a bacterium?
+= Masses of its proteins
+- Sequence of its 16S gene
+- Its reaction with antibodies
+- Its growth on special media
+: Most peaks come from ribosomal proteins. The pattern is compared with a database.
+
+te1 In melting curve analysis with SYBR Green, what happens at the Tm?
+= Fluorescence drops sharply
+- Fluorescence rises sharply
+- The dye changes color
+- The polymerase stops working
+: The dye leaves the DNA as the strands separate.
+
+te2 Which change can a chromosomal microarray NOT detect?
+= A balanced translocation
+- A 2 Mb deletion
+- A trisomy
+- A 1 Mb duplication
+: Nothing is gained or lost, so the amount of DNA is normal. Use a karyotype.
+
+te2 In array CGH, what log2 ratio is expected for a deletion of one copy?
+= -1.0
+- 0
+- +0.58
+- +1.0
+: log2(1/2) = -1.
+
+te2 A SYBR Green melting curve shows a main peak at 86 C and a small one at 74 C. What is the small peak most likely to be?
+= Primer-dimer
+- Genomic DNA
+- A longer product
+- The internal dye standard
+: Short products melt at lower temperatures.
+
+te2 Which array can show copy-neutral loss of heterozygosity?
+= SNP array
+- Array CGH
+- Expression array
+- Protein array
+: It reads genotypes as well as copy number. Array CGH sees only a normal amount of DNA.
+
+te3 With probes that match the normal sequence, a sample shows peaks at both 65 C and 57 C. Controls: normal 65 C, variant 57 C. What is the genotype?
+= Heterozygous
+- Homozygous normal
+- Homozygous variant
+- Failed reaction
+: Both alleles are present, so both peaks appear.
+
+te3 High-resolution melting of an exon gives a curve that differs from normal. What should you do next?
+= Sequence the product
+- Report a pathogenic variant
+- Report a normal result
+- Repeat with a smaller dye amount
+: The method shows that something differs, but not what. It could be a harmless SNP.
+
+te2 MALDI-TOF reports "Escherichia coli" for a colony. Which organism is a known source of confusion?
+= Shigella
+- Pseudomonas
+- Staphylococcus
+- Candida
+: The two are so closely related that their protein patterns overlap. Use biochemical or serologic tests.
+
+te2 In time-of-flight analysis, which ions reach the detector first?
+= The lightest
+- The heaviest
+- The most negative
+- The most concentrated
+: All get the same energy, so light ions fly faster.
+
+te3 Match the clinical question to the best test.
+[Chromosomal microarray] Toddler with unexplained developmental delay
+[Karyotype] Couple with recurrent miscarriage
+[MALDI-TOF] Colony from a blood culture
+[High-resolution melting] Fast screen of one exon for any change
+: Choose by the size and type of change.

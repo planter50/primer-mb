@@ -1,0 +1,404 @@
+# bact | Bacteria, resistance and outbreaks
+> MRSA, *C. difficile*, tuberculosis, resistance genes and tracing outbreaks.
+## Why use a molecular test?
+Speed, and finding germs that grow slowly, need special media, or have been weakened by antibiotics. The main weakness: a nucleic acid test finds **live and dead** organisms alike, and does not give a full susceptibility profile.
+## MRSA
+Methicillin resistance comes from ***mecA*** (rarely *mecC*), which codes for **PBP2a**. The gene sits on a mobile element called **SCC*mec***, inserted near the gene ***orfX***.
+Screening tests aim at the **junction of SCC*mec* and *orfX***, so that *mecA* from a harmless staphylococcus in the same nose is not mistaken for MRSA.
+| Result | Possible reason |
+| Positive test, culture grows methicillin-**susceptible** *S. aureus* | **Empty cassette:** the element is there but *mecA* has been lost |
+| Negative test, culture grows MRSA | Variant junction, or *mecC* |
+## *Clostridioides difficile*
+Tests look for the toxin genes ***tcdB*** (toxin B) and *tcdA*. The PCR is very sensitive, but it shows only the **gene**, not that toxin is being made. Many people carry the organism without disease.
+- Test only **unformed stool** from patients with new diarrhea.
+- Do **not** repeat as a test of cure.
+- Many labs use steps: antigen (**GDH**) and toxin immunoassay first, then PCR if they disagree.
+The epidemic strain has several names: **ribotype 027**, NAP1 and BI. It makes more toxin because of a change in the regulator *tcdC*, and carries **binary toxin**.
+## Tuberculosis
+- A cartridge test finds *Mycobacterium tuberculosis* complex and **rifampin resistance (*rpoB*)** in about 2 hours.
+- Rifampin resistance is a marker for **multidrug resistance**, meaning resistance to isoniazid and rifampin.
+- Culture is still needed. It is more sensitive and gives a full susceptibility result.
+- Do not use the test to follow treatment, since DNA from dead bacteria stays for months.
+[sort] Match the gene to the resistance
+Methicillin: mecA
+Vancomycin: vanA
+Carbapenems: blaKPC | NDM
+Rifampin: rpoB mutation
+Isoniazid: katG mutation
+: The first four are often found by adding a gene. *rpoB* and *katG* resistance come from mutations in the organism's own genes.
+## Positive blood cultures and other panels
+Multiplex panels name the organism and some resistance genes about an hour after a blood culture turns positive. Always compare with the **Gram stain**. If they do not agree, look for a mixture, a contaminant or an organism that is not on the panel.
+**Group B streptococcus:** testing an enriched broth from a vaginal and rectal swab at 36 to 37 weeks of pregnancy.
+## Unknown bacteria
+Amplify and sequence **16S rRNA**. Some close species cannot be told apart this way, such as *E. coli* and *Shigella*, or members of the *Streptococcus mitis* group. Then use ***rpoB*** or another gene.
+## Molecular epidemiology
+Are these infections from the same source?
+| Method | How it compares strains | Notes |
+| **Whole-genome sequencing** | Counts differences in SNPs or in thousands of genes | Highest resolution. Used by **PulseNet** for outbreaks from food |
+| **PFGE** | Bands from rare-cutting enzymes | The old standard. Slow, hard to share |
+| **MLST** | Sequences of about **7 housekeeping genes** | Easy to compare between labs. Best for long-term spread |
+| **Ribotyping** | Size of spacers between rRNA genes | Common for *C. difficile* |
+| **Repetitive-element PCR** | Pattern of products between repeats | Fast, less repeatable |
+A good typing method can type every strain (**typeability**), gives the same answer again (**reproducibility**) and separates unrelated strains (**discriminatory power**).
+~ A positive molecular test is not the same as disease. MRSA in the nose, *C. difficile* genes in formed stool and tuberculosis DNA after treatment are all real findings that do not always need treatment.
+?q A nasal screen is positive for MRSA by PCR, but culture grows only methicillin-susceptible S. aureus. What could explain it?
+= The cassette is present but has lost the mecA gene
+* The PCR cannot detect S. aureus
+* The strain carries vanA in place of mecA
+* The culture medium destroyed the resistance gene
+: Junction assays detect where the cassette meets *orfX*. A strain with an empty cassette gives a positive PCR and grows as susceptible.
+
+# resp | Respiratory, gut and brain infections
+> Multiplex panels, influenza typing, SARS-CoV-2 and spinal fluid.
+## Syndromic panels
+One sample, many likely causes. Panels exist for **respiratory** samples, **stool**, **CSF**, **blood cultures** and **joint fluid**.
+- **For:** fast, broad, little hands-on time, closed system.
+- **Against:** cost, results for germs nobody suspected, and long **shedding** of dead virus after recovery.
+! A target that is **not on the panel cannot be found**. A negative panel does not rule out infection.
+## Respiratory viruses
+| Virus | Targets | Notes |
+| **Influenza A** | **Matrix (M) gene**, then **HA** for the subtype (H1, H3) | The M gene is conserved. HA changes quickly |
+| **Influenza B** | M, NS or HA | No subtypes, but lineages |
+| **RSV** | N or F gene, types A and B | Severe in infants and older adults |
+| **SARS-CoV-2** | N, E, S, **ORF1ab** | Use two or more targets in case one mutates |
+| **Rhinovirus and enterovirus** | 5' untranslated region | Many tests cannot tell them apart |
+An influenza A result that is positive for M but **negative for every H type** may mean low viral amount or a **new strain**, such as avian H5. Tell the public health lab promptly.
+**Best sample:** a **nasopharyngeal swab** in viral transport medium, early in the illness. Lower respiratory samples find more in severe pneumonia.
+## Bacteria in the airway
+- ***Bordetella pertussis:*** targets the insertion sequence **IS481**, with many copies per cell. It is very sensitive, but *B. holmesii* also carries it. Use a **polyester swab**, not cotton or calcium alginate.
+- ***Mycoplasma pneumoniae*** and ***Chlamydia pneumoniae*** are hard to grow, so PCR is preferred.
+- ***Legionella:*** PCR finds more than serogroup 1, which is all the urine antigen test finds.
+[sort] Match the target to the organism
+Influenza A: Matrix gene
+Pertussis: IS481
+SARS-CoV-2: ORF1ab
+Enterovirus: 5' untranslated region
+: Conserved regions make good general targets. Changing regions, such as hemagglutinin, are used for typing.
+## Brain and spinal fluid
+- **Herpes simplex virus** PCR on CSF is the test of choice for **HSV encephalitis**. It can be negative in the first days, so repeat it if suspicion stays high.
+- **Enterovirus** is the most common cause of viral meningitis.
+- **JC virus** in CSF supports progressive multifocal leukoencephalopathy.
+- Contamination matters here more than anywhere, since one false positive leads to serious treatment.
+## Gut
+- **Norovirus** is an RNA virus with genogroups I and II. It needs RT-PCR.
+- Shiga toxin genes ***stx1*** and ***stx2*** point to Shiga toxin-producing *E. coli*. Culture is still needed for typing in outbreaks.
+- After a positive stool panel, labs often do a **reflex culture** for *Salmonella* and *Shigella*, so that public health has an isolate.
+## Metagenomic sequencing
+Sequencing all nucleic acid in CSF or plasma can find rare or unexpected germs. Problems: most reads are **human**, reagents contain bacterial DNA ("kitome"), and interpretation is hard.
+?q A respiratory sample is positive for the influenza A matrix gene but negative for H1 and H3, with a strong signal. What should you do?
+= Contact the public health lab, since it may be a new subtype
+* Report influenza B
+* Report negative for influenza
+* Repeat with a stool sample
+: A strong M signal with no known H type may be a novel influenza A virus, such as an avian strain. That is reportable and needs further typing.
+
+# sti | Sexually transmitted infections and HPV
+> High-volume testing where small mistakes have big consequences.
+## Chlamydia and gonorrhea
+**Nucleic acid amplification tests (NAATs)** are recommended for ***Chlamydia trachomatis*** and ***Neisseria gonorrhoeae***. They are far more sensitive than culture.
+- **Best samples:** a **vaginal swab** (can be self-collected) for women and **first-catch urine** for men. First-catch means the first 20 to 30 mL, not midstream.
+- Throat and rectal swabs need a method that the lab has cleared or validated for those sites.
+- **Test of cure** by NAAT too early gives a false positive from dead organisms. Wait about **4 weeks**.
+| Organism | Common targets | Trouble spots |
+| *C. trachomatis* | **Cryptic plasmid** (7 to 10 copies per cell), 16S or 23S rRNA | A Swedish strain lost part of the plasmid and escaped some tests. Two targets solve this |
+| *N. gonorrhoeae* | *porA* pseudogene, *opa*, 16S rRNA | **Other Neisseria** in the throat share sequences and can cause false positives |
+| *Trichomonas vaginalis* | rRNA | Far more sensitive than a wet mount |
+| *Mycoplasma genitalium* | rRNA | Very hard to culture. **23S rRNA mutations** mean macrolide resistance |
+**Culture** for gonorrhea is still needed for **susceptibility testing** when treatment fails.
+[sort] Good or poor practice?
+Good: Vaginal swab collected by the patient | First-catch urine from a man
+Poor: Midstream urine after cleaning | NAAT as test of cure 1 week after treatment
+: Early urine flow carries the infected cells. Cleaning and midstream collection wash them away.
+!! For legal cases such as assault, follow a **chain of custody** and use the methods your jurisdiction accepts.
+## Human papillomavirus
+HPV is a small, circular, **double-stranded DNA** virus. High-risk types cause nearly all cervical cancer.
+- **High risk: 16 and 18** cause about 70% of cervical cancers. Others include 31, 33, 45, 52 and 58.
+- **Low risk: 6 and 11** cause genital warts.
+[order] Follow HPV toward cancer
+High-risk virus infects basal cells
+Viral DNA breaks in the E2 gene and joins the host genome
+Loss of E2 lets E6 and E7 be made freely
+E6 destroys p53 and E7 blocks RB
+Cells divide without control
+: Memory aid: **E6** goes with p53 (**6** before **7**, **p** before **R**), and **E7** goes with **RB**.
+| Test type | Target |
+| Hybrid capture | DNA with an RNA probe |
+| PCR with genotyping | L1, E6 or E7 DNA. Often reports 16 and 18 separately |
+| **mRNA test (TMA)** | **E6 and E7 mRNA**, which shows active oncogenes. Somewhat more specific |
+| Next-generation or in situ methods | Typing, or location in tissue |
+**Screening:** for ages 30 to 65 at average risk, current United States guidance prefers a **primary high-risk HPV test every 5 years**, and samples may be **collected by the patient**. For ages 21 to 29, a Pap test every 3 years is usual. The American Cancer Society starts HPV testing at 25.
+## Other infections
+- **Herpes simplex:** PCR of a lesion swab. Types 1 and 2 are told apart by probe or melting temperature.
+- **Syphilis:** mostly blood antibody tests, since *Treponema pallidum* does not grow in routine culture.
+- **Mpox:** PCR of a lesion swab, *Orthopoxvirus* and mpox-specific targets.
+?q Why can a chlamydia test give a false negative with the Swedish variant?
+= The strain has a deletion in the plasmid region that the primers target
+* The strain has no DNA
+* The strain has an RNA genome
+* The strain destroys Taq polymerase
+: Some tests aimed only at that part of the plasmid. Tests with two targets, or with ribosomal RNA, still find it.
+
+# viral | Viral loads, typing and resistance
+> HIV, hepatitis, CMV and the numbers that guide treatment.
+## Qualitative or quantitative?
+**Qualitative** tests answer yes or no, for diagnosis or blood screening. **Quantitative** tests (**viral load**) give a number, to follow treatment.
+**Log values:** a change of 1 log is tenfold. For HIV, a change of more than **0.5 log (about threefold)** is real. Smaller changes may be normal variation.
+[widget:viralload]
+Use the **same method** for one patient over time, since methods do not agree exactly.
+## HIV-1
+**Diagnosis** follows three steps:
+[order] Follow the HIV testing steps
+Antigen and antibody combination test
+If reactive, HIV-1 and HIV-2 antibody differentiation test
+If negative or unclear, HIV nucleic acid test
+: A reactive first test, a negative differentiation test and a **positive nucleic acid test** mean **acute HIV-1 infection**, before antibodies appear.
+| Marker | Appears about |
+| **RNA** | 10 days after infection |
+| p24 antigen | 2 weeks |
+| Antibody | 3 to 4 weeks |
+- **Goal of treatment:** below the limit of detection, usually under **20 to 50 copies/mL**.
+- **"Detected, below the limit of quantification"** means that virus was found but is too low to count.
+- **Babies** born to mothers with HIV are tested by **nucleic acid**, because the mother's **antibodies** cross the placenta and stay for up to 18 months or more.
+**Resistance:** sequence the ***pol*** gene, which holds **reverse transcriptase, protease and integrase**. The sample needs about **500 to 1,000 copies/mL**. Names give the normal amino acid, the position and the new one: **M184V** (lamivudine), **K103N** (efavirenz).
+**Genotype** testing reads the sequence. **Phenotype** testing grows the virus with the drug.
+**HLA-B*57:01** is checked before abacavir.
+## Hepatitis C
+- **Antibody first.** If reactive, test **HCV RNA**, ideally on the same sample (**reflex**).
+- Antibody positive and RNA **negative**: past, cleared infection or a false positive antibody. **Antibody stays after cure.**
+- **Cure (SVR12)** means no RNA **12 weeks** after treatment ends.
+- **Genotype** comes from the **5' untranslated region** and the core or **NS5B** region. Genotype 1 is the most common in the United States. The 5' region is best for **detection**, because it hardly changes.
+## Hepatitis B
+A DNA virus. **HBV DNA** guides the start and success of treatment. Reported in **IU/mL**. Resistance changes in the polymerase include **M204V/I** (YMDD, lamivudine). A **precore** mutation gives a negative HBeAg with high DNA.
+## Viruses after transplant
+| Virus | Sample | Why |
+| **CMV** | Plasma or whole blood | Guides early treatment. Plasma and blood values differ, so do not switch |
+| **EBV** | Blood | Rising load warns of post-transplant lymphoma |
+| **BK virus** | Plasma and urine | Damages a transplanted **kidney** |
+| **Adenovirus** | Blood, stool | Serious in children after stem cell transplant |
+CMV resistance is found in ***UL97*** and *UL54*. Results in **IU/mL** use the WHO standard, so labs can be compared better.
+[sort] RNA or DNA test?
+RNA, needs reverse transcription: HIV viral load | Hepatitis C | Influenza | Enterovirus
+DNA: CMV | BK virus | HPV genotyping | HSV in spinal fluid
+: Hepatitis B is a DNA virus even though it copies itself through RNA.
+?q A patient has a reactive HIV antigen/antibody test, a negative antibody differentiation test and an HIV-1 RNA of 2 million copies/mL. What does this mean?
+= Acute HIV-1 infection
+* A false positive first test
+* Long-standing, treated HIV-1 infection
+* HIV-2 infection
+: The virus and its antigen are present, but antibody has not formed yet. This is the most infectious stage.
+
+# heme | Leukemia and myeloid cancers
+> Fusions and mutations that name a disease, choose a drug and measure what is left.
+## Chronic myeloid leukemia
+**t(9;22)(q34;q11.2)**, the **Philadelphia chromosome**, joins ***BCR* and *ABL1***. The fusion protein is a **tyrosine kinase that never turns off**. Drug: **imatinib** and later tyrosine kinase inhibitors.
+| Protein | Fusion | Mostly in |
+| **p210** | e13a2 or e14a2 (**major** breakpoint) | **CML** |
+| **p190** | e1a2 (**minor** breakpoint) | **Ph+ ALL** |
+| p230 | e19a2 | Rare, CML with many neutrophils |
+**Monitoring** uses **quantitative RT-PCR** on blood, reported on the **International Scale (IS)**.
+[widget:cmlscale]
+- **Major molecular response (MR3): 0.1% IS or less**, a 3-log fall from the standard baseline.
+- MR4 is 0.01% and MR4.5 is 0.0032%. Some patients with a long deep response can stop treatment.
+- A clear rise leads to **kinase domain mutation** testing. **T315I** resists most drugs. Ponatinib and asciminib can work.
+! Know which method finds what. **Karyotype** shows t(9;22) and other changes. **FISH** finds about 1 cell in 100. **RT-qPCR** finds about 1 in 100,000.
+~ An assay built only for p210 will miss p190. Screen a new patient with a test that finds both, then follow with the right one.
+## Other myeloproliferative neoplasms
+| Gene | Disease |
+| ***JAK2* V617F** (exon 14) | **Polycythemia vera (about 95%)**, about half of essential thrombocythemia and myelofibrosis |
+| *JAK2* exon 12 | Polycythemia vera without V617F |
+| ***CALR* exon 9** (52-base deletion or 5-base insertion) | Essential thrombocythemia, myelofibrosis |
+| *MPL* W515 | The same two |
+| ***KIT* D816V** | Systemic mastocytosis |
+Rule out *BCR::ABL1* first, since CML can look the same under the microscope.
+## Acute myeloid leukemia
+| Change | Meaning |
+| **t(15;17) *PML::RARA*** | **Acute promyelocytic leukemia.** Emergency. Treated with **ATRA** and arsenic |
+| t(8;21) *RUNX1::RUNX1T1* | Favorable |
+| inv(16) *CBFB::MYH11* | Favorable |
+| ***NPM1*** 4-base insertion | Favorable if there is no *FLT3*-ITD. A good marker for residual disease |
+| ***FLT3*-ITD** | Higher risk of relapse. Targeted by midostaurin, quizartinib, gilteritinib |
+| *CEBPA* | Favorable |
+| *IDH1, IDH2* | Targeted drugs |
+| *TP53* | Very poor |
+***FLT3*-ITD** is an in-frame duplication of varying length, found by **PCR and capillary electrophoresis**. The **allelic ratio** is mutant peak area over normal peak area.
+[sort] Match the change to the disease
+CML: BCR::ABL1 p210
+Acute promyelocytic leukemia: PML::RARA
+Polycythemia vera: JAK2 V617F
+Systemic mastocytosis: KIT D816V
+: These four pairs come up again and again.
+## Residual disease and samples
+**Measurable residual disease (MRD)** is leukemia below what a microscope shows. For DNA use EDTA blood or marrow. RNA for *BCR::ABL1* is fragile, so process it quickly.
+?q A patient with CML has BCR::ABL1 of 0.08% on the International Scale. What is this called?
+= Major molecular response
+* Complete loss of response
+* Blast crisis
+* Primary resistance
+: 0.1% or lower is a major molecular response (MR3).
+
+# lymph | Lymphoma and clonality
+> Is this a reaction or a cancer? Gene rearrangements can tell.
+## Why lymphocytes are special
+Each B cell and T cell cuts and rejoins its receptor genes in its own way. **V, D and J segments** are joined, and **TdT** adds random bases at the joints. Every cell gets a product of a different length.
+- **Reactive (polyclonal):** many cells, many lengths. A **bell-shaped (Gaussian)** spread of peaks.
+- **Clonal:** one cell has multiplied. **One or two sharp peaks.**
+[widget:clonality]
+[order] Rearrange an immunoglobulin heavy chain gene
+D joins to J
+V joins to DJ
+TdT adds random bases at the joints
+The kappa light chain rearranges
+If kappa fails, lambda rearranges
+: RAG1 and RAG2 enzymes cut at the recombination signals.
+## Which gene to test
+| Suspected | Targets |
+| **B cell** | ***IGH*** (framework regions 1, 2, 3), ***IGK*** |
+| **T cell** | ***TRG*** (gamma), ***TRB*** (beta) |
+***TRG*** is useful because it rearranges early and stays, even in cells that make alpha-beta receptors. It has few segments, so it is easy to cover.
+**Limits**
+- **Clonal does not always mean cancer.** Small clones appear in infections, autoimmune disease and older people.
+- **Lineage infidelity:** a B-cell cancer may carry a *TRG* rearrangement.
+- **Too few cells** give a **false clone (pseudoclonality)**. Run in **duplicate**. A real clone gives the same peaks each time.
+- **Somatic hypermutation** changes primer sites in germinal center lymphomas, causing false negatives. Adding *IGK* helps.
+## Translocations
+| Change | Genes | Lymphoma |
+| **t(14;18)** | ***IGH::BCL2*** | **Follicular** (about 85%) |
+| **t(11;14)** | ***CCND1::IGH*** (cyclin D1) | **Mantle cell** |
+| **t(8;14)** | ***MYC::IGH*** | **Burkitt** |
+| t(2;5) | *NPM1::ALK* | Anaplastic large cell |
+| t(11;18) | *BIRC3::MALT1* | MALT |
+| *MYC* with *BCL2* | "Double hit" | High-grade B-cell |
+Most of these put an oncogene next to an **immunoglobulin enhancer** on chromosome **14q32**, so it is **overexpressed**. This differs from *BCR::ABL1*, which makes a **new fusion protein**.
+[sort] What does the translocation do?
+Overexpresses a normal protein: t(14;18) BCL2 | t(11;14) cyclin D1 | t(8;14) MYC
+Makes a fusion protein: t(9;22) BCR::ABL1 | t(15;17) PML::RARA | t(2;5) NPM1::ALK
+: Fusion proteins can be found with RT-PCR. For the first group, breakpoints are scattered, so **FISH** works better.
+## Single-gene markers
+- ***MYD88* L265P:** Waldenström macroglobulinemia (over 90%).
+- ***BRAF* V600E:** **hairy cell leukemia**.
+- **Chronic lymphocytic leukemia:** **deletion 17p or *TP53*** mutation means a poor outlook and poor response to chemotherapy. Deletion **13q** alone is favorable. **Unmutated *IGHV*** is worse than mutated.
+## Acute lymphoblastic leukemia
+- t(12;21) ***ETV6::RUNX1*** is common in children and favorable.
+- **t(9;22)** p190 needs a tyrosine kinase inhibitor.
+- ***KMT2A*** (11q23) in infants has a poor outlook.
+**Residual disease** can be followed with the patient's own clone by sequencing, flow cytometry or PCR. It is the strongest predictor of relapse.
+?q A TRG test on a tiny skin biopsy shows two strong peaks in the first run and two different peaks in the repeat. What does this suggest?
+= Pseudoclonality from too few T cells
+* A true T-cell lymphoma
+* A B-cell lymphoma
+* A failed size standard
+: With only a few T cells, chance decides which are amplified. A true clone gives the same peaks each time.
+
+# solid | Solid tumors
+> Breast, colon, ovary, lung and beyond: which gene, which drug, which method.
+## Two kinds of cancer genes
+- **Oncogenes** are switched **on** by one hit: point mutation, amplification or translocation. Examples: *KRAS, EGFR, BRAF, ERBB2, MYC*.
+- **Tumor suppressors** are lost, usually with **both** copies hit. Examples: *TP53, RB1, APC, BRCA1, PTEN*.
+## Breast
+***ERBB2* (HER2)** on chromosome 17 is amplified in about 15 to 20%. Drug: **trastuzumab**.
+[order] Test for HER2
+Immunohistochemistry first
+Score 0 or 1+ is negative
+Score 3+ is positive
+Score 2+ is unclear and goes to in situ hybridization
+: By dual-probe FISH, a ***HER2/CEP17* ratio of 2.0 or more with an average *HER2* copy number of 4.0 or more** is positive.
+[widget:her2]
+Also: *PIK3CA* (alpelisib and others), ***ESR1*** mutations after hormone therapy, *BRCA1/2* (PARP inhibitors), and expression panels such as the 21-gene score, which help to decide on chemotherapy.
+## Colon
+| Finding | Meaning |
+| ***KRAS* or *NRAS* mutation** (exons 2, 3, 4) | **No benefit** from anti-EGFR antibodies (**cetuximab, panitumumab**) |
+| ***BRAF* V600E** | Poor outlook. Suggests a **sporadic** tumor, not Lynch syndrome |
+| **MSI-high** or mismatch repair loss | **Immunotherapy** works. Think of Lynch syndrome |
+| *ERBB2* amplification | Targeted options |
+KRAS works **downstream** of EGFR. If KRAS is stuck on, blocking EGFR above it does nothing.
+[widget:pathway]
+## Lung (non-small cell)
+| Gene | Change | Drug group |
+| ***EGFR*** | **Exon 19 deletions, L858R** | Osimertinib and others |
+| *EGFR* **T790M** | Resistance to early drugs | Osimertinib |
+| ***ALK, ROS1, RET, NTRK*** | **Fusions** | Matched inhibitors |
+| *KRAS* **G12C** | Point mutation | Sotorasib, adagrasib |
+| *MET* | Exon 14 skipping | Capmatinib, tepotinib |
+| *BRAF* | V600E | BRAF with MEK inhibitors |
+Biopsies are small, so a **broad panel** with RNA for fusions saves tissue. If tissue is not available, test **plasma**.
+## Ovary and others
+- **Ovary:** *BRCA1/2* and **homologous recombination deficiency** predict benefit from **PARP inhibitors**.
+- **Melanoma:** *BRAF* V600E (about half), *NRAS*, *KIT*.
+- **Gastrointestinal stromal tumor:** ***KIT*** (exon 11) or ***PDGFRA***. Imatinib. *PDGFRA* D842V resists it.
+- **Glioma:** ***IDH1* R132H**, **1p/19q codeletion** (oligodendroglioma), ***MGMT* methylation**, *TERT*.
+- **Thyroid:** *BRAF* V600E (papillary), *RET* (medullary).
+- **Sarcoma:** t(11;22) ***EWSR1::FLI1*** Ewing sarcoma. t(X;18) ***SS18::SSX*** synovial sarcoma. t(2;13) *PAX3::FOXO1* alveolar rhabdomyosarcoma.
+- **Neuroblastoma:** ***MYCN* amplification**, poor outlook.
+[sort] Match the finding to the drug
+Trastuzumab: ERBB2 amplification
+Osimertinib: EGFR exon 19 deletion
+Imatinib: KIT exon 11 mutation in GIST
+PARP inhibitor: BRCA1 mutation in ovarian cancer
+Temozolomide: MGMT promoter methylation in glioma
+: A test that decides on a drug is a **companion** or complementary diagnostic.
+## Liquid biopsy
+**Cell-free DNA** in plasma comes in pieces of about **166 bases** (one nucleosome and linker). Tumor DNA may be under 1% of it.
+- Use **plasma**, not serum. Serum holds normal DNA from white cells that burst in the clot.
+- Use a stabilizing tube, or separate EDTA plasma within a few hours, with **two spins**.
+- A **negative** result does not rule out a mutation. Test tissue.
+- **Clonal hematopoiesis** (mutations in aging blood cells, such as *DNMT3A* or *TET2*) can look like tumor DNA. Compare with white cells.
+?q A colon cancer has a KRAS G12D mutation. What does this mean for cetuximab?
+= It will not help, since signaling continues below EGFR
+* It will work better than usual
+* It can be used at double the dose
+* It has no known relation
+: Cetuximab blocks EGFR. Mutant KRAS keeps signaling whether or not EGFR is blocked.
+
+# hered | Hereditary cancer and MSI
+> Germline variants that run in families, and the tests that find them.
+## Germline or somatic?
+| | Germline | Somatic |
+| Where | Every cell | Tumor only |
+| Passed on | Yes | No |
+| Usual VAF | About **50%** | Depends on the tumor share |
+| Sample | Blood, saliva | Tumor tissue |
+**Knudson's two-hit idea:** in a hereditary cancer, one copy of a tumor suppressor is already lost at birth. Only **one more hit** is needed, so cancers appear **earlier** and often **on both sides**. Retinoblastoma (*RB1*) is the model. The second hit is often **loss of heterozygosity**.
+[widget:twohit]
+## Main syndromes
+| Syndrome | Gene | Cancers |
+| **Hereditary breast and ovarian** | ***BRCA1*** (17q21), ***BRCA2*** (13q13) | Breast, ovary, prostate, pancreas |
+| **Lynch** | ***MLH1, MSH2, MSH6, PMS2***, *EPCAM* deletion | Colon, uterus, ovary, stomach |
+| **Familial adenomatous polyposis** | ***APC*** | Hundreds of polyps, colon cancer by about 40 |
+| MUTYH-associated polyposis | *MUTYH* (**recessive**) | Colon |
+| **Li-Fraumeni** | ***TP53*** | Sarcoma, breast, brain, leukemia |
+| Multiple endocrine neoplasia type 2 | ***RET*** (an **oncogene**) | Medullary thyroid |
+| Cowden | *PTEN* | Breast, thyroid, uterus |
+| Von Hippel-Lindau | *VHL* | Kidney, blood vessel tumors |
+| Hereditary diffuse gastric | *CDH1* | Stomach, lobular breast |
+Three **founder variants** are common in people of Ashkenazi Jewish descent: *BRCA1* **185delAG** (c.68_69del) and **5382insC** (c.5266dup), and *BRCA2* **6174delT** (c.5946del).
+Large deletions make up part of *BRCA1* and Lynch variants, so testing needs **MLPA** or copy number analysis as well as sequencing.
+## Microsatellite instability
+When mismatch repair fails, short repeats change length. Compare **tumor with normal** DNA from the same person by PCR and capillary electrophoresis.
+[widget:msi]
+Common panel: five **mononucleotide** markers, such as BAT-25 and BAT-26.
+| Unstable markers (of 5) | Result |
+| 2 or more | **MSI-high** |
+| 1 | MSI-low |
+| 0 | Stable (MSS) |
+**Immunohistochemistry** for the four proteins gives the same kind of information. The proteins work in **pairs**:
+- **MLH1 with PMS2.** Loss of MLH1 also loses PMS2.
+- **MSH2 with MSH6.** Loss of MSH2 also loses MSH6.
+- PMS2 alone lost: suspect *PMS2*. MSH6 alone lost: suspect *MSH6*.
+[order] Work up a colon cancer that has lost MLH1 and PMS2
+Test for BRAF V600E or MLH1 promoter methylation
+If either is present, a sporadic tumor is likely
+If both are absent, offer germline testing for Lynch syndrome
+If a germline variant is found, offer testing to relatives
+: Most tumors with loss of MLH1 are **sporadic**, due to **methylation of the *MLH1* promoter**. *BRAF* V600E almost never occurs in Lynch tumors.
+[sort] Point toward Lynch or sporadic?
+Lynch syndrome: Loss of MSH2 and MSH6 | Colon cancer at 38 with an affected mother
+Sporadic: MLH1 promoter methylation | BRAF V600E
+: Loss of MSH2 is nearly always hereditary.
+## Before and after the test
+Genetic counseling and informed consent come first. Test an **affected** relative first if you can. A negative result in a healthy person is most useful when the family's variant is already known. A **VUS** should not change care.
+?q A colon tumor shows loss of MLH1 and PMS2 and carries BRAF V600E. What is the most likely explanation?
+= Sporadic cancer with MLH1 promoter methylation
+* Lynch syndrome from MSH2
+* Familial adenomatous polyposis
+* A failed stain for all four proteins
+: BRAF V600E goes with methylation of MLH1, which is an acquired change. Germline testing is usually not needed.

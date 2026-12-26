@@ -1,0 +1,448 @@
+# exam | How the MB(ASCP) exam works
+> Format, content, eligibility and what happens on the day.
+## At a glance
+| | |
+| Questions | **100** multiple choice, four options, one best answer |
+| Time | **2 hours 30 minutes**, about 90 seconds for each question |
+| Style | Computer adaptive. A right answer brings a harder question, a wrong answer an easier one |
+| Score | 100 to 999. **400 passes** |
+| Fee | $260, not refundable (checked December 2026) |
+| Where | Pearson VUE test centers |
+## What is on it
+These shares come from the ASCP content guideline revised **December 5, 2025**.
+[widget:domains]
+| Area | Share | Includes |
+| **Molecular science** | 20 to 25% | Nucleic acid chemistry, basic molecular theory, reagents and assay design, human and microbial genetics |
+| **Molecular techniques** | 30 to 35% | Isolation, labeling, separation and detection, amplification, sequencing, bioinformatics, melting, arrays, mass spectrometry |
+| **Laboratory operations** | 15 to 20% | Contamination, quality assurance, regulations, personnel, safety |
+| **Applications** | 30 to 35% | Infectious disease, oncology, genetics, identity, engraftment, pharmacogenomics |
+## How an adaptive exam feels
+- Questions are chosen so that you have **about a 50% chance** of getting each one right. It feels hard for everyone.
+- Harder questions are worth more, so your score is not a simple percentage.
+- You **cannot skip**. Choose an answer, and **flag** it if you are unsure.
+- After the last question you can **review and change** answers, if there is time left.
+- Some questions are being tried out and **do not count**. You cannot tell which.
+- There is an **onscreen calculator**.
+Questions come in three levels: **recall** a fact, **interpret** a result, or **solve a problem** with several steps. This site uses the same three.
+## Who can take it
+For United States certification, one of these:
+1. A current ASCP technologist or specialist certification **and** a bachelor's degree
+2. A bachelor's degree **and** a NAACLS-accredited diagnostic molecular science program, finished within the last 5 years
+3. A bachelor's degree in biological science or chemistry (or with 30 semester hours in biology and chemistry) **and** 1 year of full-time molecular laboratory experience within the last 5 years
+4. A master's or doctorate in a listed field **and** 6 months of experience within the last 5 years
+International routes lead to MB(ASCPi). Rules change, so check the ASCP page in the resources before you apply.
+## After you apply
+- You get a **3-month** window to take the exam.
+- A preliminary pass or fail shows on the screen. The official score comes by email **within 4 business days**.
+- If you do not pass, you can try again as early as **30 days** later, with a new application and fee. After **five** tries on one route, you need to qualify by another.
+- Certification is renewed every **3 years** with continuing education.
+## A plan that works
+[checklist] The last four weeks
+Read the ASCP content guideline and mark weak areas
+* Take a full practice exam and study every miss
+Practice lab math without notes until each problem takes under a minute
+Redraw the PCR controls table from memory
+Learn the translocations and the pharmacogenomics pairs with flashcards
+Take a second full practice exam
+* Check your ID: the name must match your admission letter
+Sleep, eat, and stop studying the evening before
+
+# formulas | Formulas and lab math
+> Every formula in the lessons, with one worked example each.
+## Concentration and dilution
+| Formula | Example |
+| **C1 x V1 = C2 x V2** | 10 uM from 100 uM in 50 uL: 10 x 50 / 100 = 5 uL |
+| **Grams = M x L x molecular weight** | 1 L of 0.5 M NaCl: 0.5 x 1 x 58.44 = 29.2 g |
+| **Total dilution = factors multiplied** | 1:10, then 1:20 = 1:200 |
+| **Percent (w/v) = grams in 100 mL** | 2% gel, 50 mL = 1 g |
+| **100 uM oligo: nmol x 10 = uL** | 28 nmol in 280 uL |
+[widget:dilution]
+## DNA and RNA
+| Formula | Example |
+| **ug/mL = A260 x factor x dilution** (50 DNA, 40 RNA, 33 single strand) | 0.2 x 50 x 10 = 100 |
+| **Copies = ng x 6.022 x 10^23 / (bp x 10^9 x 660)** | 1 ng of a 1,000 bp product = 9.1 x 10^8 copies |
+| **Human DNA: 1 ng = about 300 haploid copies** | 10 ng = 3,000 |
+| **Tm = 2(A + T) + 4(G + C)** | 10 and 10 = 60 C |
+| **Tm = 81.5 + 16.6 log[Na+] + 0.41(%GC) - 675/N** | For long duplexes |
+[widget:nanodrop]
+## PCR
+| Formula | Example |
+| **Copies = start x 2^n** | 10 copies, 10 cycles = 10,240 |
+| **Efficiency = 10^(-1/slope) - 1** | Slope -3.32 = 100% |
+| **Fold change = 2^-(delta delta Ct)** | Delta delta Ct of -2 = 4 times higher |
+| **Copies per droplet = -ln(negative share)** | 50% negative = 0.69 |
+[widget:stdcurve]
+## Tests and quality
+| Formula | Meaning |
+| **Sensitivity = TP / (TP + FN)** | Finds disease |
+| **Specificity = TN / (TN + FP)** | Clears healthy people |
+| **PPV = TP / (TP + FP)** | A positive is true |
+| **NPV = TN / (TN + FN)** | A negative is true |
+| **CV% = SD / mean x 100** | Spread of a control |
+| **Q = -10 log10(P)** | Q30 = 1 error in 1,000 |
+[widget:twobytwo]
+## Genetics and identity
+| Formula | Use |
+| **p + q = 1, p^2 + 2pq + q^2 = 1** | Hardy-Weinberg |
+| **Carriers = 2pq** | Recessive conditions |
+| **Percent donor = donor / (donor + recipient) x 100** | Chimerism |
+| **CPI / (CPI + 1)** | Probability of paternity |
+| **VAF = variant reads / all reads** | Sequencing |
+| **Expected VAF = tumor share / 2** | Heterozygous mutation, normal copy number |
+
+# methods | Compare the methods
+> What each method finds, and what it misses.
+## Which method finds which change?
+| Change | Good choices | Can miss it |
+| Known point mutation | Allele-specific PCR, real-time PCR, digital PCR | |
+| Unknown point mutation | Sequencing (Sanger, NGS) | Allele-specific PCR |
+| Rare variant under 1% | Digital PCR, NGS with molecular tags | Sanger |
+| Exon deletion | MLPA, array, NGS copy number | Sanger |
+| Balanced translocation | Karyotype, FISH, RNA sequencing | Array |
+| Fusion with unknown partner | RNA sequencing, break-apart FISH | RT-PCR for known pairs |
+| Long repeat expansion | Southern blot, triplet-primed PCR | Standard PCR, short-read NGS |
+| Methylation | Bisulfite methods, methylation-specific MLPA | Ordinary sequencing |
+| Copy-neutral loss of heterozygosity | SNP array | Array CGH, karyotype |
+| Aneuploidy | Karyotype, FISH, array | Sanger |
+## Lowest level each method can see
+| Method | Finds about |
+| Karyotype | 5 to 10% of cells (1 or 2 of 20) |
+| Interphase FISH | 1 to 5% of cells |
+| Sanger sequencing | 15 to 20% |
+| Pyrosequencing | 5% |
+| STR chimerism | 1 to 5% |
+| NGS panel | 1 to 5% |
+| NGS with molecular tags, digital PCR | 0.1% or less |
+| BCR::ABL1 by RT-qPCR | 0.001% |
+## Target or signal?
+| Amplifies the target | Amplifies the signal | Amplifies the probe |
+| PCR, TMA, NASBA, LAMP, SDA | Branched DNA, hybrid capture | MLPA, ligase chain reaction |
+
+# genes | Genes, variants and drugs
+> A searchable list of the genes in this site.
+## Look up a gene
+[glossary]
+ABL1 T315I :: Resistance to most kinase inhibitors in chronic myeloid leukemia. Ponatinib and asciminib are options.
+ALK :: Fusions in lung cancer. t(2;5) with NPM1 in anaplastic large cell lymphoma.
+APC :: Familial adenomatous polyposis. Dominant.
+BCR::ABL1 :: t(9;22). p210 in chronic myeloid leukemia, p190 in Ph-positive acute lymphoblastic leukemia.
+BRAF V600E :: Melanoma, colon, papillary thyroid cancer, hairy cell leukemia.
+BRCA1, BRCA2 :: Hereditary breast and ovarian cancer. Benefit from PARP inhibitors.
+CALR :: Exon 9 changes in essential thrombocythemia and myelofibrosis.
+CCND1 :: t(11;14), mantle cell lymphoma.
+CFTR :: Cystic fibrosis. F508del is the most common variant.
+CYP2C19 :: Clopidogrel. *2 and *3 have no function, *17 has more.
+CYP2C9, VKORC1 :: Warfarin dose.
+CYP2D6 :: Codeine, tramadol, tamoxifen. Copy number matters.
+DMD :: Duchenne and Becker muscular dystrophy. Deletions of exons.
+DMPK :: Myotonic dystrophy type 1. CTG repeat.
+DPYD :: Toxicity of fluorouracil and capecitabine.
+EGFR :: Exon 19 deletions and L858R respond to drugs. T790M is a resistance mutation.
+ERBB2 (HER2) :: Amplified in breast and stomach cancer. Trastuzumab.
+EWSR1::FLI1 :: t(11;22), Ewing sarcoma.
+F2 G20210A :: Prothrombin variant in the 3' untranslated region.
+F5 R506Q :: Factor V Leiden, c.1601G>A.
+FLT3-ITD :: Acute myeloid leukemia with a higher risk of relapse.
+FMR1 :: Fragile X. CGG repeat.
+FXN :: Friedreich ataxia. GAA repeat, recessive.
+GBA1 :: Gaucher disease. N370S and L444P.
+HBA1, HBA2 :: Alpha-thalassemia. Mostly deletions.
+HBB :: Sickle cell disease, hemoglobin C, beta-thalassemia.
+HEXA :: Tay-Sachs disease.
+HFE :: Hemochromatosis. C282Y, H63D.
+HLA-B*15:02 :: Carbamazepine skin reactions.
+HLA-B*57:01 :: Abacavir hypersensitivity.
+HLA-B*58:01 :: Allopurinol skin reactions.
+HTT :: Huntington disease. CAG repeat.
+IDH1 R132H :: Glioma and acute myeloid leukemia.
+IGH :: B-cell clonality and many lymphoma translocations.
+JAK2 V617F :: Polycythemia vera and other myeloproliferative neoplasms.
+KIT :: D816V in mastocytosis. Exon 11 in gastrointestinal stromal tumor.
+KRAS, NRAS :: Colon cancer: no benefit from anti-EGFR antibodies. KRAS G12C has its own drugs.
+MGMT :: Promoter methylation predicts response to temozolomide.
+MLH1, MSH2, MSH6, PMS2 :: Lynch syndrome and microsatellite instability.
+MPL W515 :: Essential thrombocythemia and myelofibrosis.
+MYC :: t(8;14), Burkitt lymphoma.
+MYCN :: Amplified in neuroblastoma with a poor outlook.
+MYD88 L265P :: Waldenstrom macroglobulinemia.
+NPM1 :: Four-base insertion in acute myeloid leukemia. Good marker for residual disease.
+PML::RARA :: t(15;17), acute promyelocytic leukemia. ATRA.
+RET :: Multiple endocrine neoplasia type 2, medullary thyroid cancer, lung fusions.
+SMN1, SMN2 :: Spinal muscular atrophy.
+SS18::SSX :: t(X;18), synovial sarcoma.
+TP53 :: Li-Fraumeni syndrome. Poor outlook in many cancers.
+TPMT, NUDT15 :: Mercaptopurine and azathioprine toxicity.
+TRG :: T-cell clonality.
+UBE3A :: Angelman syndrome.
+UGT1A1*28 :: Irinotecan toxicity.
+
+# numbers | Numbers to know
+> Cutoffs and values that come up in questions.
+## On the bench
+| What | Value |
+| Pure DNA, pure RNA (A260/A280) | 1.8, 2.0 |
+| Good A260/A230 | 2.0 to 2.2 |
+| PCR magnesium | 1.5 to 2.5 mM |
+| Primer length, GC | 18 to 25 bases, 40 to 60% |
+| Standard curve slope | -3.6 to -3.1 |
+| R squared | 0.99 or more |
+| UNG step | About 50 C |
+| LAMP temperature | 60 to 65 C |
+| TMA temperature | About 42 C |
+| RNA storage | -70 C or colder |
+## In the laboratory
+| What | Value |
+| Calibration verification | Every 6 months |
+| Competency | Twice in year one, then yearly |
+| Comparing instruments or methods | Twice a year |
+| Keep test records | 2 years |
+| Keep pathology reports | 10 years |
+| Biosafety cabinet certification | Every year |
+| Bleach contact time | 10 minutes |
+| Eyewash | 15 minutes |
+## In the clinic
+| What | Value |
+| HIV load, real change | Over 0.5 log |
+| BCR::ABL1 major response | 0.1% IS or less |
+| HER2 FISH positive | Ratio 2.0 or more, and 4.0 or more copies |
+| MSI-high | 2 or more of 5 markers |
+| Fragile X premutation, full mutation | 55 to 200, over 200 |
+| Huntington, full penetrance | 40 or more |
+| CF carrier screening set | 100 variants |
+| CODIS loci | 20 |
+| Germline heterozygote VAF | About 50% |
+
+# steps | Procedures step by step
+> Checklists to read, then hide and recall. Your own lab's procedure always comes first.
+## Bench procedures
+[checklist] Set up a real-time PCR plate
+* Put on a clean coat and gloves in the reagent room
+Clean the hood with 10% bleach, then water or 70% ethanol
+Thaw reagents, mix gently and spin them down
+* Check lot numbers and expiration dates
+Calculate for all samples and controls plus 10%
+Add enzyme last and mix without bubbles
+Fill the plate and take it to the specimen area
+* Add water controls first, samples next, positive control last
+Seal the plate and spin it
+Choose the right program and save the plate map
+[checklist] Extract DNA from whole blood on a column
+* Check the tube, the label and two identifiers
+Mix the tube gently ten times
+Add proteinase K, sample and lysis buffer
+Heat at 56 C for 10 minutes
+Add ethanol and mix
+Load, spin and throw away the liquid
+Wash twice
+* Spin the empty column dry
+Elute with TE and wait 1 to 5 minutes before the spin
+* Include an extraction control
+[checklist] Read a real-time PCR run
+* Look at the no-template control first
+* Check that the positive control is in its range
+Check the shape of every curve, not only the Ct
+* Check the internal control of each negative sample
+Look at neighbors of strong positives
+Have a second person review the results
+Release or repeat, and document
+## Problems
+[checklist] Respond to contamination
+* Stop reporting
+Identify the first affected run
+Discard opened reagents
+Clean surfaces and equipment with bleach
+Run wipe tests
+* Repeat patient samples
+Correct any report that was already sent
+Find the cause and train staff
+[checklist] Before you release a patient result
+* Name and second identifier match
+* All controls passed
+Result is within the reportable range
+Units and reference are right
+Result fits the clinical question
+* Critical results are called with read-back
+
+# mnemonics | Memory aids
+> Short phrases for facts that are hard to hold on to.
+## Science
+| Phrase | Stands for |
+| **Pure As Gold** | Purines are A and G |
+| **CUT the pyramid** | Pyrimidines are C, U and T |
+| **Introns stay IN, exons EXit** | What leaves the nucleus |
+| **U Are Away, U Are Gone, U Go Away** | Stop codons UAA, UAG, UGA |
+| **Run to red** | DNA moves to the red (positive) electrode |
+## Techniques
+| Phrase | Stands for |
+| **SNoW DRoP** | Southern DNA, Northern RNA, Western protein |
+| **Hot and not salty** | High stringency |
+| **Fast-Q has quality** | FASTQ files |
+| **V for variant** | VCF files |
+| **Bisulfite makes bare C bow out** | Unmethylated C becomes T |
+## Clinic
+| Phrase | Stands for |
+| **6 before 7, p before R** | HPV E6 with p53, E7 with RB |
+| **P for paternal, P for Prader-Willi** | Paternal copy missing |
+| **SnNout, SpPin** | Sensitive, negative, rules out. Specific, positive, rules in |
+| **CGG, CAG, CTG** | Fragile X, Huntington, myotonic dystrophy |
+| **PMS2 follows MLH1, MSH6 follows MSH2** | Mismatch repair partners |
+
+# start | New to the lab? Start here
+> A ten-minute warm-up for people with no molecular background.
+## The big picture
+Cells store instructions in **DNA**, copy the part they need into **RNA**, and use it to build **proteins**. A molecular lab reads DNA or RNA to answer questions such as: Is this virus here? Does this tumor carry a certain mutation? Did this person inherit a condition?
+Nearly every test follows the same path.
+[order] Follow a sample through the lab
+Collect and label the sample
+Extract the DNA or RNA
+Amplify the piece of interest
+Detect the product
+Check the controls and report
+: Learn this path, and each lesson will have a place to fit.
+## Tiny amounts
+| Unit | Size |
+| 1 milliliter (mL) | 1/1,000 of a liter, about 20 drops |
+| **1 microliter (uL)** | 1/1,000 of a milliliter. Most PCRs hold 20 to 50 uL |
+| 1 microgram (ug) | One millionth of a gram |
+| **1 nanogram (ng)** | One billionth of a gram. A PCR needs 1 to 100 ng of human DNA |
+## Tools
+[cards]
+Micropipette :: Moves tiny volumes. Press to the first stop, take up liquid, then press to the second stop to push it out.
+Thermal cycler :: Heats and cools tubes for PCR.
+Real-time PCR instrument :: A thermal cycler with a camera that measures light in every cycle.
+Centrifuge :: Spins tubes so that heavier parts go to the bottom.
+Vortex :: Shakes tubes to mix them. Use gently with long DNA.
+Biosafety cabinet :: Filters air and protects you from germs.
+Fume hood :: Takes chemical vapors away.
+## Where to begin
+- Start with row A, **Molecular science**. The later rows build on it.
+- Take the baseline run on the home page. It shows which wells you can skip for now.
+- Learn ten flashcards a day. Many exam points are simple facts.
+- Do the math problems on paper first, and then check them here.
+
+# glossary | Glossary
+> Plain-language meanings. Type to search.
+## Terms
+[glossary]
+Adapter :: Short DNA joined to fragments so that a sequencer can hold and read them.
+Allele :: One version of a gene or marker.
+Allele dropout :: One allele fails to amplify, so a heterozygote looks homozygous.
+Amplicon :: The product of an amplification reaction.
+Aneuploidy :: A wrong number of chromosomes.
+Anneal :: Pair with a complementary strand.
+Antisense strand :: The template that RNA polymerase reads.
+ASR :: Analyte-specific reagent, a building block for a lab's own test.
+Autosome :: Any chromosome other than X or Y.
+BAM :: File of aligned reads.
+Barcode (index) :: Short tag that shows which sample a read came from.
+Baseline :: The background signal in early PCR cycles.
+CAP :: College of American Pathologists. Accredits laboratories.
+cDNA :: DNA copied from RNA.
+Cell-free DNA :: Short DNA pieces in plasma.
+Chimerism :: Cells from two people in one person, as after a transplant.
+CLIA :: The federal law and rules for laboratory testing on humans.
+CLSI :: Clinical and Laboratory Standards Institute. Writes guidelines.
+Clonal :: Descended from one cell.
+Codon :: Three bases that stand for an amino acid or stop.
+Companion diagnostic :: A test needed before a certain drug is used.
+Conserved :: Unchanged between strains or species.
+CpG :: A cytosine followed by a guanine. The usual place for methylation.
+Ct (Cq) :: The cycle at which a curve crosses the threshold.
+CV :: Coefficient of variation, spread as a percentage of the mean.
+ddNTP :: Nucleotide with no 3' OH. Ends a growing strand.
+Denature :: Separate the two strands.
+Dropout :: A target or allele that fails to give a signal.
+EDTA :: Binds magnesium. Used in blood tubes and TE buffer.
+Epigenetic :: Affects gene use without changing the sequence.
+Exon :: Part of a gene that stays in the mature mRNA.
+FASTQ :: File of reads with quality scores.
+FFPE :: Formalin-fixed, paraffin-embedded tissue.
+FISH :: Fluorescent probes on whole cells or chromosomes.
+Fusion gene :: Two genes joined into one.
+Germline :: Present in every cell, and can be passed to children.
+Haplotype :: A set of linked variants on one chromosome copy.
+Hemizygous :: Only one copy present, as for X genes in males.
+Heteroplasmy :: A mixture of mitochondrial DNA types.
+Heterozygous :: Two different alleles.
+HGVS :: The naming system for variants.
+Homozygous :: Two of the same allele.
+Imprinting :: Only the copy from one parent is active.
+Inhibitor :: Something that blocks the enzyme.
+Internal control :: A second target that shows that the reaction worked in that tube.
+Intron :: Part of a gene that is removed from the RNA.
+IVD :: In vitro diagnostic, cleared or approved for clinical use.
+LDT :: Laboratory-developed test.
+Library :: A set of DNA fragments with adapters, ready for sequencing.
+Limit of detection :: The lowest amount found in 95% of replicates.
+Loss of heterozygosity :: One of two different alleles is lost, often in a tumor.
+Master mix :: All shared PCR reagents in one tube.
+Methylation :: A methyl group added to cytosine. Often turns genes off.
+Microsatellite :: A short sequence repeated many times.
+MLPA :: A method that counts copies of many exons at once.
+MSI :: Microsatellite instability.
+Multiplex :: Several targets in one tube.
+NAAT :: Nucleic acid amplification test.
+NGS :: Next-generation sequencing.
+NTC :: No-template control.
+Oligonucleotide :: A short piece of DNA or RNA.
+Oncogene :: A gene that drives cancer when it is too active.
+Palindrome :: A sequence that reads the same on both strands, 5' to 3'.
+Penetrance :: The share of people with a genotype who show the condition.
+Plasmid :: A small circle of DNA apart from the bacterial chromosome.
+Polymorphism :: A common difference in sequence.
+Primer :: A short strand that shows the polymerase where to start.
+Prodrug :: A drug that works only after the body changes it.
+Proficiency testing :: Unknown samples from an outside group to check the lab.
+Pseudogene :: An inactive copy of a gene.
+Quencher :: Absorbs the light of a reporter dye close to it.
+Read depth :: How many reads cover a position.
+Reflex test :: A second test that the lab adds by rule after a certain first result.
+Reporter :: The dye that gives the signal.
+RUO :: Research use only.
+Sense strand :: The strand with the same sequence as the mRNA.
+SNP :: Single nucleotide polymorphism.
+Somatic :: Arises in body cells and is not inherited.
+STR :: Short tandem repeat.
+Stringency :: How strict the conditions for pairing are.
+Stutter :: A small peak one repeat shorter than the true allele.
+Threshold :: The signal level that decides the Ct.
+Tm :: The temperature at which half of the DNA is single stranded.
+Trans :: On opposite copies. Cis means on the same copy.
+Tumor suppressor :: A gene that prevents cancer. Usually both copies must be lost.
+UMI :: Unique molecular identifier.
+VAF :: Variant allele fraction.
+VCF :: File of variants.
+VUS :: Variant of uncertain significance.
+Wild type :: The usual version of a gene.
+
+# resources | Sources and free resources
+> Where the facts come from, and where to read more.
+## From ASCP
+[links]
+MB(ASCP) page :: https://www.ascp.org/boc/explore-credentials/view-all-credentials/MB :: Eligibility, fee and application
+MB content guideline (PDF) :: https://ascpcontentwebsite.blob.core.windows.net/boccontent/docs/default-source/explore-credentials/content-guidelines/ascp_ascpi_mb_content_guideline1408c6f2-46e1-47dc-a4c5-0a21ae655a4b.pdf?sfvrsn=fe677a6a_1 :: The official outline. Read it first
+MB reading list :: https://www.ascp.org/boc/explore-credentials/view-all-credentials/reading-lists/mb :: Books and articles that ASCP recommends
+About the examination :: https://www.ascp.org/boc/earn-a-credential/examination-process/about-the-examination :: How the adaptive exam and the scoring work
+## Rules and guidelines
+[links]
+CLIA regulations, 42 CFR Part 493 :: https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-493 :: The full federal rules
+CPIC guidelines :: https://cpicpgx.org/ :: Free guidance for each gene and drug pair
+HGVS nomenclature :: https://hgvs-nomenclature.org/ :: How to name a variant
+CDC HIV testing :: https://www.cdc.gov/hiv/guidelines/recommendations/technical-update-for-hiv.html :: Nucleic acid tests in the diagnostic steps
+ACMG practice resources :: https://www.acmg.net/ACMG/Medical-Genetics-Practice-Resources/Practice-Resources.aspx :: Variant classification and genetic testing
+## Free databases to explore
+[links]
+GeneReviews :: https://www.ncbi.nlm.nih.gov/books/NBK1116/ :: Expert chapters on inherited conditions
+ClinVar :: https://www.ncbi.nlm.nih.gov/clinvar/ :: Classified variants
+gnomAD :: https://gnomad.broadinstitute.org/ :: Variant frequencies in the population
+BLAST :: https://blast.ncbi.nlm.nih.gov/Blast.cgi :: Check what your primers match
+OMIM :: https://www.omim.org/ :: Genes and inherited conditions
+## Learn more
+[links]
+Learn.Genetics :: https://learn.genetics.utah.edu/ :: Virtual labs for PCR, gels and extraction
+NHGRI talking glossary :: https://www.genome.gov/genetics-glossary :: Spoken definitions
+## Books
+- Buckingham, *Molecular Diagnostics: Fundamentals, Methods, and Clinical Applications* (the usual course text)
+- Coleman and Tsongalis, *Diagnostic Molecular Pathology*
+- Stephenson, *Calculations for Molecular Biology and Biotechnology*
+Your library may have them. This site was written from general laboratory knowledge and the public sources above. It uses no real exam questions.

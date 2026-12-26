@@ -1,0 +1,674 @@
+@contam
+op1 Which room should have positive air pressure?
+= Reagent preparation
+- Product detection
+- Amplification
+- Waste storage
+: Air flows out, so nothing blows in. The amplicon room is kept at negative pressure.
+
+op1 Which control shows contamination of the PCR reagents?
+= No-template control
+- Positive control
+- Internal control
+- Extraction control
+: It contains everything except the sample.
+
+op2 Which solution destroys amplicons on a bench?
+= Fresh 10% bleach
+- 70% ethanol
+- 100% isopropanol
+- Sterile water
+: Alcohol disinfects but does not break down DNA.
+
+op2 A person has finished in the detection room and needs to prepare reagents. What is best?
+= Have someone else do it, or wait until the next day
+- Change gloves and go straight to the reagent room
+- Bring clean pipettes over from the detection room
+- Prepare the reagents in the detection room
+: Work moves one way. If there is no choice, change coat and gloves, and wash hands before entering.
+
+op2 What do aerosol-barrier tips prevent?
+= Droplets from entering the pipette
+- Evaporation from the tip
+- Binding of DNA to the plastic
+- Bubbles in the sample
+: A contaminated pipette barrel can spread DNA to every tube after it.
+
+op2 Six samples next to a very strong positive on the plate are weakly positive. What is the most likely cause?
+= Well-to-well splashing
+- An outbreak in one ward
+- Too much primer in the mix
+- A wrong baseline setting
+: Look at the plate map. Repeat the samples in new positions.
+
+op2 Ultraviolet light in a hood works poorly against which contaminant?
+= A dry amplicon of 80 bp
+- A wet drop of genomic DNA
+- A 3 kb plasmid in solution
+- A live bacterial culture
+: Short products have few pyrimidine pairs to join, and dry DNA reacts less.
+
+op3 The share of positive chlamydia tests rises from 6% to 19% in one week, with no change in patients. What is the best first action?
+= Suspect contamination, stop reporting and run wipe tests
+- Report an outbreak to the health department right away
+- Raise the cutoff so that the rate returns to about 6%
+- Switch to a new lot of swabs and carry on as before
+: A sudden jump should be treated as contamination until shown otherwise.
+
+op2 In which order should samples and controls be added to a plate?
+= Water control wells open longest, positive control last
+- Positive control first, water control last
+- Positive control first and in the center
+- In any order, as long as gloves are worn
+: Adding the strongest template last keeps it away from the open wells.
+
+op2 Under CLIA, when is a one-way workflow required for amplification?
+= When the method is not in a closed system
+- When the test is waived
+- When more than 100 samples are run per week
+- Only when RNA is the target
+: Separate areas are needed for specimen preparation, for amplification and detection, and for reagents if they are prepared.
+
+op2 Put the work areas in order, from cleanest to dirtiest.
++ Reagent preparation
++ Specimen extraction
++ Template addition and amplification
++ Product detection
+: Never carry anything back.
+
+op3 Match the source to the kind of contamination.
+[Amplified nucleic acid] Opened tube from an earlier PCR
+[Non-amplified nucleic acid] Splash from the patient sample next to it
+[Biological] Mold growing in a wash buffer
+: The exam outline uses these three groups.
+
+@specimen
+op1 Which tube is preferred for most molecular tests on blood?
+= EDTA (lavender)
+- Heparin (green)
+- Fluoride (gray)
+- No additive (red)
+: EDTA prevents clotting and is removed during extraction.
+
+op1 Why is heparin a problem for PCR?
+= It inhibits the polymerase
+- It breaks DNA into pieces
+- It bursts the white cells
+- It binds the fluorescent dye
+: It stays with the DNA through extraction.
+
+op2 Which swab should NOT be used for PCR of a respiratory virus?
+= Calcium alginate on a wooden shaft
+- Flocked nylon on a plastic shaft
+- Polyester on a plastic shaft
+- Rayon on a plastic shaft
+: Alginate and wood contain substances that inhibit PCR.
+
+op2 What happens if whole blood in EDTA is frozen before extraction?
+= Red cells burst and release heme
+- White cells divide and dilute the DNA
+- EDTA turns into an active nuclease
+- DNA becomes single stranded
+: Heme inhibits PCR. Store blood at 2 to 8 C and extract it.
+
+op2 At what temperature should extracted RNA be kept long term?
+= -70 C or colder
+- 4 C
+- -20 C in a self-defrosting freezer
+- Room temperature
+: RNA breaks down quickly. Keep it in small aliquots.
+
+op2 A bone marrow biopsy was decalcified in strong acid. What does this mean for sequencing?
+= The DNA is probably too damaged
+- The DNA is cleaner than usual
+- The RNA is protected but not the DNA
+- There is no effect if the acid was rinsed off
+: Acid removes purines and breaks strands. EDTA decalcification is gentler.
+
+op2 A tube of blood arrives with no name, and it can easily be collected again. What should you do?
+= Reject it and ask for a new sample
+- Label it with the name on the request
+- Test it and add a comment to the report
+- Ask the courier whose blood it is
+: Never guess the identity of a sample.
+
+op3 A cerebrospinal fluid sample from a very ill infant has the wrong birth date on the label. What is best?
+= Follow the exception policy for samples that cannot be replaced
+- Discard it at once, since the label does not match
+- Correct the label yourself and run the test
+- Test it and report without any comment
+: The person who collected it must confirm the identity, and this must be documented in the record and on the report.
+
+op3 A tissue section is 15% tumor cells. The Sanger method detects variants at 20% or more. What is the concern with a negative result?
+= A heterozygous mutation would be at only about 7%
+- A heterozygous mutation would be at about 30%
+- Normal cells would show a false mutation
+- The normal cells inhibit the sequencing enzyme
+: Enrich the tumor by scraping marked areas, or use a more sensitive method.
+
+op2 Why must amniotic fluid be tested for maternal cell contamination?
+= The result might come from the mother's DNA
+- The mother's cells inhibit the PCR
+- The mother's antibodies bind the primers
+- The mother's RNA degrades fetal DNA
+: STR markers are compared with a sample from the mother.
+
+op2 Which packaging is used for most patient samples sent by air?
+= Three layers with absorbent material, marked UN3373
+- One padded envelope marked "Fragile"
+- Two plastic bags with a biohazard sign
+- One sealed metal can marked UN1845
+: UN3373 is Biological Substance, Category B. UN1845 is dry ice.
+
+op2 Decide what to do with each sample.
+[Accept] EDTA blood, 1 day old at 4 C, for factor V Leiden | Labeled FFPE block with 50% tumor
+[Reject or call about] Heparin blood for a viral load | Unlabeled cheek swab
+: Know the rejection rules of your lab before you start.
+
+@math
+op1 How much 100 uM primer is needed to make 200 uL at 10 uM?
+= 20 uL
+- 2 uL
+- 10 uL
+- 40 uL
+: 10 x 200 / 100 = 20 uL, plus 180 uL of water.
+
+op1 How many nanograms are in 2.5 micrograms?
+= 2,500
+- 250
+- 25
+- 25,000
+: 1 microgram is 1,000 nanograms.
+
+op2 A sample is diluted 1:5 and then 1:20. What is the final dilution?
+= 1:100
+- 1:25
+- 1:4
+- 1:1,000
+: Multiply the dilution factors.
+
+op2 How many grams of agarose are needed for 120 mL of a 1.5% gel?
+= 1.8 g
+- 1.5 g
+- 18 g
+- 0.8 g
+: 1.5 g in 100 mL, so 1.5 x 1.2 = 1.8 g.
+
+op2 How much NaCl (58.44 g/mol) makes 250 mL of a 2 M solution?
+= 29.2 g
+- 14.6 g
+- 58.4 g
+- 116.9 g
+: 2 x 0.25 x 58.44 = 29.22 g.
+
+op2 A master mix needs 12.5 uL of buffer per reaction. You have 20 reactions and add 10% extra. How much buffer is needed?
+= 275 uL
+- 250 uL
+- 262.5 uL
+- 300 uL
+: 12.5 x 22 = 275.
+
+op2 An oligo tube holds 32 nmol. How much TE gives a 100 uM stock?
+= 320 uL
+- 32 uL
+- 3.2 mL
+- 160 uL
+: 32 nmol / 100 nmol per mL = 0.32 mL. The shortcut is nmol x 10 = uL.
+
+op3 A primer stock is 20 uM. The reaction is 50 uL, and the final concentration is 0.4 uM. How much stock goes into each tube?
+= 1 uL
+- 0.4 uL
+- 2.5 uL
+- 10 uL
+: 0.4 x 50 / 20 = 1 uL.
+
+op3 An HIV viral load falls from 200,000 to 2,000 copies/mL. What is the change in logs?
+= 2.0
+- 1.0
+- 5.3
+- 3.3
+: The load fell 100-fold, which is 2 logs.
+
+op3 You need 40 ng of DNA in 5 uL. The stock is 100 ng/uL. What should you do first?
+= Dilute the stock to 8 ng/uL
+- Dilute the stock to 20 ng/uL
+- Dilute the stock to 40 ng/uL
+- Use the stock without dilution
+: 40 ng / 5 uL = 8 ng/uL. Take 8 uL of stock and 92 uL of TE to make 100 uL.
+
+op2 What must happen before a new lot of reagent is used for patients?
+= Test it side by side with the old lot
+- Mix it half and half with the old lot
+- Store it for 30 days at room temperature
+- Ask another lab for its results
+: Record the comparison, the lot numbers and the dates.
+
+op2 Which freezer is right for restriction enzymes and Taq?
+= -20 C that does not defrost by itself
+- -20 C with automatic defrost
+- 2 to 8 C with a glass door
+- Liquid nitrogen vapor
+: Automatic defrosting warms the shelves again and again, and enzymes lose activity.
+
+@valid
+op1 Which term describes how close results are to the true value?
+= Accuracy
+- Precision
+- Linearity
+- Robustness
+: Precision is how close repeated results are to each other.
+
+op1 Which formula gives sensitivity?
+= TP / (TP + FN)
+- TN / (TN + FP)
+- TP / (TP + FP)
+- TN / (TN + FN)
+: It is the share of people with disease who test positive.
+
+op2 A test finds 90 of 100 infected people and is negative in 190 of 200 healthy people. What is the specificity?
+= 95%
+- 90%
+- 93%
+- 80%
+: 190 / 200 = 0.95. Sensitivity is 90%.
+
+op2 The same test is moved from a clinic with 20% prevalence to one with 1%. What changes?
+= The positive predictive value falls
+- The sensitivity falls
+- The specificity rises
+- The negative predictive value falls
+: Fewer true positives and more healthy people mean that a larger share of positives are false.
+
+op2 A lab starts an unmodified, FDA-cleared test. Which study is NOT required by CLIA before use?
+= Establishing analytical sensitivity
+- Verifying accuracy
+- Verifying precision
+- Verifying the reportable range
+: For an unmodified test, the lab verifies accuracy, precision and reportable range, and checks the reference interval. Many accreditors ask for more.
+
+op2 What is the usual definition of the limit of detection?
+= The lowest amount found in 95% of replicates
+- The lowest amount found at least once
+- The lowest amount on the standard curve
+- The highest result seen in blank samples
+: The highest result expected in blanks is the limit of blank.
+
+op3 A lab changes the elution volume in an FDA-cleared kit from 100 to 50 uL. What does this mean?
+= The test is modified and needs full validation
+- The test needs verification of precision only
+- The change is allowed if it is noted in the log
+- The test must be sent back to the FDA for approval
+: Any change from the package insert makes it a laboratory-developed procedure of high complexity.
+
+op3 TP 45, FP 5, FN 5, TN 945. What is the positive predictive value?
+= 90%
+- 99.5%
+- 95%
+- 45%
+: 45 / (45 + 5) = 0.90.
+
+op3 Two methods disagree on 6 of 200 samples. What is the best next step?
+= Test the 6 samples by a third method
+- Accept the new method in all 6 cases
+- Remove the 6 samples from the study
+- Repeat all 200 samples by the old method
+: An independent method shows which is right. Leaving out bad results is not acceptable.
+
+op2 When should acceptance limits for a validation be set?
+= Before the data are collected
+- After the first ten results
+- After the outliers are removed
+- When the report is written
+: Otherwise the limits can be fitted to the results.
+
+op2 Two instruments run the same assay in one lab. How often does CLIA require a comparison of their results?
+= Twice a year
+- Every day
+- Once every two years
+- Only at installation
+: The same applies to the same test done by different methods or at different sites.
+
+op2 Match the study to the question it answers.
+[Cross-reactivity] Do related organisms give a signal?
+[Reproducibility] Do different people on different days agree?
+[Linearity] Do results rise in proportion to the amount?
+[Limit of detection] How little can be found?
+: Analytical specificity covers both cross-reactivity and interference.
+
+@qc
+op1 What does a Levey-Jennings chart show?
+= Control results over time
+- Patient results by age
+- Standard curve efficiency
+- Reagent use per month
+: Lines mark the mean and 1, 2 and 3 standard deviations.
+
+op1 How should proficiency testing samples be handled?
+= Exactly like patient samples
+- In duplicate by the best technologist
+- By two labs that then compare results
+- Only by the supervisor
+: Special treatment hides real problems and breaks CLIA rules.
+
+op2 One control is 3.4 SD above the mean, and the last twenty were fine. Which rule is broken?
+= 1-3s
+- 2-2s
+- 10x
+- 4-1s
+: Reject the run. This points to random error or a large shift.
+
+op2 Two controls in a row are 2.3 SD and 2.5 SD above the mean. What kind of error does this suggest?
+= Systematic
+- Random
+- Clerical
+- No error at all
+: The 2-2s rule on the same side shows a shift in the method.
+
+op2 Mean 40, SD 2. What is the coefficient of variation?
+= 5%
+- 2%
+- 20%
+- 80%
+: 2 / 40 x 100 = 5%.
+
+op2 Which control checks both extraction and inhibition in each sample?
+= Internal control added before extraction
+- No-template control added to the plate
+- Positive control added after extraction
+- Water control added at detection
+: It goes through every step with the patient's sample.
+
+op2 How often must calibration be verified under CLIA, at a minimum?
+= Every 6 months
+- Every day
+- Every 2 years
+- Every 5 years
+: Also after a complete reagent change, major maintenance or unexplained control problems.
+
+op3 Quantitative controls drift slowly upward over three weeks. What is the most likely cause?
+= Slow evaporation or aging of a reagent
+- A single pipetting error on one day
+- A mislabeled patient sample
+- Contamination of one well
+: A trend is a gradual change. A sudden jump is a shift.
+
+op3 A colleague at another hospital asks what result you got on this month's proficiency sample. The deadline is next week. What do you do?
+= Refuse, and tell your supervisor
+- Tell him, but ask for his result as well
+- Tell him only whether it was positive
+- Offer to test his sample for him
+: Sharing results before the deadline is a serious violation, and so is sending samples to another lab.
+
+op2 Which pipette is best for transferring 9 uL?
+= A 1 to 10 uL pipette
+- A 2 to 20 uL pipette
+- A 20 to 200 uL pipette
+- A 100 to 1,000 uL pipette
+: Accuracy is best near the top of the range.
+
+op2 How often should a biosafety cabinet be certified?
+= Every year and after moving it
+- Every month and after cleaning it
+- Every five years
+- Only when an alarm sounds
+: Certification checks air flow and filters.
+
+op2 Put the response to a failed control in order.
++ Hold patient results
++ Look for the cause
++ Correct the problem
++ Repeat the controls
++ Repeat the patient samples
++ Document
+: Results go out only after the controls pass.
+
+@trouble
+op1 The positive control and all samples fail to amplify. What should you check first?
+= Whether a reagent was left out
+- Whether each patient sample is degraded
+- Whether the water control was positive
+- Whether the patients were infected
+: A failure of every well points to something shared, such as the master mix or the program.
+
+op1 What does amplification in the no-template control mean?
+= Contamination
+- Inhibition
+- Good sensitivity
+- Low magnesium
+: With SYBR Green, check the melting curve, since a primer-dimer can look the same.
+
+op2 One sample repeatedly gives no internal control signal. Which simple step should you try first?
+= Dilute the extract and repeat
+- Double the amount of extract
+- Add ten more cycles
+- Skip the internal control
+: Dilution weakens an inhibitor.
+
+op2 A gel shows a smear from the wells downward in every sample lane. What is a likely cause?
+= Too much template
+- Too few cycles
+- Too little enzyme
+- Too short a product
+: Reduce the template or the number of cycles.
+
+op2 A known heterozygote is typed as homozygous by one assay, but not by another. What is the best explanation?
+= Allele dropout from a variant under a primer
+- Contamination with a homozygous sample
+- Loss of one chromosome during storage
+- Partial digestion of the PCR product
+: One copy fails to amplify. Redesign the primers or use a second set.
+
+op2 Replicates of a very low positive give Ct values of 36, 39 and "not detected". Why?
+= Random sampling of a few copies
+- A failing thermal block
+- Inhibition of two of the three wells
+- An expired reference dye
+: With only a few copies, chance decides how many land in each well.
+
+op3 Wells along the edge of the plate have lower volumes after the run and late Ct values. What is the cause?
+= Poor sealing with evaporation
+- Contamination from the center wells
+- Too much template in the edge wells
+- Wrong primers in the edge wells
+: Check the seal, the lid temperature and the block.
+
+op3 A PCR-RFLP control for the normal genotype shows three bands instead of two. The extra one matches the uncut product. What do you do?
+= Repeat the digestion before reading patients
+- Report all patients with three bands as heterozygous
+- Change the definition of the normal pattern
+- Repeat the PCR with fewer cycles
+: The digestion is incomplete, so heterozygotes cannot be recognized.
+
+op3 All samples in a real-time run cross the threshold about 3 cycles later than last week, controls included. The new probe lot was left on the bench in bright light. What is the likely cause?
+= Bleaching of the fluorescent probe
+- Contamination of the new probe lot
+- Higher viral loads in the patients
+- An annealing temperature that is too low
+: Bright light destroys dyes, which lowers the signal in every well.
+
+op2 A spike of positive DNA amplifies normally in water, but 7 cycles late in a patient's extract. What does this show?
+= The extract contains an inhibitor
+- The patient is a true positive
+- The spike was contaminated
+- The primers match human DNA
+: The same amount of DNA should give the same Ct in both.
+
+op2 Match the pattern to the problem.
+[Whole run failed] Positive control negative, everything else blank
+[Contamination] No-template control positive
+[Inhibition] Internal control missing in one sample
+[Injection failure] Size standard missing in one capillary
+: Controls tell you which step to look at.
+
+@regs
+op1 Which agency runs the CLIA program?
+= CMS
+- CAP
+- CLSI
+- OSHA
+: CDC gives scientific advice, and FDA decides test complexity.
+
+op1 What does RUO on a reagent label mean?
+= Research use only
+- Regulated use only
+- Reference unit of output
+- Ready to use online
+: It may not be sold for diagnosis.
+
+op2 What complexity are all laboratory-developed tests?
+= High
+- Moderate
+- Waived
+- Provider-performed
+: So are FDA-cleared tests that the lab has modified.
+
+op2 How often is competency checked in a person's first year of testing patients?
+= Twice
+- Once
+- Every month
+- Every day
+: After the first year, it is once a year.
+
+op2 For how long must a lab keep test records and control records under CLIA?
+= At least 2 years
+- At least 6 months
+- At least 1 year
+- At least 20 years
+: Pathology reports are kept for 10 years. State rules can be longer.
+
+op2 Which organization writes consensus guidelines, but does not inspect labs?
+= CLSI
+- CAP
+- The Joint Commission
+- CMS
+: CLSI documents, such as those for molecular methods, are voluntary standards.
+
+op2 A company sells a probe for a lab to use in its own test, made under good manufacturing practice, with no claim about performance. What is it?
+= An analyte-specific reagent
+- An in vitro diagnostic kit
+- A companion diagnostic
+- A waived test component
+: The lab must validate the complete test, and the report needs the required disclaimer.
+
+op3 A wrong genotype was reported yesterday. What should you do?
+= Notify the provider at once and issue a corrected report
+- Replace the old report quietly with a new one
+- Wait until the patient asks about the result
+- Send a new report and delete the first from the record
+: Both versions must stay available, and the correction must be easy to see.
+
+op3 A health insurer asks for a member's BRCA1 result to set the price of the policy. Which law forbids this use?
+= GINA
+- CLIA
+- OSHA
+- EMTALA
+: The Genetic Information Nondiscrimination Act covers health insurance and employment. It does not cover life insurance.
+
+op2 Which TWO items must be on a laboratory report?
+= Name and address of the testing laboratory
+= Test result with units or interpretation
+- Name of the technologist's supervisor
+- Price of the test
+- Serial number of the thermal cycler
+: Patient identification, specimen source and report date are also needed.
+
+op3 After the court ruling of March 2025, what mainly governs a laboratory-developed test in the United States?
+= CLIA
+- The FDA medical device rule of 2024
+- OSHA
+- The European IVDR
+: The court struck down the FDA's rule, and the FDA withdrew it in September 2025.
+
+op2 Match each body to its role.
+[Accredits laboratories] CAP
+[Clears test kits] FDA
+[Protects workers] OSHA
+[Issues CLIA certificates] CMS
+: The Joint Commission also accredits laboratories.
+
+@safety
+op1 Where should phenol-chloroform extraction be done?
+= Chemical fume hood
+- Class II biosafety cabinet
+- Open bench near a window
+- Laminar flow clean bench
+: A biosafety cabinet returns filtered air to the room, but its filter does not hold vapors.
+
+op1 What must never be mixed with guanidinium waste?
+= Bleach
+- Water
+- Detergent
+- Ethanol
+: The mixture releases toxic gases.
+
+op2 Which chemical is a neurotoxin until it has set into a gel?
+= Acrylamide
+- Agarose
+- Boric acid
+- Glycerol
+: Wear gloves even with finished gels, since small amounts remain.
+
+op2 You splash a chemical in your eye. For how long should you rinse?
+= 15 minutes
+- 1 minute
+- 3 minutes
+- 60 minutes
+: Hold the eyelids open, then get medical care.
+
+op2 In which order should strong acid and water be mixed?
+= Add the acid to the water
+- Add the water to the acid
+- Pour both in at the same time
+- The order does not matter
+: Water added to acid can boil and splash.
+
+op2 Where do used PCR plates with amplified product belong?
+= Sealed and discarded without opening
+- Opened and autoclaved in the lab
+- Rinsed in the sink and recycled
+- Stored in the reagent preparation room
+: Steam from an autoclave can spread amplicons through the lab.
+
+op2 At which biosafety level are cultures of Mycobacterium tuberculosis handled?
+= BSL-3
+- BSL-1
+- BSL-2
+- BSL-4
+: Routine patient samples are handled at BSL-2.
+
+op2 A tube breaks in a centrifuge that is spinning a patient sample. What should you do?
+= Stop it, keep the lid closed and wait 30 minutes
+- Open it at once and remove the glass by hand
+- Let it finish the run, then open the lid
+- Spray ethanol in through the vents
+: Droplets need time to settle. Then clean with tongs and disinfectant.
+
+op3 You have a needlestick from an unknown patient's sample. What comes first?
+= Wash with soap and water, then report at once
+- Finish the run, then report at the end of the shift
+- Squeeze the wound and cover it with bleach
+- Test the sample for HIV and wait for the result
+: Preventive HIV medicine works best within hours of the exposure.
+
+op2 Which fire extinguisher is right for burning ethanol near a power supply?
+= Carbon dioxide or ABC
+- Water
+- Wet blanket only
+- Class D powder
+: Water spreads burning solvents and conducts electricity.
+
+op2 What does a GHS signal word tell you?
+= How severe the hazard is
+- Which gloves to wear
+- When the chemical expires
+- How to dispose of the chemical
+: "Danger" is for more severe hazards, and "Warning" is for less severe ones.
+
+op2 Put the steps for a blood spill in order.
++ Alert others and put on gloves and a coat
++ Cover the spill with absorbent towels
++ Pour on 10% bleach
++ Wait 10 minutes
++ Wipe up and discard as biohazard
++ Wash hands and report
+: Contact time matters as much as the disinfectant.

@@ -1,0 +1,395 @@
+# pcr | The polymerase chain reaction
+> The core of the field: what goes into the tube, what each temperature does, and how to fix it when it fails.
+## Three steps, repeated
+| Step | Temperature | What happens |
+| **Denature** | 94 to 98 C | Strands separate |
+| **Anneal** | 50 to 65 C | Primers bind. The temperature depends on primer Tm |
+| **Extend** | 68 to 72 C | *Taq* copies, about 1,000 bases a minute |
+[order] Run a standard PCR program
+Activate the enzyme and fully denature, 95 C for 2 to 10 minutes
+Denature, 95 C
+Anneal, about 58 C
+Extend, 72 C
+Repeat the three steps for 30 to 40 cycles
+Final extension, 72 C for 5 to 10 minutes
+Hold at 4 C
+: The first long heat step also switches on hot-start polymerase.
+[widget:cycler]
+## Doubling
+Each perfect cycle doubles the target: **copies = start x 2^n**. Ten cycles give about 1,000 times more, 20 give a million and 30 give a **billion**.
+Real reactions reach 90 to 100% efficiency, then slow to a **plateau** when primers, dNTPs and enzyme run low and products pair with each other.
+! The desired short product first appears in cycle **3**. Before that, the copies run past the end of the target.
+## What goes in the tube
+| Reagent | Usual final amount | If there is too much |
+| Primers | 0.1 to 0.5 uM each | Primer-dimers |
+| dNTPs | 200 uM each | Errors, less free magnesium |
+| **MgCl2** | **1.5 to 2.5 mM** | **Nonspecific products**, more errors |
+| *Taq* | 0.5 to 2.5 units | Nonspecific products |
+| Template | 1 to 100 ng human DNA | Inhibitors come along too |
+| Buffer | Tris pH 8.3 to 8.8, 50 mM KCl | |
+**Too little magnesium** gives little or no product. dNTPs, primers and EDTA all bind magnesium.
+## Hot start
+*Taq* has a little activity at room temperature, so primers that stick in the wrong place get copied during setup. In **hot-start PCR**, an antibody or chemical blocks the enzyme until the first 95 C step.
+## Helpers and tricks
+[cards]
+DMSO, betaine, formamide :: Loosen GC-rich templates. They lower the Tm of primers too.
+Bovine serum albumin (BSA) :: Binds inhibitors such as heme.
+Touchdown PCR :: Start with a high annealing temperature and lower it a little each cycle. The right product gets a head start.
+Gradient PCR :: Run several annealing temperatures across the block in one go to find the best one.
+Amplification refractory :: No product forms when the primer's 3' end does not match. The basis of allele-specific PCR.
+## When it goes wrong
+[sort] What would you change first?
+No band at all: Check the positive control | Lower the annealing temperature | Dilute the sample to weaken inhibitors
+Extra bands: Raise the annealing temperature | Lower the magnesium | Use hot-start enzyme
+Band in the no-template control: Throw out the reagents | Clean the area | Look for amplicon carryover
+: Change one thing at a time, and look at your controls before you touch the recipe.
+## Controls for every run
+- **Positive control:** a known positive, best near the detection limit. Shows that the reaction worked.
+- **Negative control:** a known negative that goes through extraction.
+- **No-template control (NTC):** water instead of sample. Shows **contamination** in the reagents.
+- **Internal control:** a second target in the same tube. If it fails, a negative result **cannot be trusted**.
+?q The patient is negative, the internal control of that tube is also negative, and all run controls are correct. What do you report?
+= Nothing yet. Repeat it, since the result is invalid
+* Negative, because the target was not found
+* Negative, because the run controls passed
+* Positive, because the target used up the reagents
+: The internal control failed only in this tube, so the sample probably contains an inhibitor or extraction failed. Repeat with a new extraction or a dilution.
+
+# qpcr | Real-time PCR
+> Watching the product build up cycle by cycle, and turning the curve into a number.
+## The curve
+[widget:ampcurve]
+- **Baseline:** early cycles, with only background glow.
+- **Threshold:** a line set above the background, in the exponential phase.
+- **Ct (Cq):** the cycle at which the curve crosses the threshold. **More target means a lower Ct.**
+- **Plateau:** the end. Its height does **not** tell you how much target you started with.
+Each cycle doubles the product, so a sample with **10 times more target crosses about 3.3 cycles earlier**. A Ct difference of 1 is a factor of 2, and a difference of 3 is a factor of 8.
+## Ways to get a signal
+| Chemistry | How it works | Notes |
+| **SYBR Green** | Glows when bound to **any double-stranded DNA** | Cheap. Also sees primer-dimers, so check a **melting curve** |
+| **Hydrolysis probe (TaqMan)** | *Taq* **cuts** the probe and frees the reporter from the quencher | Signal adds up. Specific. Uses 5' to 3' exonuclease |
+| **Molecular beacon** | A **hairpin** that opens when it binds | Good at spotting single mismatches. Read during annealing |
+| **FRET hybridization probes** | **Two probes** bind side by side, and one dye passes energy to the other | Can be melted for genotyping |
+| **Scorpion** | Primer and probe in one molecule | Fast |
+[sort] Which chemistry?
+SYBR Green: Needs a melting curve to check the product | Binds any double-stranded DNA
+Hydrolysis probe: Destroyed as it is used | Needs 5' to 3' exonuclease activity
+Molecular beacon: Stem-loop that opens on the target
+FRET probes: Two probes that sit next to each other
+: SYBR Green cannot be used for a multiplex by color, because it glows with every product.
+**ROX** is a passive reference dye that corrects for small differences between wells.
+## Absolute quantification
+Run a **standard curve** of known copy numbers in tenfold steps. Plot **Ct against log10 of the quantity**. The slope gives the efficiency.
+**Efficiency = 10^(-1/slope) - 1**
+| Slope | Efficiency |
+| **-3.32** | **100%** |
+| -3.1 | 110% |
+| -3.6 | 90% |
+Accept slopes from about **-3.1 to -3.6** and an **R^2 of 0.99 or more** (many labs ask for 0.98).
+[widget:stdcurve]
+Efficiency over 110% often means **inhibitors** in the concentrated samples or pipetting error.
+## Relative quantification
+Compare a target gene with a **reference (housekeeping) gene** such as *ABL1*, *GUSB*, *B2M* or *GAPDH*.
+1. Delta Ct = Ct target - Ct reference
+2. Delta delta Ct = delta Ct sample - delta Ct calibrator
+3. **Fold change = 2^-(delta delta Ct)**
+Example: sample 25 - 20 = 5. Calibrator 28 - 20 = 8. Delta delta Ct = -3. Fold change = 2^3 = **8 times more**.
+This works only if both assays have about the same efficiency.
+## Reading odd curves
+- **No S shape, slow drift:** background or probe breakdown, not real.
+- **Internal control late or missing, target negative:** inhibition. Invalid.
+- **Target very strong, internal control missing:** the target may have used up the reagents. Usually valid as positive. Follow your procedure.
+- **Late Ct in the NTC:** contamination or primer-dimer.
+~ Do not compare Ct values between two different assays or platforms. A Ct of 25 on one test is not the same number of copies as a Ct of 25 on another.
+?q Sample A has a Ct of 21 and sample B has a Ct of 24 in the same run at 100% efficiency. How do they compare?
+= A has about 8 times more target than B
+* B has about 8 times more target than A
+* A has about 3 times more target than B
+* A has about 1,000 times more target than B
+: Three cycles earlier means 2 x 2 x 2 = 8 times more.
+
+# pcrvar | Kinds of PCR
+> One basic reaction, many versions. Know what each one is for.
+## The list
+| Type | What is different | Use |
+| **Reverse transcription PCR** | RNA is first copied into **cDNA** | RNA viruses, fusion transcripts, gene expression |
+| **Nested** | A second pair of primers **inside** the first product | Very sensitive and specific. High **contamination risk** |
+| **Semi-nested (hemi-nested)** | One primer is new, one is kept | Same idea, one new primer |
+| **Multiplex** | Several primer pairs in one tube | Panels, STR kits, internal controls |
+| **Allele-specific (ARMS)** | The **3' end** of a primer sits on the variant | Known point mutations, such as *BRAF* V600E |
+| **Long-range** | Mix of *Taq* and a proofreading enzyme | Products of 5 to 30 kb |
+| **Broad-range** | Primers in conserved regions such as 16S rRNA | Finding any bacterium, followed by sequencing |
+| **Digital** | The sample is split into thousands of tiny reactions | Counting copies without a standard curve |
+| **Methylation-specific** | Primers for bisulfite-converted DNA | Promoter methylation |
+[sort] Pick the right PCR
+Reverse transcription PCR: BCR::ABL1 transcript in blood | Influenza virus
+Multiplex PCR: 20 respiratory targets in one test | 20 STR markers in one tube
+Allele-specific PCR: One known point mutation
+Broad-range PCR: Unknown bacterium in a heart valve
+: Start with the question: RNA or DNA, one target or many, known variant or unknown?
+## Reverse transcription
+**One-step:** both reactions happen in one closed tube. Less handling and less contamination.
+**Two-step:** make cDNA first, then use it in many PCRs. More flexible.
+| Primer for cDNA | Copies | Best for |
+| **Oligo(dT)** | mRNA with a poly(A) tail, starting at the 3' end | Intact mRNA |
+| **Random hexamers** | All RNA | Broken RNA, long transcripts, RNA with no tail |
+| **Gene-specific** | One target | One-step assays |
+A **no-RT control** (no reverse transcriptase) shows whether a signal comes from contaminating **DNA**.
+## Multiplex design
+All primers must work at **one annealing temperature** and must not pair with each other. Products are told apart by **size** or by **dye color**. A strong target can steal reagents from a weak one, which is why primer amounts are balanced.
+[widget:multiplex]
+## Allele-specific PCR
+[widget:arms]
+Two reactions run side by side: one primer ends on the normal base and one ends on the variant base. Each tube also has a **control pair**. No product at all means that the tube **failed**, not that the person has neither allele.
+## MLPA
+**Multiplex ligation-dependent probe amplification** counts copies of many exons at once.
+[order] Follow an MLPA
+Two half-probes bind side by side on the target
+Ligase joins the halves only if both match
+One universal primer pair amplifies all joined probes
+Capillary electrophoresis sorts them by length
+Compare peak heights with normal controls
+: A peak ratio near 0.5 is a deletion of one copy, and near 1.5 is a duplication. MLPA is used for *DMD*, *SMN1* and *BRCA1* exon deletions.
+!! In nested PCR, opening the first tube releases billions of copies. Use a separate area, change gloves, and prefer closed-tube real-time methods when you can.
+?q Why does oligo(dT) work poorly on RNA from fixed tissue?
+= The RNA is broken, so most pieces have no poly(A) tail
+* Fixed tissue contains no messenger RNA
+* Oligo(dT) binds only to DNA
+* Formalin adds a second tail that blocks the enzyme
+: Oligo(dT) starts at the tail. Pieces that have lost the tail are never copied. Use random hexamers.
+
+# digital | Digital PCR and rare variants
+> Counting molecules one by one.
+## How it works
+1. Split one reaction into about **20,000 droplets** or tiny wells, so that most hold 0 or 1 target.
+2. Run PCR to the end.
+3. Count each part as **positive or negative**.
+4. Use **Poisson statistics** to correct for parts that held more than one copy.
+**Copies per part = -ln(share of negative parts)**
+Example: half of the droplets are negative. -ln(0.5) = 0.69 copies per droplet, on average.
+[widget:ddpcr]
+## What it is good at
+| Feature | Real-time PCR | Digital PCR |
+| Measures | Ct during the run | End point, yes or no |
+| Standard curve | **Needed** for absolute numbers | **Not needed** |
+| Inhibitors | Shift the Ct | Tolerated better |
+| Rare variants | About 1% or higher | About **0.1%** or lower |
+| Range | Very wide, 7 or more logs | Narrower, about 4 to 5 logs |
+Uses: rare mutations in **plasma cell-free DNA**, small copy number differences, minimal residual disease and value assignment of standards.
+## Know your limits
+You cannot find what is not in the tube. **1 ng of human DNA is about 300 haploid copies.** To see a variant at 0.1%, you need at least a few thousand copies, which means 10 ng gives you only about 3 mutant copies.
+! If a question asks how to improve detection of a rare variant, **more input DNA** is often the answer. Deeper sequencing cannot replace missing molecules.
+## Enriching rare variants
+- **COLD-PCR:** denature at a slightly lower temperature, so that mismatched or lower-melting mutant copies open first.
+- **PNA or LNA clamp:** binds the normal sequence and blocks its copying.
+- **Allele-specific PCR:** copies only the mutant.
+## False positives and dead volume
+- **Rain** is the scatter of droplets between the positive and negative groups. It comes from poor amplification or damaged DNA.
+- If **every** part is positive, the sample is **saturated**. Dilute it, since Poisson needs some negatives.
+- Set a **limit of blank** from many negative samples, so that one stray droplet is not called positive.
+[sort] Digital PCR or real-time PCR?
+Digital PCR: Exact copy number with no standards | Mutation at 0.1% in plasma
+Real-time PCR: Viral loads from 50 to 10 million copies in one run | Hundreds of samples a day at low cost
+: Both start from the same chemistry. The difference is how you count.
+?q In a digital PCR run every one of the 20,000 droplets is positive. What should you do?
+= Dilute the sample and repeat
+* Report the maximum value
+* Run more cycles
+* Add more template
+: With no negative droplets there is no way to estimate how many copies were in each. Dilute until some stay negative.
+
+# iso | Isothermal and signal amplification
+> Amplifying at one temperature, with no thermal cycler.
+## The methods
+| Method | Copies | Enzymes | Used for |
+| **TMA** (transcription-mediated amplification) | **RNA** | Reverse transcriptase (with its own RNase H activity) and **T7 RNA polymerase** | Chlamydia, gonorrhea, HIV, HCV |
+| **NASBA** | **RNA** | Reverse transcriptase, separate **RNase H**, T7 RNA polymerase | Enterovirus and other RNA targets |
+| **LAMP** (loop-mediated) | DNA | *Bst* polymerase, **4 to 6 primers** | Point of care, field tests |
+| **SDA** (strand displacement) | DNA | Restriction enzyme that **nicks**, polymerase that pushes strands off | Chlamydia, gonorrhea |
+| **HDA** (helicase-dependent) | DNA | Helicase opens the strands | Rapid tests |
+| **RPA** (recombinase) | DNA | Recombinase guides the primers, about 37 to 42 C | Rapid tests |
+[order] Follow TMA
+Capture the target rRNA on magnetic beads
+Primer with a T7 promoter binds the RNA
+Reverse transcriptase makes DNA and the RNA strand is destroyed
+A second primer completes double-stranded DNA with a T7 promoter
+T7 RNA polymerase makes 100 to 1,000 RNA copies from each template
+The new RNA goes back into the cycle
+: TMA runs at about 42 C and makes billions of copies in under an hour. It targets ribosomal RNA, which has thousands of copies per cell, so it is very sensitive.
+## Detection
+**Hybridization protection assay:** a DNA probe with an **acridinium ester** label binds the RNA product. A chemical destroys the label on **unbound** probe only. The rest gives off light.
+[sort] What gets amplified?
+Target is copied: PCR | TMA | LAMP | SDA
+Signal is copied: Branched DNA | Hybrid capture
+Probe is copied: Ligase chain reaction | MLPA
+: In signal amplification, the number of target molecules never changes, so carryover is rare.
+## LAMP in more detail
+Primers recognize **six to eight regions** of the target, so it is very specific. Loops in the product let copying go on without heating. *Bst* polymerase has **strand displacement** activity and works at 60 to 65 C. The result can be seen by eye, as cloudiness from **magnesium pyrophosphate** or a color change.
+## Isothermal or PCR?
+- **For isothermal:** fast, simple device, good near the patient.
+- **Against:** primer design is harder, multiplexing is limited, and exact quantification is less common.
+~ Products of TMA and NASBA are **RNA**. They break down faster than DNA amplicons, but contamination is still possible, and **UNG does not work on them**.
+?q Which enzyme makes most of the product in transcription-mediated amplification?
+= T7 RNA polymerase
+* Taq DNA polymerase
+* DNA ligase
+* Bst DNA polymerase
+: Reverse transcriptase prepares the DNA template. T7 RNA polymerase then makes many RNA copies of it.
+
+# sanger | Sanger sequencing and pyrosequencing
+> Reading bases one after another. Still the reference method for confirming a variant.
+## Chain termination
+A **dideoxynucleotide (ddNTP)** has no OH on carbon 3'. Once it is added, **nothing can be joined to it** and the strand ends.
+Each ddNTP carries its own dye. The reaction makes fragments that end at every position, and capillary electrophoresis sorts them by size.
+[order] Run Sanger sequencing
+Amplify the region by PCR
+Clean up leftover primers and dNTPs
+Cycle sequence with one primer, dNTPs and labeled ddNTPs
+Remove unused labeled ddNTPs
+Run on a capillary instrument
+Read the colored peaks and compare with the reference
+: Only **one primer** is used, so the product grows in a straight line and not exponentially. Sequence both strands to confirm a finding.
+[widget:sanger]
+## Reading an electropherogram
+- **One clean peak** per position: homozygous.
+- **Two peaks at one position**, each about half height: **heterozygous**.
+- **Double peaks from one point onward:** a heterozygous **insertion or deletion**. The two copies are out of step.
+- The **first 20 to 50 bases** and those after about 700 to 900 are poor.
+| Problem | Likely cause |
+| Large early blobs of color | Unused dye terminators (**dye blobs**), poor cleanup |
+| No signal | No template, no primer, salt, wrong primer |
+| Double peaks all the way | **Two templates** or two primers, contamination |
+| Signal drops suddenly | GC-rich region or hairpin |
+| Signal fades early | Too much template |
+**Phred quality score:** Q = -10 log10(error chance). **Q20 = 1 error in 100. Q30 = 1 error in 1,000.**
+! Sanger cannot reliably see variants below about **15 to 20%** of the DNA. For low-level tumor mutations, use NGS, digital PCR or allele-specific PCR.
+## Pyrosequencing
+**Sequencing by synthesis with light.** Nucleotides are added one kind at a time. When one fits, **pyrophosphate (PPi)** is released.
+[order] Turn a base into light
+DNA polymerase adds a matching nucleotide and releases pyrophosphate
+Sulfurylase turns pyrophosphate into ATP
+Luciferase uses ATP to make light
+A camera records the peak
+Apyrase destroys leftover nucleotides
+: **Peak height** shows how many of the same base were added in a row. No light means no match.
+[widget:pyro]
+- dATP would itself trigger luciferase, so **dATP-alpha-S** is used in its place.
+- Good for **short reads**, percent **methylation** and known hot spots such as *KRAS* codons 12 and 13. Can see down to about 5%.
+- Weak at long **homopolymers** (runs of one base).
+?q From one position onward, a Sanger trace shows two overlapping peaks at each base. The start of the read is clean. What is the likely cause?
+= A heterozygous insertion or deletion
+* A homozygous single base change
+* A failed capillary injection
+* A methylated cytosine
+: Up to the change, both copies are the same. After it, one copy is shifted, so the peaks no longer line up.
+
+# ngs | Next-generation sequencing
+> Millions of short reads at once.
+## From sample to sequence
+[order] Build and run a library
+Extract and measure the DNA
+Break it into fragments of a few hundred bases
+Repair the ends and add an A
+Ligate adapters with sample barcodes
+Enrich the genes of interest
+Amplify in clusters on a flow cell or on beads
+Sequence
+Analyze the data
+: The adapters hold the primer sites and the **index (barcode)**, so that many samples can share one run. This is called **multiplexing**.
+## Choosing what to sequence
+| Test | Covers | Usual depth | Notes |
+| **Targeted panel** | Tens to hundreds of genes | 500x or more for tumors | Deep, cheap, easiest to interpret |
+| **Exome** | All protein-coding exons, 1 to 2% of the genome | About 100x | Holds about 85% of known disease variants |
+| **Genome** | Everything | About 30 to 40x | Best for structural and noncoding changes |
+| **RNA sequencing** | Transcripts | Millions of reads | **Fusions**, expression, splicing |
+| **Metagenomics** | All DNA or RNA in a sample | Varies | Unknown infections |
+**Enrichment** is done by **amplicons** (PCR, small input, risk of allele dropout) or by **hybrid capture** (probes pull out targets, more even, handles large panels and copy number better).
+## Platforms
+| Platform | How it reads | Strength | Weakness |
+| **Illumina** | Fluorescent **reversible terminators**, one base per cycle, clusters made by bridge amplification | Very accurate, high output | Short reads (50 to 300 bases), substitution errors |
+| **Ion Torrent** | Detects **hydrogen ions (pH)** released when a base is added | Fast, small input | **Homopolymer** errors |
+| **PacBio** | One polymerase in a tiny well, watched in real time | **Long and accurate** (HiFi) | Cost |
+| **Oxford Nanopore** | Current changes as a strand passes through a **pore** | Longest reads, reads methylation directly, portable | Higher raw error |
+[sort] Which platform?
+Illumina: Reversible terminators | Bridge amplification
+Ion Torrent: Measures pH | Struggles with runs of one base
+Nanopore: Change in electric current
+PacBio: Single polymerase in a well, watched in real time
+: Long reads help with repeats, structural variants and phasing.
+## Words you must know
+[cards]
+Read depth (coverage) :: How many reads cover one base. 500x means 500 reads.
+Uniformity :: How evenly the target is covered. Uneven panels leave gaps.
+Paired-end :: Both ends of each fragment are read. Helps alignment and finds rearrangements.
+Variant allele fraction (VAF) :: Reads with the variant divided by all reads there. A germline heterozygote is near 50%.
+Unique molecular identifier (UMI) :: A random tag put on each original molecule. Removes PCR duplicates and errors, so rare variants can be trusted.
+On-target rate :: The share of reads that fall in the wanted regions.
+PhiX :: A control library that balances base composition on Illumina runs.
+Index hopping :: A read gets the wrong sample barcode. Unique dual indexes prevent most of it.
+[widget:vaf]
+## Quality checks along the way
+- DNA amount by **fluorometry**, and fragment size by electrophoresis.
+- Library amount by **qPCR**. Too much gives **overclustering** and poor quality, too little wastes the run.
+- Run quality: share of bases at **Q30** or higher, cluster density, error rate.
+?q A tumor sample shows a variant in 60 of 1,200 reads. What is the variant allele fraction?
+= 5%
+* 20%
+* 0.5%
+* 50%
+: 60 / 1,200 = 0.05. If the variant is heterozygous in the tumor, about 10% of the cells carry it.
+
+# bioinf | Bioinformatics
+> From raw signal to a report, and how to judge whether a call is real.
+## The pipeline
+[order] Process NGS data
+Turn images or signals into bases (FASTQ)
+Separate samples by barcode
+Trim adapters and poor bases
+Align reads to the reference (BAM)
+Mark duplicates
+Call variants (VCF)
+Annotate variants with databases
+Filter, classify and report
+: Base calling and demultiplexing are the **primary** stage, alignment and calling the **secondary** stage, and annotation and interpretation the **tertiary** stage.
+| File | Holds |
+| **FASTA** | Sequence only |
+| **FASTQ** | Sequence **with a quality score for every base** |
+| **BAM / SAM** | Reads **aligned** to a reference. BAM is the compressed form |
+| **BED** | Regions of the genome, such as the panel's targets |
+| **VCF** | **Variants** |
+[sort] Match the file to its content
+FASTQ: Reads with quality scores
+BAM: Aligned reads
+VCF: List of variants
+BED: Target regions
+: Memory aid: Fast**Q** has **Q**uality, **V**CF has **V**ariants.
+## Quality scores
+**Q = -10 log10(P)**
+| Score | Error chance | Accuracy |
+| Q10 | 1 in 10 | 90% |
+| **Q20** | 1 in 100 | 99% |
+| **Q30** | 1 in 1,000 | **99.9%** |
+| Q40 | 1 in 10,000 | 99.99% |
+[widget:phred]
+**Mapping quality (MAPQ)** says how sure the aligner is of the place. Reads that fit two places, such as a gene and its pseudogene, get a MAPQ near zero.
+## Real or artifact?
+[sort] Judge the variant call
+Probably real: Seen on both strands | High base quality | Present in a repeat extraction
+Suspicious: Only on forward reads (strand bias) | Always at the ends of reads | Low-level C to T changes in FFPE DNA | Next to a long homopolymer
+: Look at the reads in a genome viewer such as **IGV** before you report a surprising call.
+[widget:pileup]
+## Reference and databases
+- **Reference builds:** GRCh37 (hg19) and GRCh38 (hg38). Positions **differ**, so always state the build.
+- **gnomAD:** how common a variant is in the general population. Common variants are rarely the cause of rare disease.
+- **ClinVar:** submitted classifications of variants.
+- **COSMIC:** somatic variants in cancer. **OMIM:** genes and inherited diseases. **dbSNP:** variant numbers (rs).
+- **BLAST:** find similar sequences. **CPIC and PharmGKB:** drug and gene guidance.
+## Validating a pipeline
+Treat software as part of the test. Lock the **version**, validate before use, and **validate again after any change**. Known reference samples, such as **NA12878 (HG001)**, let you count false positives and false negatives. Keep patient data private at every step.
+~ A pipeline finds only what it was built to find. A panel that calls single base changes well may miss a 40-base insertion such as *FLT3*-ITD, unless a suitable caller has been validated.
+?q Which file holds each read together with its quality scores, before alignment?
+= FASTQ
+* VCF
+* BED
+* FASTA
+: FASTA has sequence without quality. BAM comes after alignment, and VCF after variant calling.

@@ -1,0 +1,439 @@
+# contam | Contamination control
+> PCR makes a billion copies. One droplet in the wrong place can turn the next hundred patients positive.
+## Three kinds
+[sort] Which kind of contamination?
+Amplified nucleic acid: Product from last week's PCR on a pipette
+Non-amplified nucleic acid: DNA from the sample in the next well | Skin cells from the person doing the test
+Biological: Bacteria growing in a buffer
+: The outline names these three. Amplified product is the most dangerous, because it is short, stable and present in huge numbers.
+## One-way work
+Move from **clean to dirty** and never back.
+[order] Walk through the lab in the right order
+Reagent preparation (cleanest)
+Specimen preparation and nucleic acid extraction
+Adding template and amplification
+Product detection and analysis (dirtiest)
+: Each area has its **own pipettes, coats, gloves, tips and waste**. If you must go back, change your coat and gloves first.
+[widget:labflow]
+Federal CLIA rules require a **unidirectional workflow** for amplification methods that are **not in a closed system**, with separate areas for specimen preparation, for amplification and detection, and for reagent preparation if you do it.
+**Air pressure:** the reagent room should have **positive** pressure, so nothing blows in. The amplicon room should have **negative** pressure, so nothing gets out.
+## Prevention
+- Use **aerosol-barrier (filter) tips** or positive displacement pipettes.
+- Change gloves often. Spin tubes before you open them. Open one at a time.
+- Store reagents in **small aliquots**.
+- Prefer **closed-tube** systems such as real-time PCR.
+- Add **template last**, and add the positive control last of all.
+- Use **dUTP with UNG**.
+- Wipe **down** with 10% bleach (contact 10 minutes), then water or 70% ethanol, since bleach corrodes metal.
+| Method | How it works | Limits |
+| **Bleach (10%)** | Oxidizes and breaks nucleic acid | Must be fresh. Corrosive |
+| **Ultraviolet light (254 nm)** | Joins neighboring **pyrimidines** | Weak on short products, dry DNA and shadows. Lamps fade |
+| **UNG** | Removes uracil from old amplicons | Works only on products made with dUTP |
+| **Psoralen** | Cross-links product after PCR, with ultraviolet light | May affect detection |
+!! **Alcohol does not destroy DNA.** 70% ethanol disinfects, but amplicons survive it.
+## Finding it
+- **No-template controls** in every run, and more than one, spread over the plate.
+- **Wipe tests:** swab benches, pipettes and door handles, and test the swabs with your own assay.
+- **Track the positive rate.** A sudden jump may be contamination.
+- A row of weak positives next to a very strong one suggests **well-to-well** splashing.
+## Getting rid of it
+[order] Respond to a positive no-template control
+Stop and hold all patient results from the run
+Repeat with new reagent aliquots
+Clean the areas and equipment and run wipe tests
+Find the source and fix it
+Repeat the patient samples
+Document everything
+: Never report positives from a run with a positive no-template control.
+?q After PCR, a technologist needs more master mix and walks back to the reagent room in the same coat. What is wrong?
+= Amplicons on the coat can contaminate the reagents
+* The reagents will warm up in the hallway
+* The coat may carry RNase that destroys Taq
+* Nothing, if the gloves were changed
+: The amplification area is full of product. Coats stay in their own area, and work moves one way only.
+
+# specimen | Specimens and handling
+> The right tube, temperature and time. A perfect assay cannot rescue a bad sample.
+## Blood tubes
+| Tube | Additive | Molecular use |
+| **Lavender** | **EDTA** | **First choice** for DNA, RNA and most viral loads |
+| Yellow (ACD) | Citrate and dextrose | Good. Keeps cells alive for culture and HLA |
+| White or pearl (PPT) | EDTA and gel | Plasma for viral loads |
+| **Green** | **Heparin** | **Avoid.** Heparin inhibits PCR. Used for cytogenetics |
+| Red | None, or clot activator | Serum. Little DNA |
+| PAXgene and similar | RNA stabilizer | Gene expression |
+| Cell-free DNA tubes | Cell preservative | Liquid biopsy, days at room temperature |
+! EDTA also binds magnesium, but it is washed away in extraction. **Heparin** follows the DNA through extraction and still inhibits. Heparinase can remove it.
+## Other samples
+- **Swabs:** use **flocked, polyester or rayon** with a plastic shaft. **Calcium alginate** and **wooden shafts** can inhibit PCR.
+- **FFPE tissue:** fix in **10% neutral buffered formalin** for about 6 to 72 hours. Acid **decalcification** and heavy-metal fixatives such as **B5 or Zenker** ruin DNA. EDTA decalcification is gentle.
+- **Fresh frozen tissue:** best quality for DNA and RNA. Freeze quickly in liquid nitrogen.
+- **Tumor samples:** a pathologist checks the slide, marks the tumor and estimates the **percentage of tumor cells**. A heterozygous mutation in 20% tumor cells gives a VAF of only 10%.
+- **Prenatal samples:** amniotic fluid or chorionic villi must be tested for **maternal cell contamination**.
+- **Buccal swabs, saliva:** easy, but contain bacterial DNA.
+- **CSF:** often tiny volumes. Do molecular tests first, or plan the order of tests, to avoid contamination.
+[widget:tubes]
+## Storage guide
+| Sample | Short term | Long term |
+| Whole blood for DNA | Up to 24 hours at room temperature, about 72 hours at 2 to 8 C | Remove red cells or extract, then freeze |
+| Whole blood for RNA | Process quickly, within hours, or use a stabilizer tube | |
+| Plasma for HIV or HCV load | Separate **within 24 hours** (check the kit) | **-70 C** or colder |
+| Extracted DNA | 2 to 8 C for weeks to months | **-20 C** or colder, in TE |
+| Extracted **RNA** | On ice | **-70 C** or colder |
+| FFPE blocks | Room temperature | Years |
+Avoid **repeated freezing and thawing**. It breaks DNA and RNA. Use aliquots. Do not freeze whole blood: burst red cells release heme.
+[sort] Accept or reject?
+Accept: EDTA blood for factor V Leiden, 1 day at 4 C | Properly labeled FFPE block with 60% tumor
+Reject or call about: Unlabeled tube | Heparin tube for a viral load | Label name does not match the request | Tissue decalcified in strong acid for NGS
+: An **unlabeled or mislabeled** sample is rejected. For samples that cannot be collected again, such as a biopsy or CSF, follow your exception policy and document it.
+## Every sample needs
+At least **two patient identifiers**, collection date and time, and source. The request needs the test, the person ordering it and useful clinical information. Genetic tests may also need **ethnicity, family history** and **informed consent**, depending on state law.
+## Shipping
+Most patient samples travel as **Biological Substance, Category B (UN3373)** with **three layers**: a leakproof tube, a leakproof second container with **absorbent** material, and a strong outer box. Dry ice needs its own label (UN1845) and a box that lets gas escape.
+?q A viral load is ordered, and the lab receives a green-top heparin tube. What should you do?
+= Reject it and ask for an EDTA tube
+* Test it, since heparin only affects clotting
+* Add EDTA to the tube
+* Boil the sample first
+: Heparin inhibits PCR and can give a false negative or a falsely low count.
+
+# math | Lab math and reagents
+> Dilutions, molarity and master mixes. Easy points on the exam once the setup is automatic.
+## Dilutions
+**C1 x V1 = C2 x V2**. Solve for the unknown.
+Example: make 100 uL of 10 uM primer from a 100 uM stock. V1 = 10 x 100 / 100 = **10 uL** of stock and 90 uL of water.
+A **1:10 dilution** is 1 part sample in 10 parts **total** (1 + 9). For serial dilutions, multiply: 1:10 three times is **1:1,000**.
+[widget:dilution]
+## Molarity
+**Molarity (M) = moles per liter. Grams = M x liters x molecular weight.**
+Example: 500 mL of 1 M Tris (121.1 g/mol): 1 x 0.5 x 121.1 = **60.55 g**.
+**Percent solutions:** 2% agarose is 2 g per 100 mL. A 1.5% gel of 60 mL needs 0.9 g.
+| Prefix | Meaning | Example |
+| milli (m) | 10^-3 | 1 mM = 1,000 uM |
+| micro (u) | 10^-6 | 1 uL |
+| nano (n) | 10^-9 | 1 ng = 1,000 pg |
+| pico (p) | 10^-12 | One diploid cell has 6.6 pg of DNA |
+| femto (f) | 10^-15 | |
+**Oligos:** a tube with 25 nmol dissolved in **250 uL** gives **100 uM**. Multiply nmol by 10 to get the volume in uL.
+## Master mix
+Make one mix of everything except template, for the number of reactions **plus about 10%** for pipetting loss.
+Example: 12 samples, 3 controls. That is 15 reactions, so prepare for 16 or 17. Stock primer is 10 uM, final is 0.4 uM in 25 uL: V1 = 0.4 x 25 / 10 = **1 uL each**.
+[widget:mastermix]
+## Copy number
+**Copies = (ng x 6.022 x 10^23) / (length in bp x 10^9 x 660)**
+For **human** DNA, the shortcut is 1 ng = about **300 copies** of the haploid genome (1,000 pg / 3.3 pg = 303).
+## Units and conversions
+- HIV viral load is reported in copies/mL and as **log10**. 1,000 copies = 3.0 logs. 100,000 copies = 5.0 logs.
+- A real change in HIV load is more than about **0.5 log (3-fold)**.
+- HCV, HBV and CMV are reported in **IU/mL**, tied to WHO standards.
+- Temperature: F = C x 1.8 + 32.
+- **G-force:** RCF = 1.118 x 10^-5 x r x rpm^2, with r in cm.
+## Reagents
+- Label each with **name, strength, date made or opened, expiration date, storage needs, your initials** and hazards.
+- Test **each new lot** beside the old lot before use. Keep the record.
+- Do not mix parts from kits of different lots unless the maker allows it.
+- **Enzymes** stay at -20 C in a freezer that does **not** defrost by itself. They contain glycerol, so they do not freeze solid.
+- **Protect** fluorescent probes from light. Avoid repeated thawing.
+- **TE:** 10 mM Tris, 1 mM EDTA, pH 8.0.
+- **Water:** nuclease-free, molecular grade (CLSI reagent-grade water is the general standard).
+?q You need 50 mL of 1x TAE from a 50x stock. How much stock do you use?
+= 1 mL
+* 2.5 mL
+* 0.5 mL
+* 10 mL
+: 50x times V1 = 1x times 50 mL, so V1 = 1 mL. Add 49 mL of water.
+
+# valid | Validation and test performance
+> Proving that a test works before a patient depends on it.
+## Verify or validate?
+| | Test | What you must show |
+| **Verification** | FDA-cleared or approved, **used exactly as labeled** | **Accuracy, precision, reportable range**, and that the maker's **reference interval** fits your patients |
+| **Validation (establishment)** | **Laboratory-developed**, or a cleared test that you **changed** | All of the above **plus analytical sensitivity and analytical specificity**, and anything else needed |
+! Changing the specimen type, volume, or a step in the procedure of an FDA-cleared test makes it a **modified test**. It then needs the full set of studies.
+## The terms
+[cards]
+Accuracy :: Closeness to the true value. Tested against a reference method or known samples.
+Precision :: Closeness of repeated results to each other. Within a run (repeatability) and between runs, days and people (reproducibility).
+Analytical sensitivity (limit of detection) :: The lowest amount found in at least **95%** of replicates.
+Limit of quantification :: The lowest amount that can be measured with acceptable precision and accuracy.
+Limit of blank :: The highest result expected from a sample with none of the target.
+Analytical specificity :: Finds only the target. Includes **cross-reactivity** and **interfering substances**.
+Reportable range :: Results you can report, from the lowest to the highest.
+Linearity :: Results rise in direct proportion to the amount.
+Reference interval :: Expected result in people without the condition.
+Robustness :: Small changes in conditions do not spoil the result.
+## Clinical performance
+[widget:twobytwo]
+| | Disease | No disease |
+| **Test positive** | True positive (TP) | False positive (FP) |
+| **Test negative** | False negative (FN) | True negative (TN) |
+- **Sensitivity = TP / (TP + FN)**. How well it finds disease. A very sensitive test that is negative helps to **rule out** (SnNout).
+- **Specificity = TN / (TN + FP)**. How well it clears healthy people. A very specific test that is positive helps to **rule in** (SpPin).
+- **PPV = TP / (TP + FP)**. The chance that a positive is true.
+- **NPV = TN / (TN + FN)**. The chance that a negative is true.
+**PPV and NPV depend on prevalence.** When a disease is rare, even a good test gives many false positives. Sensitivity and specificity do not change in this way.
+[sort] What happens when prevalence falls?
+Goes down: Positive predictive value
+Goes up: Negative predictive value
+Stays the same: Sensitivity | Specificity
+: This is why screening healthy people gives many false positives, and why screening tests are followed by a confirming test.
+## Running the study
+[order] Bring a new test into the lab
+Define the purpose, patients and sample types
+Plan the study with sample numbers and acceptance limits
+Test samples and gather the data
+Compare with the limits set in advance
+Laboratory director reviews and signs
+Write the procedure and train staff
+Go live and watch quality over time
+: Decide the acceptance limits **before** you see the data.
+Use samples that cover the **range**: low, medium and high, negatives, rare types, and every specimen type that you will accept.
+## When methods disagree
+Test the disagreeing samples with a **third method** or sequencing. If the same test runs on **two instruments or by two methods**, CLIA wants the results compared **twice a year**.
+?q A lab uses an FDA-cleared swab test on saliva, which is not in the package insert. What is required?
+= Establish full performance, including analytical sensitivity and specificity
+* Verify accuracy and precision only
+* Nothing, because the test is FDA cleared
+* Only a note on the report
+: A new specimen type is a modification. The test becomes a laboratory-developed procedure, so the lab must establish all performance characteristics.
+
+# qc | Quality control, proficiency testing and equipment
+> The daily and yearly checks that keep results trustworthy.
+## Controls in each run
+Federal rules ask for these, on each day of patient testing:
+| Kind of test | Minimum controls |
+| **Qualitative** | One **positive** and one **negative** |
+| **Quantitative** | Two levels, such as low and high |
+| **With extraction** | Two controls, one able to detect **extraction errors** |
+| **Molecular amplification** | Two controls, **plus one for inhibition** if inhibition is a real source of false negatives |
+[sort] What does each control show?
+Positive control: Reagents and cycling worked
+No-template control: Reagents are free of contamination
+Internal control: No inhibitor in this sample
+Extraction control: Nucleic acid was recovered
+Sensitivity control: Low amounts are still found
+: Controls must be handled **like patient samples**, by the staff who do the testing.
+## Charts and rules
+A **Levey-Jennings chart** plots control results over time against the **mean and standard deviation (SD)**.
+[widget:levey]
+- **95%** of results fall within 2 SD and **99.7%** within 3 SD.
+- **CV% = SD / mean x 100.** It lets you compare precision between levels.
+| Westgard rule | Meaning | Suggests |
+| 1-2s | One control beyond 2 SD | Warning. Look closer |
+| **1-3s** | One beyond 3 SD | Reject. Random error (or a large shift) |
+| **2-2s** | Two in a row beyond 2 SD, same side | Reject. **Systematic** error |
+| **R-4s** | Two controls in one run more than 4 SD apart | Reject. **Random** error |
+| 4-1s | Four in a row beyond 1 SD, same side | Systematic error |
+| **10x** | Ten in a row on one side of the mean | Systematic error |
+- **Shift:** a sudden jump to a new level. Think of a new lot, a new lamp or a calibration.
+- **Trend:** a slow drift. Think of a failing lamp or aging reagent.
+## When a control fails
+[order] Handle a failed control
+Hold all patient results
+Look for simple mistakes and check reagents and equipment
+Fix the cause
+Repeat the controls
+Repeat the patient samples if the controls pass
+Document what happened and what you did
+: Do not simply repeat a control until it passes.
+## Proficiency testing
+An outside group, such as **CAP**, sends unknown samples, usually **two or three times a year**.
+- Treat them **exactly like patient samples**: same staff, same number of runs.
+- **Never** send them to another lab, and **never** discuss results with another lab before the deadline. Doing so on purpose can cost the lab its certificate.
+- Investigate every wrong answer and write down the correction. Keep records for at least **2 years**.
+- If no program exists for a test, do an **alternative assessment** at least **twice a year**, such as exchanging samples with another lab or blind retesting.
+## Equipment
+| Equipment | Check |
+| **Pipettes** | Accuracy and precision, by weighing water (gravimetric) or with a dye. Usually every 6 to 12 months |
+| **Thermal cycler** | Temperature accuracy of the wells, heating and cooling rate, evenness across the block. At least once a year |
+| **Real-time PCR** | The same, plus **optical** and dye calibration |
+| **Refrigerators and freezers** | Temperature every day, with an alarm |
+| **Centrifuge** | Speed and timer |
+| **Biosafety cabinet** | Certified **every year** and after it is moved |
+| **Spectrophotometer** | Wavelength, linearity, stray light |
+**Calibration verification** at least every **6 months**, and after a complete change of reagents, major maintenance, or controls that show a problem.
+[widget:pipette]
+**Pipette rule:** choose the pipette whose volume is near the **top** of its range. A 2 uL transfer belongs on a P2 or P10 and not on a P200.
+?q Ten control results in a row are slightly above the mean, but all are within 2 SD. What does this suggest?
+= A systematic shift, so look for a change such as a new lot
+* A random error, so repeat the run
+* Nothing, since all values are within limits
+* Contamination of the negative control
+: Ten on one side breaks the 10x rule. Chance alone would almost never do that.
+
+# trouble | Troubleshooting
+> Read the controls first. They tell you which step failed.
+## A way of thinking
+[order] Work on a failed run
+Stop and hold the results
+Look at the controls
+Decide which step they point to
+Check the simple things: right program, reagent, lot, date
+Change one thing and test it
+Document the cause and the fix
+: Changing several things at once may fix the run, but you will not know why.
+[widget:controlreader]
+## Read the pattern
+| Positive control | No-template control | Internal control in the sample | Sample | Meaning |
+| Pass | Negative | Pass | Negative | **Valid negative** |
+| Pass | Negative | Pass or weak | Positive | **Valid positive** |
+| Pass | Negative | **Fails** | Negative | **Invalid.** Inhibition or failed extraction |
+| **Fails** | Negative | Fails | Negative | Whole run failed: reagent, program or instrument |
+| Pass | **Positive** | Pass | Any | **Contamination.** Reject the run |
+## Common problems
+[cards]
+Every well fails, controls included :: Missing reagent, wrong program, dead enzyme or a faulty block.
+One sample fails, controls fine :: Inhibitor, too little DNA or an empty well. Dilute or extract again.
+Smear on the gel :: Too much template or enzyme, too many cycles, or broken DNA.
+Extra bands :: Annealing too cool, too much magnesium, poor primers.
+Bright band under 100 bp :: Primer-dimer.
+Ct values later than usual in all wells :: Reagents losing strength, or a wrong threshold.
+Replicates that do not agree :: Pipetting error, bubbles, poor mixing or very low copy number.
+Edge wells behave differently :: Poor seal, evaporation or an uneven block.
+Allele missing in a known heterozygote :: **Allele dropout.** Often a SNP under a primer. Repeat with other primers.
+No size standard in a capillary run :: Injection problem: bubble, salt or blocked capillary.
+Extra bands on a restriction digest :: Partial digestion or star activity.
+All bisulfite controls look methylated :: Conversion failed.
+## Allele dropout
+If a primer sits on a rare SNP, one copy is **not amplified**, and a heterozygote looks **homozygous**. Clues: a result that does not fit the family or the patient, or a VAF that is 0% or 100% where 50% is expected. Fix: redesign, or confirm with a second primer set.
+[sort] Which step failed?
+Extraction: Low yield and internal control late in one sample
+Amplification setup: All wells including the positive control are blank
+Contamination: The water control has a clear curve
+Detection: The size standard is missing in one capillary
+: The controls divide the work into steps. Use them like a map.
+## Inhibitors
+**Heme, heparin, bile salts, melanin, urea, humic acid, phenol, ethanol, EDTA and SDS.** Ways out: **dilute** the DNA, clean it again, add **BSA**, or use an inhibitor-tolerant enzyme.
+~ The spike test is quick: add a known amount of positive DNA to the suspect sample and to water. If only the sample gives a late Ct, it contains an inhibitor.
+?q A PCR on DNA from stool fails. A 1:10 dilution of the same DNA works well. Why?
+= The dilution weakened an inhibitor
+* The dilution added more magnesium
+* The dilution raised the number of copies
+* The dilution removed the primers
+: You lose a little target, but you lose the same share of inhibitor. If the inhibitor was the problem, the diluted sample does better.
+
+# regs | Regulations and reporting
+> Who sets the rules, what kinds of tests exist, and what goes on a report.
+## Who does what
+| Body | Role |
+| **CLIA** | The federal **law and rules (42 CFR Part 493)** for all labs that test human samples |
+| **CMS** | **Runs** CLIA: certificates, fees, inspections |
+| **CDC** | Technical and scientific advice for CLIA |
+| **FDA** | Clears and approves **test kits**, and decides test **complexity** |
+| **CAP** | Private accreditor of labs. **Checklists** and peer inspections every 2 years |
+| **TJC (The Joint Commission)** | Private accreditor, mostly of hospitals and their labs |
+| **CLSI** | Writes **consensus guidelines** on how to do things. Not a law |
+| **AABB** | Standards for blood banks and relationship testing |
+| **ASHI** | Accredits histocompatibility (HLA) labs |
+| **OSHA** | Worker safety |
+| **HIPAA** | Privacy law for health information |
+[sort] Law or voluntary standard?
+Law or federal rule: CLIA | HIPAA | OSHA Bloodborne Pathogens Standard
+Voluntary guideline or accreditation: CLSI documents | CAP accreditation
+: CAP and TJC have **deemed status**, so a lab that passes their inspection meets CLIA.
+## Complexity
+**Waived, moderate or high.** Most molecular tests are moderate (closed cartridge systems) or **high**. **All laboratory-developed tests are high complexity.**
+## Test categories
+[cards]
+IVD (in vitro diagnostic) :: Cleared or approved by the FDA for a stated clinical use.
+ASR (analyte-specific reagent) :: A building block, such as a primer pair or probe, made under good manufacturing practice. A lab uses it in its own test. The maker may not claim performance. The report needs a disclaimer.
+RUO (research use only) :: Not for diagnosis.
+IUO (investigational use only) :: For studies on the way to approval.
+LDT or LDP (laboratory-developed test or procedure) :: Designed, made and used within one laboratory.
+EUA (emergency use authorization) :: Temporary permission during a declared emergency.
+510(k) and PMA :: Two FDA routes. 510(k) shows that a test is about equal to one already sold. PMA is the full review for high-risk tests.
+Companion diagnostic :: A test needed for the safe and effective use of a certain drug.
+In March 2025 a federal court struck down the FDA's 2024 rule on laboratory-developed tests, and the FDA formally withdrew it in September 2025. LDTs are overseen through **CLIA**.
+## People and competency
+**Competency** is checked **twice in the first year** of testing patients and **once a year** after that. CLIA lists **six parts**:
+- Direct observation of testing
+- Watching how results are recorded and reported
+- Review of worksheets, control records, proficiency results and maintenance records
+- Direct observation of maintenance and function checks
+- Testing of known, blind or proficiency samples
+- Checking problem-solving skills
+**Continuing education:** MB(ASCP) holders certified since 2004 renew every **3 years** through the Credential Maintenance Program.
+## Keeping records
+| Record | Keep at least |
+| Test requests, controls, test records, proficiency testing | **2 years** |
+| Test reports | 2 years |
+| **Pathology** reports | **10 years** |
+| Procedures | 2 years after they are **retired** |
+| Validation records | As long as the test is used, and no less than 2 years |
+State law or an accreditor may ask for longer, above all for genetic tests.
+## The report
+Must have the patient's name and a second identifier, the lab's **name and address**, the test, **date of the report**, specimen source, the **result** with units and interpretation, and any reason a sample was not acceptable.
+A genetic report also gives the method, the variant in **HGVS** terms, its classification, the **limits of the test** and a suggestion for genetic counseling when that fits.
+- **Corrected reports** must be clearly marked. Tell the person who ordered the test **at once**, and keep both versions.
+- **Critical results** go to the care team quickly, with **read-back**, and are documented with name, date and time.
+- Negative does not mean zero risk. After a negative carrier screen, a **residual risk** remains.
+## Genetic privacy
+**GINA** (2008) forbids the use of genetic information by **health insurers and employers**. It does **not** cover life, disability or long-term care insurance.
+[widget:regquiz]
+?q A lab designs its own primers for a JAK2 test and uses it only in its own laboratory. What is this test called?
+= A laboratory-developed test of high complexity
+* An analyte-specific reagent
+* A waived in vitro diagnostic
+* A research-use-only kit
+: The lab makes and validates it. The primers themselves could be ASRs, but the whole test is an LDT, and those are always high complexity.
+
+# safety | Laboratory safety
+> Hazards you meet in a molecular lab and what to do about each.
+## Before you start
+**Standard precautions:** treat all human samples as infectious. Gloves, lab coat and eye protection when splashes are possible. **Wash your hands** after removing gloves and before leaving. No food, drink, phone use at the bench or mouth pipetting.
+[sort] Which protection fits?
+Chemical fume hood: Phenol-chloroform | Beta-mercaptoethanol | Formamide
+Biosafety cabinet, class II: Vortexing sputum | Opening a culture | Processing a respiratory swab
+Ultraviolet face shield: Looking at a gel on a light box
+Cryogenic gloves and face shield: Liquid nitrogen
+: A biosafety cabinet filters **germs**, not vapors. A fume hood removes **vapors**, but does not protect the sample.
+## Biosafety levels
+| Level | Examples | Features |
+| **BSL-1** | Harmless *E. coli* K-12 | Open bench |
+| **BSL-2** | Most patient samples, *Salmonella*, HIV samples, hepatitis B | Biosafety cabinet for aerosols, limited access |
+| **BSL-3** | *Mycobacterium tuberculosis* culture, *Brucella* | Negative pressure, respirators |
+| **BSL-4** | Ebola virus | Full suits, special buildings |
+## Chemicals
+[cards]
+Phenol :: Burns the skin and is absorbed. Pain may come late, since it numbs. Rinse with plenty of water, or polyethylene glycol if you have it. Fume hood.
+Chloroform :: Vapor harms the liver. Suspected carcinogen. Halogenated waste.
+Ethidium bromide :: Intercalates into DNA. Mutagen. Nitrile gloves, separate waste.
+Acrylamide (unpolymerized) :: Neurotoxin, absorbed through the skin.
+Formaldehyde and formalin :: Carcinogen and irritant. Fume hood, exposure monitoring.
+Guanidinium salts :: Harmful. **Never mix with bleach**, which releases toxic gas.
+Sodium hydroxide, strong acids :: Burns. Add **acid to water**, never water to acid.
+Dry ice and liquid nitrogen :: Frostbite, and gas that pushes oxygen out of a small room. Never seal in a tight container.
+**Safety data sheets (SDS)** have **16 sections** and must be available to staff at all times. The **chemical hygiene plan** is required by OSHA.
+## Labels
+**GHS** labels carry a product name, a signal word (**Danger** or **Warning**), hazard statements, pictograms, precautions and the supplier.
+[widget:nfpa]
+## Waste
+| Waste | Goes to |
+| Needles, glass slides, blades | Puncture-proof **sharps** container |
+| Samples, cultures, used swabs | **Biohazard** bag, then autoclave or incinerate |
+| Phenol, chloroform | Labeled hazardous **chemical** waste. Never the sink |
+| Ethidium bromide gels | Separate hazardous waste |
+| **PCR products** | Sealed bag. **Do not open or autoclave** opened tubes in the lab, since steam spreads amplicons |
+## If something happens
+[order] Clean up a spill of a patient sample
+Warn others and put on protection
+Cover the spill with absorbent towels
+Pour on fresh 10% bleach from the outside in
+Wait at least 10 minutes
+Wipe up and discard as biohazard
+Wash your hands and report it
+: For a spill inside a running centrifuge, wait 30 minutes with the lid closed so that droplets settle.
+**Needlestick:** wash with soap and water, report at once, and get medical evaluation right away. HIV medicine works best within **hours** and should start within 72 hours.
+**Eye splash:** rinse for **15 minutes** at the eyewash.
+**Fire:** **RACE** (Rescue, Alarm, Confine, Extinguish or evacuate) and **PASS** (Pull, Aim, Squeeze, Sweep).
+| Fire class | Burning | Extinguisher |
+| A | Paper, wood | Water or ABC |
+| B | Liquids such as ethanol | CO2 or ABC |
+| C | Electrical equipment | CO2 or ABC |
+| D | Metals such as sodium | Special dry powder |
+?q You are cleaning a workstation that was splashed with guanidinium thiocyanate lysis buffer. What must you not use?
+= Bleach
+* Water
+* Paper towels
+* A detergent
+: Bleach and guanidinium salts react and release toxic gases. Take up the buffer with water and detergent first.

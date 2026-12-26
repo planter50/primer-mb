@@ -1,0 +1,642 @@
+@bact
+ap1 Which protein does the mecA gene make?
+= PBP2a
+- Protein A
+- Coagulase
+- Beta-lactamase
+: This penicillin-binding protein has low affinity for beta-lactams.
+
+ap1 Which kind of stool should be tested for Clostridioides difficile?
+= Unformed stool from a patient with diarrhea
+- Formed stool from any hospital patient
+- Any stool, one week after treatment
+- Rectal swabs from all new admissions
+: Many people carry the organism without being ill.
+
+ap2 A rapid tuberculosis test reports an rpoB mutation. What does this suggest?
+= Resistance to rifampin
+- Resistance to isoniazid
+- A nontuberculous mycobacterium
+- Successful treatment
+: It is a warning sign of multidrug resistance, so full susceptibility testing is needed.
+
+ap2 Why do MRSA screening tests aim at the junction of SCCmec and orfX?
+= To avoid counting mecA from other staphylococci
+- To measure the amount of toxin that is made
+- To tell live bacteria from dead bacteria
+- To detect vancomycin resistance as well
+: orfX belongs to S. aureus, so the junction ties the resistance element to the right species.
+
+ap2 A C. difficile PCR is positive, but the toxin immunoassay is negative. What is a possible explanation?
+= The patient carries the organism without making toxin
+- The PCR cannot detect the toxin B gene
+- The patient has a viral infection of the airway
+- The immunoassay detects only the gene
+: PCR finds the gene, and the immunoassay finds the protein. The clinical picture decides.
+
+ap2 Which typing method has the highest power to separate strains in an outbreak?
+= Whole-genome sequencing
+- Pulsed-field gel electrophoresis
+- Multilocus sequence typing
+- Ribotyping
+: It compares the entire genome, down to single bases.
+
+ap2 What does multilocus sequence typing compare?
+= Sequences of about seven housekeeping genes
+- Bands made by a rare-cutting enzyme
+- Masses of ribosomal proteins
+- Lengths of all mobile elements
+: The result is a sequence type, such as ST131, that labs can share.
+
+ap3 A blood culture panel detects Klebsiella pneumoniae and blaKPC. What does this tell the care team?
+= Carbapenems are unlikely to work
+- Vancomycin is the best choice
+- The organism is a contaminant
+- Any penicillin can be used
+: KPC is a carbapenemase. Early notice allows a change of therapy.
+
+ap3 A tuberculosis PCR is still positive after five months of correct treatment, and the patient is well. Cultures are negative. What is the best explanation?
+= DNA from dead bacteria is still present
+- The treatment has failed completely
+- The strain has become resistant to rifampin
+- The PCR detects another species
+: Nucleic acid tests cannot follow the response to treatment. Smear and culture are used.
+
+ap3 A 16S sequence matches both Escherichia coli and Shigella sonnei at 99.8%. What should you do?
+= Use another gene or biochemical tests
+- Report the first name on the list
+- Report Shigella, since it is more serious
+- Repeat the same sequence with more cycles
+: 16S cannot separate some close relatives.
+
+ap2 Match the gene to the resistance.
+[Vancomycin] vanA
+[Carbapenems] blaNDM
+[Methicillin] mecA
+[Isoniazid] katG
+: rpoB, not katG, is the marker for rifampin.
+
+@resp
+ap1 Which gene is targeted to detect all influenza A viruses?
+= Matrix (M)
+- Hemagglutinin (HA)
+- Neuraminidase (NA)
+- S gene
+: M is conserved. HA and NA differ between subtypes.
+
+ap1 Which sample is best for a respiratory virus panel early in an illness?
+= Nasopharyngeal swab
+- Dry throat culture on agar
+- First-catch urine
+- Heparin blood
+: Most cells with virus are in the nasopharynx.
+
+ap2 Which test is preferred to diagnose herpes simplex encephalitis?
+= PCR of cerebrospinal fluid
+- Viral culture of cerebrospinal fluid
+- Serum antibody titer
+- Throat swab for antigen
+: Culture of CSF is rarely positive.
+
+ap2 A PCR for pertussis targets IS481. What is a known weakness?
+= It also detects Bordetella holmesii
+- It misses most strains of B. pertussis
+- It needs live bacteria in the sample
+- It cannot be used on nasopharyngeal samples
+: The insertion sequence is present in many copies, which gives high sensitivity but not full specificity.
+
+ap2 Why do SARS-CoV-2 tests use two or more targets?
+= A mutation in one site will not cause a false negative
+- Each target detects a different human gene
+- Two targets double the speed of the test
+- One target measures antibody and one measures antigen
+: Labs watch for the loss of a single target as a sign of a new variant.
+
+ap2 A patient recovered from a cold four weeks ago and still has rhinovirus detected. What is most likely?
+= Prolonged shedding of viral RNA
+- A failed no-template control
+- A new bacterial pneumonia
+- Integration into the genome
+: Molecular tests can stay positive long after symptoms end.
+
+ap3 A child with bloody diarrhea has a stool panel positive for stx2. Why is a reflex culture done?
+= Public health needs an isolate for typing
+- The PCR result is wrong in most cases
+- Culture is faster than the panel
+- Culture finds the toxin gene more often
+: Outbreaks are traced by whole-genome sequencing of isolates.
+
+ap3 Metagenomic sequencing of spinal fluid finds a few reads of Cutibacterium acnes. The water control shows the same. What does this mean?
+= Background contamination
+- Bacterial meningitis
+- A novel human pathogen
+- A sequencing run that failed
+: Skin bacteria and reagent DNA appear in all such tests. Always compare with the control.
+
+ap3 An influenza A sample is strongly positive for the M gene but negative for H1 and H3. Who should know quickly?
+= The public health laboratory
+- The kit manufacturer only
+- The patient's employer
+- The blood bank
+: It may be a novel strain, such as avian influenza. These are reportable at once.
+
+ap2 Which TWO viruses need RT-PCR?
+= Respiratory syncytial virus
+= Norovirus
+- Adenovirus
+- Herpes simplex virus
+- JC virus
+: The first two have RNA genomes. The others have DNA.
+
+ap2 Match the target to the organism.
+[Pertussis] IS481
+[SARS-CoV-2] ORF1ab
+[Enterovirus] 5' untranslated region
+[Shiga toxin-producing E. coli] stx2
+: Knowing the targets helps you to read a package insert.
+
+@sti
+ap1 Which urine sample is best for a chlamydia NAAT in a man?
+= First-catch urine
+- Midstream urine
+- 24-hour urine
+- Catheter urine from the bladder
+: The first 20 to 30 mL washes infected cells from the urethra.
+
+ap1 Which two HPV types cause about 70% of cervical cancers?
+= 16 and 18
+- 6 and 11
+- 31 and 33
+- 1 and 2
+: Types 6 and 11 cause genital warts.
+
+ap2 Which HPV protein leads to the breakdown of p53?
+= E6
+- E7
+- L1
+- E2
+: E7 binds RB. E2 normally holds both E6 and E7 in check.
+
+ap2 A patient with chlamydia is tested again by NAAT one week after treatment and is positive. What is most likely?
+= Nucleic acid from dead organisms
+- Resistance to the antibiotic
+- A new infection from a partner
+- A laboratory mix-up of samples
+: Wait about four weeks before a test of cure by NAAT.
+
+ap2 What is an advantage of testing for HPV E6 and E7 mRNA?
+= It shows that the oncogenes are active
+- It detects low-risk types as well
+- It does not need any amplification
+- It tells the age of the infection
+: Active oncogenes fit better with real disease than viral DNA alone.
+
+ap2 A throat swab is positive for gonorrhea by one NAAT and negative by another with a different target. What could cause a false positive?
+= Other Neisseria species in the throat
+- Lactobacillus in the throat
+- Human papillomavirus in the throat
+- Heparin in the transport medium
+: The throat holds many harmless Neisseria that share sequences.
+
+ap3 Why did some chlamydia tests miss the Swedish variant?
+= Their target on the plasmid was deleted
+- The organism had lost its ribosomal RNA
+- The organism was too large for the filter
+- The primers bound to human DNA instead
+: The strain spread unseen for years. Tests now use two targets.
+
+ap2 When HPV DNA joins the host genome, which viral gene is usually broken?
+= E2
+- E6
+- E7
+- L1
+: Loss of E2 removes the brake on E6 and E7.
+
+ap3 Gonorrhea persists after correct treatment. Which test is needed most?
+= Culture with susceptibility testing
+- A second NAAT on the same day
+- A Gram stain of a urine sample
+- HPV genotyping
+: Molecular tests do not yet give a complete resistance profile.
+
+ap3 A 23S rRNA mutation is found in Mycoplasma genitalium. What does it predict?
+= Failure of azithromycin
+- Failure of vancomycin
+- Response to penicillin
+- Loss of virulence
+: Macrolides bind the 23S rRNA. The organism has no cell wall, so penicillin never works.
+
+@viral
+ap1 Which HIV marker appears first in blood after infection?
+= RNA
+- p24 antigen
+- IgM antibody
+- IgG antibody
+: RNA can be found about 10 days after infection.
+
+ap1 What is the usual measure of cure in hepatitis C?
+= No RNA 12 weeks after treatment ends
+- No antibody 12 weeks after treatment ends
+- A fall in RNA of 1 log during treatment
+- A normal liver enzyme on one occasion
+: This is called SVR12. Antibody stays positive for years.
+
+ap2 An HCV antibody test is reactive, and HCV RNA is not detected. What does this usually mean?
+= Past infection that has cleared
+- Current active infection
+- Infection within the last week
+- Immunity from a vaccine
+: A false positive antibody is also possible. There is no hepatitis C vaccine.
+
+ap2 Which test should be used for a 6-week-old baby whose mother has HIV?
+= HIV nucleic acid test
+- HIV antigen/antibody combination test
+- HIV-1/HIV-2 differentiation test
+- Western blot
+: The mother's antibodies cross the placenta, so antibody tests can be positive without infection.
+
+ap2 HIV viral load changes from 40,000 to 25,000 copies/mL. How should this be read?
+= Within the usual variation
+- A successful response to therapy
+- A sign of drug resistance
+- A laboratory error
+: The change is only 0.2 log. More than 0.5 log is needed.
+
+ap2 Which HIV gene is sequenced to look for resistance to the main drug classes?
+= pol
+- env
+- gag p24
+- nef
+: It codes for reverse transcriptase, protease and integrase.
+
+ap2 What does M184V mean?
+= Methionine 184 is replaced by valine
+- Valine 184 is replaced by methionine
+- Base 184 changes from M to V
+- Methionine is deleted at 184
+: It causes resistance to lamivudine and emtricitabine.
+
+ap3 A kidney transplant patient has a rising creatinine and a high viral load in plasma and urine. Which virus is most likely?
+= BK virus
+- Hepatitis A virus
+- Human papillomavirus
+- Rotavirus
+: BK virus nephropathy can destroy the transplanted kidney.
+
+ap3 A CMV load was followed in whole blood at one hospital and then in plasma at another. The value falls tenfold. What is the best comment?
+= The sample types differ, so do not compare them
+- The treatment is clearly working
+- The first laboratory made an error
+- The virus has developed resistance
+: Follow one patient with one method and one sample type.
+
+ap3 The HIV antigen/antibody test is reactive, the differentiation test is negative, and HIV-1 RNA is not detected. What is the likely conclusion?
+= The first test was a false positive
+- Acute HIV-1 infection
+- Chronic HIV-1 infection
+- A failed RNA extraction in every case
+: With no antibody and no RNA, HIV-1 is not present. HIV-2 can be considered when risk exists.
+
+ap2 Why is the 5' untranslated region a good target for hepatitis C detection?
+= It is highly conserved between genotypes
+- It changes fast enough to show resistance
+- It is present only in genotype 1
+- It codes for the surface protein
+: For genotyping, core or NS5B sequences separate types more clearly.
+
+ap2 Put the HIV testing steps in order.
++ Antigen/antibody combination test
++ HIV-1/HIV-2 antibody differentiation test
++ HIV-1 nucleic acid test
+: The third step is needed only when the first is reactive and the second is negative or unclear.
+
+@heme
+ap1 Which translocation makes the Philadelphia chromosome?
+= t(9;22)
+- t(8;14)
+- t(15;17)
+- t(11;14)
+: It joins BCR on 22 to ABL1 on 9.
+
+ap1 Which gene change is found in about 95% of patients with polycythemia vera?
+= JAK2 V617F
+- KIT D816V
+- FLT3-ITD
+- CALR deletion
+: Most of the rest have a change in JAK2 exon 12.
+
+ap2 Which BCR::ABL1 protein is typical for chronic myeloid leukemia?
+= p210
+- p190
+- p230
+- p53
+: p190 is typical for Ph-positive acute lymphoblastic leukemia.
+
+ap2 A patient with acute leukemia is bleeding, and PML::RARA is detected. Why is the result urgent?
+= Treatment with ATRA should start at once
+- Imatinib should start at once
+- The patient needs trastuzumab at once
+- The result proves the sample was mixed up
+: Acute promyelocytic leukemia causes fatal bleeding, but it can usually be cured.
+
+ap2 What does BCR::ABL1 of 0.01% IS mean?
+= A deep response, MR4
+- No response to treatment
+- The usual level at diagnosis
+- A result that cannot be measured
+: MR3 is 0.1%, MR4 is 0.01% and MR4.5 is 0.0032%.
+
+ap2 Which method is best for following minimal levels of BCR::ABL1?
+= Quantitative RT-PCR
+- Karyotyping
+- Interphase FISH
+- Southern blot
+: It finds about 1 leukemic cell in 100,000.
+
+ap3 BCR::ABL1 rises tenfold during imatinib treatment, and the patient takes every dose. What should be tested next?
+= Mutations in the ABL1 kinase domain
+- JAK2 V617F
+- Chimerism with STR markers
+- Factor V Leiden
+: T315I and others change which drug will work.
+
+ap3 A p210-only assay is negative in a new patient with Ph-positive ALL by karyotype. What is the most likely reason?
+= The patient has the p190 transcript
+- The karyotype is wrong
+- The patient has a JAK2 mutation
+- The RNA contains genomic DNA
+: p190 uses a different breakpoint in BCR. A screening test should cover both.
+
+ap2 How is FLT3-ITD usually detected?
+= PCR and fragment sizing by capillary electrophoresis
+- PCR and digestion with EcoRV at codon 835
+- Culture of leukemic cells with the drug
+- Array CGH of whole chromosomes
+: The duplicated piece makes the product longer. The enzyme test is for the D835 mutation.
+
+ap2 Which mutation points to systemic mastocytosis?
+= KIT D816V
+- BRAF V600E
+- MYD88 L265P
+- NPM1 insertion
+: It is often present at a low level, so a sensitive method is needed.
+
+ap3 A patient with a high platelet count is negative for BCR::ABL1 and JAK2 V617F. Which genes come next?
+= CALR and MPL
+- PML and RARA
+- KRAS and NRAS
+- FLT3 and NPM1
+: One of the three driver genes is found in most essential thrombocythemia.
+
+ap2 Match the finding to the disease.
+[Chronic myeloid leukemia] BCR::ABL1 p210
+[Acute promyelocytic leukemia] PML::RARA
+[Polycythemia vera] JAK2 V617F
+[Essential thrombocythemia] CALR exon 9
+: Each points to a disease and often to a drug.
+
+@lymph
+ap1 What pattern does a reactive lymph node show in an IGH clonality test?
+= A bell-shaped spread of many peaks
+- One sharp peak
+- No peaks at all
+- Two peaks of exactly equal height
+: Many different B cells give products of many lengths.
+
+ap1 Which translocation is typical of follicular lymphoma?
+= t(14;18)
+- t(11;14)
+- t(8;14)
+- t(9;22)
+: It puts BCL2 under the control of the IGH enhancer.
+
+ap2 Which gene is overexpressed in mantle cell lymphoma?
+= CCND1 (cyclin D1)
+- BCL2
+- MYC
+- ALK
+: t(11;14) places it next to IGH.
+
+ap2 Which target is preferred to test T-cell clonality?
+= TRG
+- IGH
+- IGK
+- BCL2
+: T-cell receptor gamma rearranges early and has few gene segments.
+
+ap2 Which mutation supports Waldenström macroglobulinemia?
+= MYD88 L265P
+- BRAF V600E
+- KIT D816V
+- JAK2 V617F
+: BRAF V600E is the marker for hairy cell leukemia.
+
+ap2 What does TdT do during receptor gene rearrangement?
+= Adds random bases at the joints
+- Cuts at the recombination signals
+- Joins the constant region to the VDJ
+- Methylates the unused gene copy
+: This makes the length of each junction different, which is the basis of clonality tests.
+
+ap3 A follicular lymphoma gives no clonal IGH peak, although the diagnosis is certain. What is the best explanation?
+= Somatic hypermutation changed the primer sites
+- The tumor cells have no IGH gene
+- The tumor is of T-cell origin
+- The size standard was too concentrated
+: Adding IGK and other framework primers finds most of these.
+
+ap3 A clonal TRG peak is found in an elderly man with a viral infection and no lymphoma. What does this show?
+= Clonality alone does not prove cancer
+- The patient must have leukemia
+- The test was contaminated
+- The sample came from a B cell
+: Large benign T-cell clones are common in older people. Combine the result with the tissue findings.
+
+ap2 Why is FISH often better than PCR for t(14;18) and t(8;14)?
+= The breakpoints are spread over large regions
+- The fusion makes no change in the DNA
+- The fused genes make a very long protein
+- PCR cannot be used on lymph nodes
+: PCR primers cover only the main clusters and miss many cases.
+
+ap2 Which finding predicts a poor outlook in chronic lymphocytic leukemia?
+= Deletion of 17p
+- Deletion of 13q alone
+- Mutated IGHV
+- A normal TP53 gene
+: The TP53 gene lies on 17p. Mutated IGHV is a favorable sign.
+
+ap3 Duplicate clonality tests on a tiny biopsy give sharp peaks of different sizes each time. What do you report?
+= No reproducible clone, probably too few cells
+- A true clone with two rearranged alleles
+- Two separate lymphomas
+- A failed positive control
+: Real clones give the same size each time.
+
+ap2 Match the translocation to the lymphoma.
+[Burkitt] t(8;14)
+[Mantle cell] t(11;14)
+[Follicular] t(14;18)
+[Anaplastic large cell] t(2;5)
+: The first three involve IGH on 14q32.
+
+@solid
+ap1 Amplification of which gene predicts response to trastuzumab?
+= ERBB2 (HER2)
+- EGFR
+- KRAS
+- BRCA1
+: Trastuzumab is an antibody against the HER2 protein.
+
+ap1 Which mutation predicts that cetuximab will not work in colon cancer?
+= KRAS G12D
+- MGMT methylation
+- KIT exon 11
+- JAK2 V617F
+: KRAS lies below EGFR in the pathway and keeps signaling.
+
+ap2 A breast tumor scores 2+ for HER2 by immunohistochemistry. What comes next?
+= In situ hybridization for HER2
+- Report as positive
+- Report as negative
+- KRAS sequencing
+: 2+ is unclear. FISH or another in situ method decides.
+
+ap2 FISH shows an average of 8 HER2 signals and 2 CEP17 signals per cell. What is the result?
+= HER2 amplified, ratio 4.0
+- HER2 not amplified, ratio 0.25
+- HER2 not amplified, ratio 1.0
+- Unclear, ratio 2.0
+: 8 / 2 = 4. A ratio of 2.0 or more with 4 or more copies is positive.
+
+ap2 Which two EGFR changes make up most of the drug-sensitive mutations in lung cancer?
+= Exon 19 deletions and L858R
+- T790M and C797S
+- G12C and G12D
+- V600E and V600K
+: T790M and C797S are resistance mutations.
+
+ap2 Which tumor type is matched with the EWSR1::FLI1 fusion?
+= Ewing sarcoma
+- Synovial sarcoma
+- Papillary thyroid cancer
+- Neuroblastoma
+: The translocation is t(11;22).
+
+ap2 Which sample is best for cell-free tumor DNA?
+= Plasma in a stabilizing tube
+- Serum from a clotted tube
+- Whole blood in heparin
+- Washed red blood cells
+: Clotting bursts white cells, whose normal DNA dilutes the tumor DNA in serum.
+
+ap3 A plasma test finds no EGFR mutation in a patient with lung cancer. What is the best comment?
+= A mutation is not ruled out, test tissue if possible
+- The tumor has no EGFR mutation
+- The patient does not have lung cancer
+- The patient should start an EGFR inhibitor
+: Some tumors shed very little DNA.
+
+ap3 A plasma test finds a DNMT3A mutation at 3% in a 74-year-old with colon cancer. What is the likely source?
+= Clonal hematopoiesis in blood cells
+- The colon tumor
+- A germline syndrome
+- Contamination with amplicon
+: Mutations in DNMT3A, TET2 and ASXL1 are common in aging blood. Test the white cells to confirm.
+
+ap3 A brain tumor has an IDH1 R132H mutation and codeletion of 1p and 19q. What is it?
+= Oligodendroglioma
+- Glioblastoma, IDH wild type
+- Medulloblastoma
+- Neuroblastoma
+: Both changes are needed for this diagnosis.
+
+ap2 Which finding in ovarian cancer predicts benefit from a PARP inhibitor?
+= BRCA1 mutation
+- KRAS mutation
+- HER2 score of 0
+- Normal homologous recombination
+: Tumors that cannot repair double-strand breaks die when PARP is blocked as well.
+
+ap2 Match the target to the drug.
+[Osimertinib] EGFR exon 19 deletion
+[Sotorasib] KRAS G12C
+[Imatinib] KIT exon 11
+[Trastuzumab] ERBB2 amplification
+: The test comes before the prescription.
+
+@hered
+ap1 Which genes cause Lynch syndrome?
+= MLH1, MSH2, MSH6 and PMS2
+- BRCA1, BRCA2, PALB2 and ATM
+- APC, MUTYH, STK11 and SMAD4
+- RET, MEN1, VHL and NF1
+: They code for the mismatch repair proteins.
+
+ap1 About what variant allele fraction is expected for a germline heterozygous variant in blood?
+= 50%
+- 5%
+- 25%
+- 100%
+: One of the two copies carries it in every cell.
+
+ap2 A colon tumor shows 3 of 5 unstable mononucleotide markers. What is the result?
+= MSI-high
+- MSI-low
+- Microsatellite stable
+- Not enough markers for a result
+: Two or more of five is MSI-high.
+
+ap2 What sample is needed next to the tumor for a PCR-based microsatellite test?
+= Normal tissue or blood of the same patient
+- Tumor from a different patient
+- Blood from a parent
+- Plasma after chemotherapy
+: Shifts are seen by comparing tumor with normal DNA.
+
+ap2 Loss of MLH1 and PMS2 with BRAF V600E is found in a colon tumor. What does this suggest?
+= A sporadic tumor
+- Lynch syndrome due to MSH2
+- Familial adenomatous polyposis
+- Li-Fraumeni syndrome
+: The MLH1 promoter is methylated in these tumors.
+
+ap2 Which protein is usually lost together with MSH2?
+= MSH6
+- PMS2
+- MLH1
+- EPCAM only
+: MSH6 is unstable without its partner MSH2.
+
+ap3 BRCA1 and BRCA2 sequencing is normal in a woman from a family with many cases of breast and ovarian cancer. What should be checked?
+= Large deletions and duplications
+- KRAS hot spots
+- Mitochondrial DNA
+- Telomere length
+: Sequencing can miss the loss of a whole exon. MLPA or copy number analysis finds it.
+
+ap3 Why do hereditary cancers often appear at a younger age than sporadic ones?
+= One of the two hits is already present at birth
+- The tumors grow from stem cells only
+- The inherited copy mutates faster in childhood
+- Both gene copies are lost before birth
+: This is Knudson's two-hit idea. Only one further event is needed in each cell.
+
+ap2 Which syndrome is linked to germline TP53 variants?
+= Li-Fraumeni
+- Cowden
+- Lynch
+- Von Hippel-Lindau
+: It causes sarcomas, breast cancer, brain tumors and leukemia at young ages.
+
+ap2 A tumor-only panel shows a BRCA2 variant at 52%. What should be done?
+= Offer germline testing with counseling
+- Report it as somatic only
+- Ignore it, since the tumor was tested
+- Repeat the panel on the same block
+: A fraction near 50% may be germline, which matters for the patient and the family.
+
+ap3 Match the finding to its likely origin.
+[Points to Lynch syndrome] Loss of MSH2 and MSH6
+[Points to a sporadic tumor] MLH1 promoter methylation | BRAF V600E
+: BRAF V600E and MLH1 methylation are used to decide who needs germline testing.

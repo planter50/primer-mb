@@ -1,0 +1,376 @@
+# enzymes | Enzymes on the bench
+> Each molecular method is built around an enzyme. Know what each one needs and what it makes.
+## The toolbox
+| Enzyme | What it does | Where you use it |
+| **Taq DNA polymerase** | Copies DNA at 72 C, survives 95 C, has 5' to 3' exonuclease, no proofreading | PCR, TaqMan probes |
+| **Pfu, Phusion and other proofreaders** | 3' to 5' exonuclease corrects errors | Cloning, NGS libraries |
+| **Tth polymerase** | Reverse transcriptase with **manganese**, DNA polymerase with magnesium | One-enzyme RT-PCR |
+| **Klenow fragment** | DNA polymerase I without the 5' to 3' exonuclease | Labeling, filling in ends |
+| **Reverse transcriptase** | Makes DNA from RNA | cDNA, RT-PCR, TMA, NASBA |
+| **T7 RNA polymerase** | Makes many RNA copies from a T7 promoter | TMA, NASBA, probe synthesis |
+| **DNA ligase** | Joins a 3' OH to a 5' phosphate | Cloning, NGS adapters, MLPA |
+| **RNase H** | Destroys the RNA strand of an RNA-DNA hybrid | NASBA, TMA |
+| **Uracil-N-glycosylase (UNG)** | Removes uracil from DNA, so the strand breaks when heated | Carryover control |
+| **Proteinase K** | Digests proteins, including nucleases | Extraction |
+| **DNase I, RNase A** | Destroy DNA or RNA | Cleaning up a preparation |
+| **Alkaline phosphatase** | Removes 5' phosphates | Stops vectors closing on themselves |
+| **Polynucleotide kinase** | Adds a 5' phosphate | End labeling |
+| **Terminal transferase (TdT)** | Adds bases to a 3' end with no template | Tailing. Also a marker of lymphoblasts |
+## Restriction enzymes
+**Type II** restriction endonucleases cut double-stranded DNA at a specific **palindrome**. Bacteria use them against phage and protect their own DNA by **methylation**.
+- *Eco*RI cuts G^AATTC and leaves a **5' overhang** (sticky ends).
+- *Sma*I cuts CCC^GGG and leaves **blunt ends**.
+- A 4-base cutter cuts on average every 256 bp (4 to the power of 4). A 6-base cutter cuts about every 4,096 bp.
+- **Star activity** is cutting at the wrong sites. Causes include too much glycerol (over 5%), too much enzyme, long digestion, high pH and low salt.
+- *Hpa*II and *Msp*I both recognize CCGG. ***Hpa*II is blocked by methylation** of the inner C and *Msp*I is not. Comparing them shows methylation.
+[sort] Endonuclease or exonuclease?
+Endonuclease: EcoRI | DNase I | Cas9
+Exonuclease: Proofreading activity of Pfu | Exonuclease I used in PCR cleanup
+: Endonucleases cut inside a strand. Exonucleases chew from an end.
+**ExoSAP** cleanup uses exonuclease I to destroy leftover primers and shrimp alkaline phosphatase to inactivate leftover dNTPs before sequencing.
+## What polymerases need
+Template, primer with a 3' OH, dNTPs, the right buffer and **Mg2+**. Magnesium is a cofactor. **EDTA** binds it, so carryover from an extraction can stop a PCR.
+[order] UNG carryover control
+Run every PCR with dUTP in place of some or all of the dTTP
+Add UNG to each new reaction
+Hold at about 50 C so that UNG removes uracil from old amplicons
+Heat to 95 C to break the damaged strands and inactivate UNG
+Amplify the patient's natural DNA
+: Natural DNA contains thymine, so it is safe. UNG cannot protect against contamination from natural DNA, such as another patient's sample.
+?q Which activity of Taq polymerase makes a TaqMan probe give a signal?
+= 5' to 3' exonuclease
+* 3' to 5' exonuclease
+* Reverse transcriptase
+* Endonuclease
+: As Taq extends the primer, it runs into the probe and cuts it from its 5' end. The reporter dye is freed from its quencher and glows.
+
+# design | Primer, probe and assay design
+> Good primers prevent most PCR problems. Know the design rules and what goes wrong when they are broken.
+## Rules for primers
+| Property | Aim for |
+| Length | **18 to 25** bases, often about 20 |
+| GC content | **40 to 60%** |
+| Tm | 55 to 65 C, and both primers **within 5 C** of each other (ideally 2 C) |
+| 3' end | One or two G or C bases (a **GC clamp**), no more than 3 in the last 5 |
+| Avoid | Runs of 4 or more of the same base, hairpins, and primers that match each other |
+| Position | No known SNPs under the primer, above all near the 3' end |
+! The **3' end** matters most, because that is where the polymerase starts. A mismatch at the last base can stop the reaction. A mismatch near the 5' end is often tolerated, so tails and labels go there.
+## Choosing the two primers
+Primers face each other. The **forward** primer has the same sequence as the top strand at the left end of the target. The **reverse** primer is the **reverse complement** of the top strand at the right end.
+Example top strand: 5'-ATGCCGTA ... GGATTCAC-3'. Forward: 5'-ATGCCGTA-3'. Reverse: 5'-GTGAATCC-3'.
+[widget:primerpair]
+## Working out Tm
+For short oligos (under about 20 bases), the **Wallace rule** gives a quick estimate:
+**Tm = 2 x (A + T) + 4 x (G + C)**
+A 20-mer with 10 G or C and 10 A or T: 2 x 10 + 4 x 10 = **60 C**. The annealing temperature is usually set **about 5 C below the lowest primer Tm**.
+A longer formula, for products and long probes: Tm = 81.5 + 16.6 log[Na+] + 0.41(%GC) - 675/length. Software uses nearest-neighbor values, which are more accurate.
+## What changes Tm
+[sort] Raises or lowers Tm?
+Raises Tm: Higher salt | More G and C | Longer oligo | Locked nucleic acid or minor groove binder
+Lowers Tm: Formamide or DMSO | Mismatched base | Urea
+: Salt shields the negative backbones from each other, so the duplex is more stable.
+## Primer-dimers
+Primers can pair with each other through complementary 3' ends and be copied. The product is short, usually **under 100 bp**. It uses up primers and gives a false signal with SYBR Green. Fixes: redesign, use less primer, raise the annealing temperature, or use a **hot-start** enzyme.
+## Probe rules
+- A TaqMan probe should have a Tm **about 8 to 10 C above** the primers, so that it binds first.
+- **No G at the 5' end** of the probe. G next to a dye quenches it.
+- Keep amplicons short for real-time PCR: about **70 to 150 bp**. Short products also work better on damaged DNA from fixed tissue.
+## Planning a whole assay
+[order] Develop a new assay
+Define the clinical question and the target
+Check the target sequence against databases for conserved and unique regions
+Design primers and probes and check them with BLAST
+Optimize reaction conditions with known samples
+Validate performance
+Write the procedure and train staff
+: Checking with **BLAST** shows whether a primer also matches other genes, pseudogenes or organisms.
+**Pseudogenes** are inactive copies of a gene that can also be amplified. *GBA1*, *PMS2* and *CYP2D6* are well-known problems. Place primers where the real gene and the copy differ.
+?q Primer A has a Tm of 62 C and primer B has a Tm of 58 C. What is a good starting annealing temperature?
+= 53 C
+* 62 C
+* 72 C
+* 45 C
+: Start about 5 C below the lower Tm. Too high and primer B will not bind. Too low and both will bind in the wrong places.
+
+# extract | Nucleic acid extraction
+> Getting clean DNA or RNA out of blood, swabs, tissue and bone marrow. Most failures start here.
+## Three jobs
+1. **Lyse** the cells. Use detergent (SDS), chaotropic salt, heat, enzymes or beads.
+2. **Separate** nucleic acid from protein, lipid and other debris.
+3. **Recover** it in a clean buffer, such as TE or water.
+## Methods
+| Method | How it works | Good and bad |
+| **Organic (phenol-chloroform)** | Protein goes into the phenol or the interphase. Nucleic acid stays in the **upper aqueous** layer | High purity. Toxic and slow |
+| **Salting out** | High salt makes protein fall out of solution | Cheap and safe. Less pure |
+| **Silica column** | DNA binds silica in **high chaotropic salt**, is washed with ethanol, and comes off in **low salt** | Fast and clean. The most common manual method |
+| **Magnetic beads** | Silica-coated beads are held by a magnet during washes | Best for **automation** |
+| **Chelex resin** | Boil the sample. The resin binds **magnesium**, which protects DNA from nucleases | Fast, one tube. DNA is single stranded and impure |
+| **Alkaline lysis** | High pH breaks cells and denatures DNA. Small plasmids snap back when neutralized | Plasmids |
+[order] Extract DNA on a silica column
+Lyse cells with proteinase K and a chaotropic buffer
+Add ethanol and load the sample
+Spin so that DNA binds to the silica
+Wash with ethanol buffer
+Spin again to dry the membrane
+Elute with TE or water
+: Ethanol left on the membrane carries into the sample and inhibits PCR. The dry spin prevents that.
+**Chaotropic salts**, such as **guanidinium thiocyanate**, unfold proteins, inactivate nucleases and help DNA stick to silica.
+!! Never mix guanidine waste with **bleach**. It releases toxic gas.
+## RNA needs more care
+- **RNases** are everywhere, including skin, and they are very stable. Wear gloves and change them often. Use RNase-free tips and tubes, and keep samples on ice.
+- **DEPC** treatment of water destroys RNase. DEPC reacts with Tris, so do not use it to treat Tris buffers.
+- **Beta-mercaptoethanol** and guanidinium inactivate RNase during lysis.
+- **Acid phenol** (pH about 4 to 5) keeps RNA in the aqueous layer and moves DNA to the interphase. Alkaline phenol (pH about 8) keeps DNA in the aqueous layer.
+- Treat with **DNase** if leftover DNA would be a problem.
+- Oligo(dT) beads capture **mRNA** by its poly(A) tail.
+## Samples and their problems
+[sort] Match the inhibitor or problem to the sample
+Whole blood: Heme and hemoglobin | Heparin if the wrong tube was used
+Stool: Bile salts and complex sugars
+FFPE tissue: Cross-linked, broken DNA | Paraffin that must be removed first
+Sputum: Thick mucus that must be liquefied
+: Formalin links proteins to DNA and changes cytosine to uracil, which can look like a C to T variant.
+For blood, **red cells are lysed first**. Human red cells have no nucleus, so they add only heme and no DNA. DNA comes from **white cells**.
+## Precipitation
+Add salt (such as sodium acetate) and cold **ethanol** (2 to 2.5 volumes) or **isopropanol** (0.6 to 1 volume). Spin, wash with **70% ethanol** to remove salt, dry and dissolve. A carrier such as glycogen helps recover tiny amounts.
+## Buffers
+**TE** is Tris with **EDTA**. EDTA binds magnesium, which DNases need, so DNA keeps well. Too much EDTA inhibits PCR.
+~ Automated extractors remove many manual errors, but they add others: clots in the tip, too little sample volume, a reagent cartridge loaded wrong. An **extraction control** added to each sample shows whether the whole process worked.
+?q During a phenol-chloroform extraction at pH 8, where is the DNA?
+= In the upper aqueous layer
+* In the lower organic layer
+* In the white interphase
+* Stuck to the tube wall
+: DNA is charged and stays in water. Proteins collect at the interphase and in the organic layer. At acid pH, DNA moves to the interphase and only RNA stays in the water.
+
+# quant | Measuring quantity and quality
+> How much do you have, how pure is it, and is it still in one piece?
+## Spectrophotometry
+At **260 nm** with a 1 cm light path, an absorbance of 1.0 equals:
+| Nucleic acid | Concentration at A260 = 1.0 |
+| Double-stranded DNA | **50** ug/mL |
+| RNA | **40** ug/mL |
+| Single-stranded DNA | about **33** ug/mL |
+**Concentration = A260 x factor x dilution.** An A260 of 0.25 on a 1:20 dilution of DNA is 0.25 x 50 x 20 = **250 ug/mL**, which is the same as 250 ng/uL.
+[widget:nanodrop]
+## Purity ratios
+| Ratio | Good value | Low value means |
+| **A260/A280** | **1.8** for DNA, **2.0** for RNA | **Protein** or phenol |
+| **A260/A230** | 2.0 to 2.2 | Guanidine salt, phenol, carbohydrate, ethanol residue |
+A high A260/A280 (over 2.0) in a DNA sample suggests **RNA** contamination. A260/A280 also falls if the water is acidic.
+**A320** should be near zero. It shows cloudiness, and it is subtracted as background.
+[sort] What does the reading suggest?
+Protein contamination: A260/A280 of 1.5
+RNA in a DNA prep: A260/A280 of 2.05 in a DNA sample
+Guanidine carryover: A260/A230 of 0.7
+Clean DNA: A260/A280 of 1.82 and A260/A230 of 2.1
+: Read both ratios. One ratio can look fine while the other shows a problem.
+## Fluorometry
+Dyes such as **PicoGreen** and the Qubit reagents glow only when bound to double-stranded DNA. Fluorometry is **more sensitive and more specific**, because free nucleotides, RNA and protein are not counted. It does not measure purity. It is the usual choice before NGS library preparation.
+! A sample reads 80 ng/uL by absorbance and 15 ng/uL by fluorometry. The absorbance is counting other things, such as RNA, single strands or free nucleotides. Trust the fluorometer for usable double-stranded DNA.
+## Is it intact?
+- **Genomic DNA on an agarose gel:** one tight band of high molecular weight, over 20 kb. A **smear** means that it is broken.
+- **Total RNA:** clear **28S and 18S** bands at about **2:1**. Instruments report an **RNA integrity number (RIN)** from 1 (degraded) to **10** (intact). Many expression tests want 7 or higher.
+- **FFPE RNA:** RIN is not useful. Use **DV200**, the percentage of fragments over 200 bases.
+- **qPCR quality check:** compare a short and a long amplicon.
+## Useful conversions
+- 1 ug/mL = 1 ng/uL
+- 1 bp of DNA averages **660** g/mol (650 is also used). One base of RNA averages about 340, and one base of single-stranded DNA about 330
+- 1 ng of human DNA = about 300 haploid genome copies
+?q RNA has an A260 of 0.5 after a 1:50 dilution. What is the concentration?
+= 1,000 ug/mL
+* 1,250 ug/mL
+* 25 ug/mL
+* 20 ug/mL
+: 0.5 x 40 x 50 = 1,000 ug/mL. Use 40 for RNA. Using 50 by mistake gives 1,250.
+
+# gel | Electrophoresis
+> Sorting fragments by size with an electric field.
+## The principle
+DNA is negative, so it runs from the **cathode (black, negative)** to the **anode (red, positive)**. Small fragments move **faster and farther**. Distance is proportional to the **log of the size**.
+[widget:gelsim]
+## Choosing a gel
+| Gel | Range | Use |
+| **Agarose 0.8 to 1%** | About 0.5 to 10 kb | Genomic DNA, large PCR products, plasmids |
+| **Agarose 2 to 3%** | About 100 bp to 2 kb | Usual PCR products |
+| **Polyacrylamide** | About 5 to 500 bp, can separate **one base** | Small fragments, repeat sizing, SSCP |
+| **Pulsed-field gel** | 30 kb to 10 Mb | Whole bacterial chromosomes cut with rare cutters |
+| **Capillary** | About 20 to 1,000 bp, one-base resolution | Sanger sequencing, STRs, fragment analysis |
+Higher gel concentration means smaller pores, which separate **small** fragments better.
+!! Unpolymerized **acrylamide** is a **neurotoxin**. Wear gloves. **Ethidium bromide** is a mutagen, so handle and discard it as hazardous waste.
+## Buffers and conditions
+- **TBE** has better buffering capacity and gives sharp small bands. **TAE** is better for large fragments and for DNA you will recover.
+- Voltage too high gives heat, smeared or "smiling" bands. A run in **water** instead of buffer will not work, since no ions carry the current.
+- **Loading dye** adds density (glycerol or sucrose), so the sample sinks, and color, so you can follow the run.
+- **Formamide, urea or heat** keep strands apart in **denaturing** gels. For RNA, use **formaldehyde or glyoxal**.
+## Shapes of plasmid DNA
+[order] Rank uncut plasmid forms from fastest to slowest
+Supercoiled
+Linear
+Nicked (open circle)
+: The compact supercoiled form slips through the pores. The floppy open circle drags. The order can change with gel conditions.
+## Seeing the bands
+- **Ethidium bromide** slides between the bases (**intercalates**) and glows orange under ultraviolet light.
+- **SYBR** dyes are more sensitive. **Silver stain** is more sensitive still, and it also stains protein.
+## Capillary electrophoresis
+Samples go into a thin glass capillary filled with polymer. They enter by **electrokinetic injection**, which favors small, highly charged molecules, so excess **salt** in a sample blocks DNA from loading. A laser reads fluorescent labels near the end.
+- **Size standard** in every capillary, in its own dye color.
+- **Peak height** in relative fluorescence units (RFU) shows the amount.
+- **Stutter** peaks, one repeat shorter, come from polymerase slippage in STRs.
+- **Pull-up (bleed-through)** is a false peak in another color, caused by too much product or a poor spectral calibration.
+- **Injection failure** gives no peaks at all, including the size standard. Think of a bubble, a blocked capillary or too much salt.
+[cards]
+SSCP :: Single-strand conformation polymorphism. Single strands fold by sequence and move differently on a non-denaturing gel. Screens for variants.
+DGGE :: Denaturing gradient gel. Duplexes stop where they start to melt.
+Heteroduplex analysis :: Mismatched duplexes bend and run slowly.
+PFGE :: Pulsed-field gel electrophoresis. The field keeps changing direction, so very large fragments separate. Once the main typing method for outbreaks.
+?q You need to tell a 141-base product from a 144-base product. What should you use?
+= Capillary electrophoresis
+* A 1% agarose gel
+* Pulsed-field gel electrophoresis
+* A nitrocellulose membrane
+: Agarose cannot separate a 3-base difference. Capillary systems and polyacrylamide gels can separate one base.
+
+# hyb | Probes and hybridization
+> Finding one sequence among billions by letting complementary strands pair.
+## Stringency
+**Stringency** is how strict the conditions are. **High stringency** lets only perfect matches stay together.
+[sort] Which way does it push stringency?
+Raises stringency: Higher temperature | Lower salt | More formamide
+Lowers stringency: Lower temperature | Higher salt
+: Memory aid: **hot and not salty** is strict. If your blot has too much background, wash hotter with less salt.
+[widget:stringency]
+| Problem | Likely cause | Fix |
+| High background or extra bands | Stringency too low | Raise temperature, lower salt (less SSC) |
+| Weak or no signal | Stringency too high, or poor probe | Lower temperature, raise salt, check the label |
+## The blots
+[cards]
+Southern blot :: **DNA** on the membrane, DNA or RNA probe. Used for large rearrangements and long repeat expansions.
+Northern blot :: **RNA** on the membrane. Shows size and amount of a transcript.
+Western blot :: **Protein** on the membrane, antibody as the probe.
+Dot or slot blot :: Sample spotted straight onto the membrane. Yes or no, with no size information.
+Reverse dot blot :: **Probes** are fixed on the membrane and the labeled sample is added. Many variants in one strip.
+Southwestern blot :: Protein on the membrane, DNA probe. Shows DNA-binding proteins.
+Memory aid: **SNoW DRoP**. Southern DNA, Northern RNA, Western Protein.
+[order] Run a Southern blot
+Digest genomic DNA with a restriction enzyme
+Separate the fragments on an agarose gel
+Depurinate briefly with dilute acid
+Denature with sodium hydroxide
+Transfer to a membrane and fix the DNA
+Prehybridize to block empty sites
+Hybridize with a labeled probe
+Wash and detect
+: Depurination breaks large fragments so that they transfer well. Fixing is done by baking or by ultraviolet cross-linking.
+**Prehybridization** with salmon sperm DNA and Denhardt solution covers empty membrane and lowers background.
+## Probe chemistry
+- **DNA probes** are stable. **RNA probes (riboprobes)** bind more tightly but are easily degraded. **PNA** has an uncharged, protein-like backbone, binds strongly and resists nucleases.
+- Longer probes are more specific to a gene. Short **allele-specific oligonucleotides (ASO)** can detect a single base change.
+- Probe **complexity** is the length of its unique sequence. High complexity needs more time to hybridize.
+## FISH
+**Fluorescence in situ hybridization** puts a labeled probe on whole cells or chromosomes. Interphase FISH needs **no dividing cells**.
+| Probe design | Normal cell | Abnormal cell |
+| **Break-apart** | Two fused signals | One fused, one red and one green apart |
+| **Dual fusion** | Two red and two green | One red, one green and **two fusions** |
+| **Enumeration (centromere)** | Two signals | Three signals in a trisomy |
+[widget:fishsim]
+## Signal amplification
+- **Hybrid capture:** an RNA probe binds the DNA target. An antibody against **RNA-DNA hybrids** captures it, and labeled antibodies give light. Used for HPV.
+- **Branched DNA (bDNA):** capture probes hold the target, and branching probes add many labels. It copies the **signal**, not the target, so contamination by amplicons is rare.
+~ In signal amplification nothing new is made, so carryover contamination is much less of a problem than with PCR. The price is lower sensitivity.
+?q A Southern blot shows the right band and several faint extra bands. What should you try?
+= Wash at a higher temperature with lower salt
+* Wash at a lower temperature with higher salt
+* Use more of the same probe
+* Load more DNA
+: Extra bands come from partly matched hybrids. Raising the stringency removes them.
+
+# manip | Labeling, digestion and bisulfite
+> Three common ways to change DNA before you read it.
+## Putting on a label
+| Method | Enzyme | Result |
+| **Nick translation** | DNase I and DNA polymerase I | Label along the whole strand |
+| **Random priming** | Klenow fragment and random hexamers | Label along the whole strand, very bright |
+| **End labeling, 5'** | T4 **polynucleotide kinase** | One label per molecule |
+| **End labeling, 3'** | **Terminal transferase** | One or several labels |
+| **PCR labeling** | *Taq* with labeled primers or dNTPs | Many labeled copies |
+**Direct** labels, such as a fluorescent dye, are seen at once. **Indirect** labels, such as **biotin** (found by streptavidin) or **digoxigenin** (found by an antibody), need a second step with an enzyme and a substrate.
+- **Alkaline phosphatase** or **horseradish peroxidase** makes color (chromogenic) or light (chemiluminescent).
+## Restriction fragment length polymorphism
+In **PCR-RFLP**, you amplify a region and cut it. A variant that creates or destroys a cutting site changes the pattern of bands.
+[widget:rflp]
+Example: a 300 bp product has one site that gives 200 and 100 bp pieces. The variant destroys the site.
+| Genotype | Bands |
+| Two normal copies | 200, 100 |
+| Two variant copies | 300 |
+| One of each | 300, 200, 100 |
+!! A **partial digestion** looks just like a heterozygote. Always run a control that should be fully cut, and prefer an assay where a second, constant site proves that the enzyme worked.
+## Bisulfite conversion
+**Sodium bisulfite** changes **unmethylated cytosine to uracil**, which is read as **T** after PCR. **Methylated cytosine stays C**.
+[order] Test a promoter for methylation
+Denature the DNA
+Treat with sodium bisulfite
+Remove the sulfonate groups at high pH and clean up
+Amplify with primers for converted DNA
+Read by methylation-specific PCR, pyrosequencing or melting
+: Bisulfite breaks up to 90% of the DNA, so start with enough.
+[widget:bisulfite]
+**Methylation-specific PCR** uses two primer sets: one matches the methylated version (C kept) and one matches the unmethylated version (C now T).
+Where it is used: ***MGMT*** promoter methylation in glioblastoma (predicts response to temozolomide), ***MLH1*** promoter methylation in sporadic colon cancer, and Prader-Willi and Angelman syndromes.
+**Incomplete conversion** leaves unmethylated C unchanged, which looks like **false methylation**. Check cytosines that are not in CpG sites. They should all have changed.
+Enzymatic conversion is a gentler choice that damages DNA less. Methylation-sensitive restriction enzymes, such as *Hpa*II, are another way.
+## Cloning in brief
+Cut the vector and insert with the same enzyme, join them with **ligase**, and move the plasmid into bacteria. Select with an **antibiotic**. With **blue-white screening**, **white** colonies carry the insert, because it interrupts *lacZ*.
+?q After bisulfite treatment and PCR, the sequence ACGTCC reads ACGTTT. Which cytosine was methylated?
+= The one in the CpG
+* The last two
+* All of them
+* None of them
+: The C that stayed C was methylated. The other two became T, so they were not methylated.
+
+# other | Arrays, melting curves and mass spectrometry
+> Methods beyond PCR and sequencing that the exam outline names.
+## Microarrays
+Thousands of known probes are fixed to a surface. A labeled sample is hybridized and the glow at each spot is read.
+| Type | Finds | Cannot find |
+| **SNP array** | Genotypes, copy number, **loss of heterozygosity**, uniparental isodisomy | **Balanced** translocations, inversions |
+| **Array CGH** | Gains and losses compared with a reference | Balanced rearrangements, copy-neutral LOH |
+| **Expression array** | Relative mRNA amounts | Sequence changes |
+| **Bead array** | Many targets on color-coded beads in liquid | Unexpected targets |
+In **array CGH**, patient DNA is one color and reference DNA another. The result is a **log2 ratio**.
+- Two copies: log2(2/2) = **0**
+- One copy (deletion): log2(1/2) = **-1**
+- Three copies (duplication): log2(3/2) = about **+0.58**
+! Chromosomal microarray is the usual first test for unexplained developmental delay or several birth defects. It misses **balanced** rearrangements, since no DNA is gained or lost.
+## Melting curve analysis
+After PCR with a dye such as SYBR Green, warm the product slowly and watch the glow drop as strands separate. Plot the **negative derivative (-dF/dT)** and each product shows a peak at its **Tm**.
+[widget:meltsim]
+- One sharp peak: one product.
+- An extra peak at a **lower** temperature: often primer-dimer.
+- With hybridization probes, a mismatch lowers the Tm, so genotypes separate. A heterozygote has **two peaks**.
+**High-resolution melting (HRM)** uses saturating dyes and small temperature steps to find single base changes with no probe. It shows that something differs, and sequencing then tells you what.
+## Mass spectrometry
+**MALDI-TOF** stands for matrix-assisted laser desorption ionization, time of flight.
+[order] Identify a colony by MALDI-TOF
+Smear a colony on the target plate
+Cover it with matrix and let it dry
+Fire the laser to make ions
+Ions fly up the tube, light ones first
+Compare the pattern of peaks with a database
+: Bacteria and yeast are identified mostly by their **ribosomal proteins**, in minutes.
+In molecular labs, mass spectrometry also reads **primer extension products** of different mass, for genotyping many SNPs at once.
+Limits: it needs a pure culture, depends on its database, and has trouble with close relatives such as ***E. coli* and *Shigella***.
+## Epigenetic marks
+**Epigenetic** changes alter how genes are used without changing the sequence. The main marks are **DNA methylation** at CpG sites and **histone changes** such as acetylation. **ChIP** (chromatin immunoprecipitation) uses an antibody to pull down DNA bound to a certain protein or histone mark.
+[sort] Which method would you choose?
+Chromosomal microarray: Child with developmental delay and unusual features
+Karyotype: Couple with repeated miscarriages, possible balanced translocation
+MALDI-TOF: Rapid name for a bacterial colony
+Melting curve: Check that a SYBR Green PCR made one product
+: Match the tool to the kind of change you are looking for.
+?q An array CGH probe shows a log2 ratio of about +0.58. What does it mean?
+= Three copies of the region
+* One copy of the region
+* Two copies of the region
+* No copies of the region
+: log2(3/2) is about 0.58. A deletion of one copy would be -1.

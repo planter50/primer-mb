@@ -1,0 +1,386 @@
+# recess | Cystic fibrosis, hemochromatosis and Gaucher
+> Three recessive conditions named in the exam outline.
+## Cystic fibrosis
+***CFTR*** on chromosome **7q31.2** makes a **chloride channel**. Two pathogenic variants cause thick mucus, lung infections, pancreas failure and salty sweat.
+- **Autosomal recessive.** About **1 in 25** people of Northern European descent is a carrier.
+- Over 2,000 variants are known. The most common is **F508del**, p.(Phe508del), c.1521_1523del: loss of three bases and one **phenylalanine**. About **70%** of CF alleles in people of Northern European descent.
+| Variant | Kind |
+| **F508del** | In-frame deletion. Protein is misfolded |
+| **G542X**, W1282X | Nonsense |
+| **G551D** | Missense, channel will not open. First target of **ivacaftor** |
+| N1303K | Missense |
+| 3849+10kb C>T | Deep intron splice variant, milder |
+**Carrier screening:** in **2023** the ACMG raised the minimum set from **23 to 100 variants**, so that people of all backgrounds are served better.
+**R117H and the poly-T tract:** R117H is mild unless **5T** lies on the **same copy (in cis)**. The 5T version of intron 9 (once called intron 8) causes more exon skipping. **9T** and **7T** are usual. When R117H is found, **reflex to poly-T**.
+!! A false homozygous F508del can come from the harmless variants **I506V, I507V or F508C** under a probe. If the result does not fit, sequence it.
+**Residual risk:** a negative screen lowers the risk but never to zero.
+[widget:residual]
+## Hereditary hemochromatosis
+Too much iron is absorbed and builds up in liver, heart, pancreas and joints.
+- Gene ***HFE***, chromosome 6. **Autosomal recessive, low penetrance**: most people with the genotype never get severe disease.
+- **C282Y** (c.845G>A, p.Cys282Tyr): **two copies** cause most cases.
+- **H63D** (c.187C>G, p.His63Asp): mild. One copy of each (**C282Y/H63D**) has a small risk.
+- **S65C:** little effect.
+- Screening starts with **transferrin saturation and ferritin**. DNA testing follows.
+- Common method: PCR with restriction digestion (*Rsa*I for C282Y), or melting curves. An older C282Y primer covered a SNP and gave false homozygotes.
+## Gaucher disease
+Lack of the enzyme **glucocerebrosidase** lets fat build up in macrophages: large spleen, anemia, bone pain.
+- Gene ***GBA1***, chromosome 1. Autosomal recessive.
+- **N370S**, p.(Asn409Ser), is most common in **Ashkenazi Jewish** people. It protects against nerve disease (type 1).
+- **L444P**, p.(Leu483Pro), is linked with nerve disease.
+- 84GG and IVS2+1 are other founder variants.
+- A nearby **pseudogene (*GBAP1*)** is 96% the same, so primers must avoid it.
+- Carriers have a higher risk of **Parkinson disease**.
+[sort] Match the variant to the gene
+CFTR: F508del | G551D
+HFE: C282Y | H63D
+GBA1: N370S | L444P
+: Older one-letter names are still common. Reports should add the HGVS name.
+Other recessive conditions screened in people of Ashkenazi descent: **Tay-Sachs** (*HEXA*), Canavan (*ASPA*), familial dysautonomia (*ELP1*).
+?q A patient is homozygous for HFE C282Y with normal iron tests. What does this mean?
+= A higher risk, but many such people never develop disease
+* Certain liver failure within a few years
+* A laboratory error, since iron must be high
+* The patient is only a carrier
+: Penetrance is low, especially in women. Iron studies are followed over time.
+
+# hemo | Sickle cell disease and thalassemia
+> Two kinds of hemoglobin problem: a changed chain, or too little of a chain.
+## The genes
+Adult hemoglobin (**HbA**) has two **alpha** and two **beta** chains.
+| Cluster | Chromosome | Copies |
+| **Alpha** (*HBA1, HBA2*) | **16** | **Four** genes |
+| **Beta** (*HBB*) | **11** | **Two** genes |
+Fetal hemoglobin (**HbF**) has two alpha and two **gamma** chains. HbA2 has two alpha and two **delta** chains.
+## Sickle cell
+One base change in ***HBB***: **c.20A>T**, codon **GAG to GTG**, so **glutamate becomes valine**. HGVS: p.(Glu7Val). Old name: **E6V**, because the first methionine was not counted.
+| Genotype | Name |
+| A/S | Sickle cell **trait**. Usually healthy |
+| S/S | Sickle cell **anemia** |
+| S/C | Milder disease |
+| S/beta-thalassemia | Disease. Severity depends on the beta gene |
+**HbC** is **c.19G>A** at the same codon: glutamate to **lysine**.
+[widget:sickle]
+**PCR-RFLP:** the sickle change **destroys** a cutting site for ***Mst*II** (also *Dde*I). A normal copy is cut into two pieces. The sickle copy stays in one.
+!! HbC does **not** destroy the *Mst*II site, so this test alone would call it normal.
+Treatments include **gene editing**. In 2023 the FDA approved a CRISPR therapy that switches **HbF** back on by disrupting an enhancer of ***BCL11A***.
+## Beta-thalassemia
+**Too little beta chain.** Mostly **point mutations** (over 200), so use sequencing or a panel for the population.
+- **Beta-zero:** no chain. **Beta-plus:** some chain.
+- One changed copy: **minor (trait)**, small red cells, **raised HbA2** (over 3.5%).
+- Two changed copies: **major**, needs transfusions from infancy.
+## Alpha-thalassemia
+**Too little alpha chain.** Mostly **large deletions**, so use **gap-PCR** or MLPA.
+| Genes lost | Genotype | Result |
+| 1 | -a/aa | Silent carrier |
+| 2 | --/aa (**cis**) or -a/-a (**trans**) | Trait, small red cells |
+| 3 | --/-a | **HbH disease** (four beta chains) |
+| 4 | --/-- | **Hb Bart** hydrops fetalis (four gamma chains), usually fatal before birth |
+The **cis** deletion (**--SEA**) is common in Southeast Asia. Two cis carriers have a **1 in 4** risk of hydrops. The **trans** form is common in people of African descent, whose children are not at risk of hydrops from it.
+**Hb Constant Spring** is a stop codon change that makes a long, unstable alpha chain.
+**Gap-PCR:** primers lie on both sides of a deletion. They are too far apart to give a product **unless** the DNA between them is missing.
+[sort] Mostly deletions or mostly point mutations?
+Large deletions: Alpha-thalassemia
+Point mutations: Beta-thalassemia | Sickle cell disease | Hemoglobin C
+: This decides the method. Sequencing alone can miss alpha-thalassemia deletions.
+?q After PCR and MstII digestion, a sample shows the uncut band and the two cut bands. What is the genotype?
+= A/S, sickle cell trait
+* S/S, sickle cell anemia
+* A/A, normal
+* No amplification
+: The cut bands come from the normal copy, and the uncut band comes from the sickle copy. Rule out partial digestion with a control.
+
+# coag | Factor V Leiden and prothrombin
+> Two common variants that raise the risk of blood clots.
+## Factor V Leiden
+***F5***, chromosome 1. **c.1601G>A**, p.(Arg534Gln). Old names: **G1691A, R506Q**.
+The change removes the place where **activated protein C (APC)** cuts factor V. Factor Va stays active too long, and clots form more easily. This is **APC resistance**.
+- About **5%** of people of European descent carry one copy.
+- One copy raises the risk of a first vein clot several times. **Two copies** raise it much more.
+- It is the **most common inherited** cause of clotting tendency in this group.
+## Prothrombin G20210A
+***F2***, chromosome 11. **c.*97G>A**. The change is in the **3' untranslated region**, so the protein is **normal**. More mRNA is made, so there is **too much prothrombin**.
+- About 2% of people of European descent.
+- Raises risk about 2 to 4 times.
+- Having **both** variants raises risk more than either alone.
+[sort] Which variant?
+Factor V Leiden: Amino acid change | Resistance to activated protein C
+Prothrombin G20210A: In the 3' untranslated region | Raises the amount of a normal protein
+: Because the prothrombin variant does not change the protein, only a DNA test finds it reliably.
+## How to test
+- **Real-time PCR** with allele-specific probes, or **melting curves** with FRET probes. Both variants are often run together.
+- **PCR-RFLP** with *Mnl*I (Leiden removes a site). The prothrombin assay uses a mismatched primer to create a *Hind*III site.
+- **Signal methods**, such as the Invader assay, use cleavage of a probe with no PCR.
+[widget:meltgeno]
+In a melting curve with a probe that matches the **normal** sequence, the variant has a **mismatch**, so it melts at a **lower** temperature.
+| Peaks | Genotype |
+| One high | Normal |
+| One low | Two variant copies |
+| Both | One of each |
+| A peak at an **unexpected** temperature | A different variant under the probe. **Sequence it** |
+## Functional or genetic test?
+| Situation | Best choice |
+| Screening | APC resistance clotting test, cheaper |
+| Patient on an anticoagulant that disturbs clotting tests | **DNA test**. Drugs do not affect it |
+| After a **liver transplant** | DNA from **blood shows the patient's own genotype**, but factor V is made by the **donor's liver** |
+| After a **stem cell transplant** | DNA from **blood shows the donor's genotype**, but the patient's own liver makes factor V |
+## MTHFR
+*MTHFR* C677T and A1298C are common and harmless variants for clotting purposes. The ACMG advises **against** testing them in a clotting workup.
+?q A man had a stem cell transplant from his sister. His blood DNA now shows factor V Leiden. What does this tell you?
+= The donor carries the variant, and his own liver still makes his own factor V
+* He now makes Leiden factor V in his liver
+* The test is contaminated
+* He will pass the variant to his children
+: Blood cells come from the donor after transplant. Use another tissue, such as a cheek swab grown in culture or skin, for his own genotype. Cheek samples also contain some donor cells.
+
+# repeat | Repeat expansion disorders
+> When a short sequence repeats too many times.
+## The idea
+A run of three or more bases grows from parent to child. Longer repeats usually mean **earlier and more severe** disease. This is **anticipation**.
+| Disorder | Gene | Repeat | Where | Inheritance |
+| **Fragile X** | ***FMR1*** | **CGG** | **5' UTR** | X-linked |
+| **Huntington** | ***HTT*** | **CAG** | **Exon 1** (polyglutamine) | Dominant |
+| **Myotonic dystrophy 1** | ***DMPK*** | **CTG** | **3' UTR** | Dominant |
+| Friedreich ataxia | *FXN* | **GAA** | Intron 1 | **Recessive** |
+| Spinocerebellar ataxias | Many | CAG | Mostly exons | Dominant |
+| *C9orf72* ALS and dementia | *C9orf72* | GGGGCC | Intron | Dominant |
+[sort] Match the repeat to the disorder
+CGG: Fragile X syndrome
+CAG: Huntington disease
+CTG: Myotonic dystrophy type 1
+GAA: Friedreich ataxia
+: Know the repeat, the gene and the place for each of these four.
+## Fragile X
+The most common **inherited** cause of intellectual disability.
+| Category | CGG repeats |
+| Normal | 5 to 44 |
+| Intermediate (gray zone) | 45 to 54 |
+| **Premutation** | **55 to 200** |
+| **Full mutation** | **Over 200**, and **methylated** |
+In the full mutation, methylation **turns the gene off**, and no FMRP protein is made.
+- **Premutation carriers** may have **FXTAS** (tremor and ataxia in older age, mostly men) or **primary ovarian insufficiency**.
+- Expansion to a full mutation happens when passed on by the **mother**. A father passes a premutation to all daughters, with little change.
+- **AGG** interruptions within the repeat make it more stable.
+[widget:repeats]
+**Testing:** PCR with capillary electrophoresis sizes normal and premutation alleles. Very long GC-rich repeats amplify poorly, so use **triplet-primed PCR** or a **Southern blot**, which shows **size and methylation**.
+! A woman with **one** normal PCR peak may have two alleles of the same size, or one normal allele and one that is **too large to amplify**. Follow with triplet-primed PCR or Southern blot.
+## Huntington disease
+| CAG repeats | Meaning |
+| 26 or fewer | Normal |
+| 27 to 35 | Intermediate. Not affected, but may expand in children, mostly from the **father** |
+| **36 to 39** | Reduced penetrance |
+| **40 or more** | **Full penetrance** |
+Over about 60 repeats causes **juvenile** disease, usually inherited from the **father**.
+**Ethics:** predictive testing needs counseling and consent. Healthy **children are not tested**, since there is no treatment that prevents the disease.
+## Myotonic dystrophy type 1
+Normal is 5 to 34 CTG repeats, and **50 or more** causes disease, up to thousands. The severe form present at birth usually comes from the **mother**. Muscle stiffness, cataracts and heart block.
+## Triplet-primed PCR
+One primer sits outside the repeat and another binds **inside** it at many places. A long repeat gives a **ladder** of falling peaks. It shows that an expansion exists, even if it cannot give the full size.
+?q A boy has 650 CGG repeats in FMR1. What do you expect?
+= A methylated, silent gene and fragile X syndrome
+* A normal phenotype
+* A premutation with tremor in old age
+* Extra FMRP protein
+: Over 200 repeats is a full mutation. The promoter is methylated and the gene is switched off.
+
+# imprint | Imprinting, muscular dystrophy and SMA
+> Conditions where the parent of origin, or the reading frame, makes the difference.
+## Imprinting
+For a few genes, only the copy from **one parent** is active. The other is silenced by **methylation**. On **chromosome 15q11-q13**:
+| | **Prader-Willi** | **Angelman** |
+| What is missing | The **paternal** copy | The **maternal** copy |
+| Key gene | *SNRPN* and the SNORD116 cluster | ***UBE3A*** |
+| Signs | Weak muscles as a baby, then constant hunger and obesity | Seizures, no speech, jerky walk, frequent laughter |
+| Deletion | About **70%** (paternal copy) | About **70%** (maternal copy) |
+| Uniparental disomy | About 25%, **maternal** (two from the mother) | About 5%, **paternal** (two from the father) |
+| Single-gene change | Very rare | *UBE3A*, about 10% |
+Memory aid: **P**rader-Willi, **P**aternal missing. **M**aternal missing gives Angel**M**an.
+[order] Test for Prader-Willi syndrome
+DNA methylation analysis at SNRPN
+If abnormal, the diagnosis is confirmed
+Microarray, FISH or MLPA to look for a deletion
+If there is no deletion, test parents for uniparental disomy
+If neither is found, look for an imprinting center defect
+: **Methylation analysis** finds over **99%** of Prader-Willi but only about **80%** of Angelman cases. If it is normal and Angelman is still suspected, sequence *UBE3A*.
+[widget:imprinting]
+## Duchenne and Becker muscular dystrophy
+***DMD*** at **Xp21** is one of the largest human genes, with **79 exons**. It makes **dystrophin**. **X-linked recessive.**
+- **About 60 to 70%** of variants are **deletions** of one or more exons, clustered in hot spots around exons 45 to 55 and 2 to 20. About 10% are duplications. The rest are small changes.
+- **Reading frame rule:** a deletion that **breaks** the frame causes severe **Duchenne**. One that **keeps** the frame gives a shorter, partly working protein and milder **Becker**.
+[widget:frame]
+- About **one third** of cases are **new** mutations.
+- Test with **MLPA** or array for deletions and duplications first, then sequence. MLPA also finds **carrier women**, which simple multiplex PCR cannot, because the normal copy hides the deletion.
+**Exon skipping** drugs hide an exon from splicing to bring the frame back.
+## Spinal muscular atrophy
+***SMN1*** on 5q13. **Autosomal recessive.** About **95%** of patients have **no copies of exon 7** of *SMN1*.
+- ***SMN2*** is a near-identical copy with **one base** different in exon 7 (c.840C>T), so exon 7 is usually skipped.
+- **More copies of *SMN2* mean milder disease.** Report the number.
+- **Carrier testing counts copies.** One copy is a carrier. Someone with **two copies on one chromosome** and none on the other (**2+0**) looks normal and is missed.
+- Now part of newborn screening, because early treatment changes the outcome.
+[sort] Match the test to the condition
+Methylation analysis: Prader-Willi syndrome
+MLPA for exon deletions: Duchenne muscular dystrophy
+Copy number of exon 7: Spinal muscular atrophy
+Repeat sizing: Fragile X syndrome
+: Think about the kind of change first, and then choose the method.
+?q A deletion removes one exon of 150 bases from DMD. What do you expect?
+= The frame is kept, so Becker is more likely
+* The frame is broken, so Duchenne is more likely
+* No effect, since exons are noncoding
+* Loss of the whole X chromosome
+: 150 can be divided by 3, so the codons after the deletion are still read correctly. The rule holds in about 90% of cases.
+
+# ident | Identity and parentage
+> Using short repeats to say whether two samples match.
+## Short tandem repeats
+An **STR** is a unit of 2 to 7 bases repeated in a row. Labs prefer **four-base (tetranucleotide)** repeats, which have less **stutter**. Alleles are named by the **number of repeats**, such as 12 or 9.3 (nine full repeats and three extra bases).
+**CODIS** is the FBI's DNA database. Since 2017 it uses **20 core loci**. Kits also include **amelogenin** for sex: the X product is **6 bases shorter** than the Y product.
+[widget:strprofile]
+[order] Make an STR profile
+Extract DNA and measure how much is human
+Amplify all loci in one multiplex PCR with dye-labeled primers
+Separate by capillary electrophoresis with a size standard
+Compare with an allelic ladder
+Assign the alleles
+: Too much DNA gives pull-up and off-scale peaks. Too little gives **allele dropout**.
+| Artifact | Looks like | Cause |
+| **Stutter** | Small peak **one repeat shorter**, under about 15% | Polymerase slips |
+| **Allele dropout** | One peak where there should be two | Too little DNA, or a variant under a primer |
+| **Pull-up** | Same position in another color | Too much product |
+| **Mixture** | **Three or more alleles** at several loci | More than one person |
+| -A peak | One base shorter | Final extension too short, since *Taq* adds an extra A |
+## How strong is a match?
+Loci are inherited separately, so multiply the frequencies: the **product rule**.
+- Heterozygote: **2pq**. Homozygote: **p^2**.
+- Example: two loci with frequencies of 0.05 and 0.02 give 0.001, or 1 in 1,000. With 20 loci the chance is far below 1 in a trillion.
+## Parentage
+Every child gets **one allele from each parent** at each locus.
+[order] Work out parentage at one locus
+Write down the child's two alleles
+Find the one that came from the mother
+The other must have come from the biological father
+Check whether the tested man has it
+: If the man lacks the needed allele at **two or more** loci, he is usually excluded. A **single** mismatch may be a mutation, so test more loci.
+[widget:paternity]
+- **Paternity index (PI):** how much more likely it is that the tested man is the father than a random man. For a man with two copies of the needed allele: 1/p. For one copy: 0.5/p.
+- **Combined paternity index (CPI):** all PIs **multiplied**.
+- **Probability of paternity** = CPI / (CPI + 1), with even prior odds. A CPI of 99 gives 99%, and **100 or more** is the usual minimum standard.
+Labs that do this for legal use are accredited by **AABB**, and need **chain of custody**.
+## Other markers
+| Marker | Passed by | Use |
+| **Y-STR** | Father to **son**, unchanged | Male line, male DNA in a mixture with much female DNA |
+| **Mitochondrial DNA** (HV1, HV2) | **Mother** to all children | Old bones, hair shafts, badly damaged samples |
+| **SNPs** | Both parents | Short, broken DNA. Ancestry |
+Neither Y nor mitochondrial markers can single out one person, since the whole family line shares them.
+## In the clinical lab
+STRs also solve **specimen mix-ups**: compare a questioned tissue block with the patient's blood. They also check for **maternal cell contamination** in prenatal samples and for **contamination of cell lines**.
+?q At one STR locus the mother is 10, 12, the child is 12, 15 and the tested man is 14, 16. What does this suggest?
+= He lacks allele 15, which points toward exclusion
+* He is the father, since 14 is close to 15
+* The mother is not the mother
+* Nothing, because the child has no 10
+: The child's 12 came from the mother, so 15 came from the father. This man does not have 15. Confirm at other loci.
+
+# engraft | Transplant: engraftment and HLA
+> Did the new cells take, and was the match good?
+## Chimerism
+After an **allogeneic** stem cell transplant, blood is made by the donor's cells. **Chimerism** testing measures how much is donor and how much is recipient.
+- **Full donor chimerism:** all donor.
+- **Mixed chimerism:** both are present.
+- A **rising recipient share** may mean graft failure or **relapse**.
+[order] Follow engraftment with STRs
+Test the recipient and donor before transplant
+Find informative loci, where they differ
+Transplant
+Test blood or marrow at set times
+Work out the percent donor at each informative locus
+Average the loci and compare with earlier results
+: The **pre-transplant** sample is essential. Without it, use another source, such as a cheek swab, but remember that it may contain donor cells.
+**An informative locus** has at least one allele that only one of the two people has.
+**Percent donor = donor peak area / (donor + recipient peak area) x 100**, using only peaks that are **not shared**.
+[widget:chimerism]
+Example: donor-only peak 8,000, recipient-only peak 2,000. Percent donor = 8,000 / 10,000 = **80%**.
+**Lineage-specific chimerism** sorts cells first. **T cells (CD3)** show graft rejection risk early, and **myeloid (CD33)** cells show how the marrow has taken.
+STRs detect about 1 to 5% of the minor type. **Quantitative PCR or NGS** of insertions, deletions or SNPs detects 0.1% or less.
+| Better donor | STR problem |
+| Unrelated donor | Easy, since most loci differ |
+| Sibling | Fewer informative loci |
+| **Identical twin** | **Cannot be told apart** |
+## HLA
+The **human leukocyte antigens** are on chromosome **6p21** and are the most varied genes in the human genome.
+| Class | Genes | Found on | Shows peptides to |
+| **I** | **HLA-A, B, C** | All cells with a nucleus | **CD8** T cells |
+| **II** | **HLA-DR, DQ, DP** | Antigen-presenting cells | **CD4** T cells |
+**Reading the name: HLA-A*02:01:01:01**
+[widget:hlaname]
+- A = gene. **02** = allele group. **01** = specific protein. Third field = silent change in an exon. Fourth field = change outside the exons.
+- **Low resolution** stops after the first field. **High resolution** gives at least two fields.
+HLA genes are inherited as a block called a **haplotype**, one from each parent. A full sibling has a **25%** chance of matching both, 50% for one and 25% for none.
+| Method | How it works | Resolution |
+| **SSO** (sequence-specific oligonucleotides) | Probes on beads | Low to medium, many samples |
+| **SSP** (sequence-specific primers) | Many small PCRs, read yes or no on a gel | Low to medium, fast |
+| **Sequencing (SBT, NGS)** | Reads the exons or the whole gene | **High**. NGS also shows which variants are on the same copy (**phase**) |
+Stem cell transplants need **high resolution** at A, B, C and DRB1 (8 of 8), often with DQB1 (10 of 10).
+**Crossmatch** and antibody screens protect organ transplants: antibodies in the patient against donor HLA cause **hyperacute rejection**.
+## HLA and disease
+[sort] Match HLA to its link
+Ankylosing spondylitis: HLA-B27
+Celiac disease: DQ2 | DQ8
+Abacavir reaction: B*57:01
+Narcolepsy: DQB1*06:02
+: DQ2 and DQ8 are common in healthy people. Their **absence** nearly rules out celiac disease.
+?q At an informative locus, the donor-only peak area is 9,500 and the recipient-only peak area is 500. What is the donor chimerism?
+= 95%
+* 90%
+* 5%
+* 19%
+: 9,500 / (9,500 + 500) = 0.95.
+
+# pgx | Pharmacogenomics
+> How a genotype changes the dose or the choice of a drug.
+## The language
+Genes for drug enzymes use **star alleles**. ***1** is the usual version. A pair of alleles is a **diplotype**, such as *2/*2, and it is turned into a **phenotype**.
+| Phenotype | Active drug | **Prodrug** (needs activation) |
+| **Poor metabolizer** | Builds up: **toxicity** | Not activated: **no effect** |
+| Intermediate | Somewhat higher | Weaker effect |
+| Normal | Expected | Expected |
+| **Rapid or ultrarapid** | Cleared fast: **no effect** | Activated fast: **toxicity** |
+[widget:metab]
+! First ask whether the drug is **active** or a **prodrug**. **Clopidogrel** and **codeine** are prodrugs. **Warfarin** is active.
+## Four pairs in the exam outline
+[cards]
+Clopidogrel :: ***CYP2C19*** turns it on. ***2 and *3** have no function. Poor and intermediate metabolizers have a higher risk of stent clots, so another drug, such as prasugrel or ticagrelor, is advised if the patient can take it. ***17** has increased function.
+Warfarin :: ***CYP2C9* *2 and *3** clear it slowly. ***VKORC1* -1639G>A** makes the target more sensitive. *CYP4F2* has a small effect. All lead to dose changes: the A allele of *VKORC1* and *2 or *3 of *CYP2C9* need a **lower dose**.
+Carbamazepine :: ***HLA-B*15:02*** carries a high risk of **Stevens-Johnson syndrome**, mostly in people of Southeast Asian descent. ***HLA-A*31:01*** is a wider risk marker. Avoid the drug if positive.
+Trastuzumab :: Works only if the tumor has too much **HER2** (*ERBB2*). This is a **somatic** marker, tested in tumor.
+## More pairs worth knowing
+| Drug | Gene | Risk |
+| **Codeine, tramadol** | ***CYP2D6*** | Ultrarapid: too much morphine, can stop breathing. Poor: no pain relief |
+| Tamoxifen | *CYP2D6* | Poor: less active drug |
+| **Mercaptopurine, azathioprine** | ***TPMT, NUDT15*** | Low activity: severe loss of marrow cells |
+| **Fluorouracil, capecitabine** | ***DPYD*** (such as *2A) | Low activity: severe, sometimes fatal toxicity |
+| **Irinotecan** | ***UGT1A1*28*** (**7 TA repeats** in place of 6) | Low white cells, diarrhea |
+| **Abacavir** | ***HLA-B*57:01*** | Severe hypersensitivity |
+| **Allopurinol** | ***HLA-B*58:01*** | Severe skin reaction |
+| Simvastatin | *SLCO1B1*5* | Muscle damage |
+| Tacrolimus | *CYP3A5* | *1 carriers need more |
+| Rasburicase, primaquine | *G6PD* | Red cells burst |
+[sort] What happens?
+Too much drug effect: Codeine in a CYP2D6 ultrarapid metabolizer | Warfarin at a usual dose in CYP2C9 *3/*3
+Too little drug effect: Clopidogrel in a CYP2C19 *2/*2 patient | Codeine in a CYP2D6 poor metabolizer
+Immune reaction: Abacavir with HLA-B*57:01 | Carbamazepine with HLA-B*15:02
+: Prodrugs reverse the usual pattern.
+## Lab issues
+- **Only the variants on the panel are seen.** "*1" means that none of the tested variants was found. It does not prove that the gene is normal.
+- ***CYP2D6*** is hard: it has a **pseudogene (*CYP2D7*)**, **gene deletion (*5)**, **duplications** and hybrid genes. Copy number must be tested.
+- ***TPMT*3A*** has two variants on one copy (*3B and *3C). Usual methods cannot tell *1/*3A from the rare *3B/*3C.
+- **Phenoconversion:** another drug blocks the enzyme and makes a normal metabolizer act like a poor one.
+- After a stem cell or liver transplant, blood DNA may not show how the liver works.
+**CPIC** publishes free guidelines on what to do with a result. **PharmGKB** gathers the evidence.
+!! A genotype result is information for the prescriber. Patients should never change a medicine on their own because of it.
+?q A patient is CYP2C19 *2/*2 and needs a stent. What is the concern with clopidogrel?
+= It is not activated well, so clots are more likely
+* It builds up and causes bleeding
+* It triggers a severe skin reaction
+* It has no link to CYP2C19
+: Clopidogrel is a prodrug. Without working CYP2C19, too little of the active form is made.

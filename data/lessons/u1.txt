@@ -1,0 +1,355 @@
+# nucleic | Nucleic acid chemistry
+> What DNA and RNA are made of, and why that chemistry decides how every assay works.
+## The building block
+A **nucleotide** has three parts: a five-carbon **sugar**, a nitrogen **base**, and one or more **phosphates**. A sugar with a base and no phosphate is a **nucleoside**.
+| | DNA | RNA |
+| Sugar | 2'-**deoxyribose** (H on carbon 2') | **Ribose** (OH on carbon 2') |
+| Bases | A, C, G, **T** | A, C, G, **U** |
+| Usual form | Double stranded | Single stranded, folds on itself |
+| Stability | High | Low. The 2' OH can attack the backbone, so alkali breaks RNA |
+[widget:dna]
+## Purines and pyrimidines
+- **Purines** have two rings: **A**denine and **G**uanine. Memory aid: **pur**e **A**s **G**old.
+- **Pyrimidines** have one ring: **C**ytosine, **U**racil and **T**hymine. Memory aid: **CUT** the pyramid.
+- A purine always pairs with a pyrimidine, which keeps the helix the same width all the way along.
+[sort] Purine or pyrimidine?
+Purine: Adenine | Guanine
+Pyrimidine: Cytosine | Thymine | Uracil
+: Two rings for purines, one ring for pyrimidines.
+## Bonds that matter
+- **Phosphodiester bonds** join the **3' OH** of one sugar to the **5' phosphate** of the next. They are covalent and strong.
+- **Hydrogen bonds** hold the two strands together: **2 between A and T, 3 between G and C**. They are weak one at a time, so heat can separate strands without breaking the backbone.
+- **Base stacking** (hydrophobic interaction between neighboring bases) gives the helix much of its stability.
+More G and C means a **higher melting temperature (Tm)**. Tm is the temperature at which half of the DNA is single stranded.
+! If a question asks which fragment melts at the highest temperature, compare GC content first, then length.
+## Direction and charge
+Strands are **antiparallel**: one runs 5' to 3' and the other 3' to 5'. By convention, sequences are written **5' to 3'**.
+The phosphate backbone is **negative**. That is why DNA moves toward the **positive electrode (anode)** in a gel, and why silica columns need a high salt concentration to hold it.
+[widget:revcomp]
+## Measuring it with light
+Bases absorb ultraviolet light most strongly at **260 nm**. Single strands absorb more than double strands, an effect called **hyperchromicity**. Absorbance rises as DNA melts.
+## Shapes of DNA
+[cards]
+B-DNA :: The usual form in cells. Right-handed, about 10.5 base pairs per turn.
+A-DNA :: Right-handed, shorter and wider. Seen in dehydrated DNA and in DNA-RNA hybrids.
+Z-DNA :: Left-handed, with a zigzag backbone. Favored by alternating G and C.
+Chargaff's rule :: In double-stranded DNA, A equals T and G equals C.
+Denature :: Separate the strands, with heat, alkali or formamide.
+Anneal or hybridize :: Let complementary strands pair again.
+?q A double-stranded DNA sample contains 22% adenine. What percentage is guanine?
+= 28%
+* 22%
+* 44%
+* 56%
+: A equals T, so together they are 44%. That leaves 56% for G and C, which split evenly into 28% each.
+~ This chemistry explains bench rules you follow every day. RNA needs RNase-free plastic and no alkali because of that one extra OH. DNA survives a boil and an alkaline wash.
+
+# chrom | Chromosomes and the genome
+> How three billion base pairs are packed, organized and named.
+## From helix to chromosome
+[order] Pack DNA from smallest to largest
+Double helix
+Nucleosome
+Chromatin fiber
+Loops on a protein scaffold
+Metaphase chromosome
+: DNA wraps around proteins again and again until it is compact enough to be moved in cell division.
+A **nucleosome** is about **147 base pairs** of DNA wrapped around eight **histone** proteins: two each of H2A, H2B, H3 and H4. **H1** sits on the linker DNA between them.
+Histones are rich in **lysine and arginine**, which are positive and hold the negative DNA.
+- **Euchromatin** is open and active.
+- **Heterochromatin** is packed and mostly silent.
+- Histone **acetylation** usually opens chromatin and turns genes **on**. DNA **methylation** at CpG sites in promoters usually turns genes **off**.
+## The human genome
+| Feature | Number |
+| Chromosomes in a body cell | 46 (22 pairs of autosomes and 2 sex chromosomes) |
+| Haploid genome size | About 3.1 to 3.2 billion base pairs |
+| DNA in one diploid cell | About **6.6 pg** |
+| Haploid genome copies in 1 ng | About **300** |
+| Protein-coding genes | About 20,000 |
+| Coding share of the genome | About 1 to 2% |
+| Mitochondrial genome | **16,569** base pairs, circular, 37 genes |
+## Parts of a chromosome
+[cards]
+Centromere :: Where sister chromatids join and spindle fibers attach. Divides the chromosome into the short arm **p** and the long arm **q**.
+Telomere :: The end of a chromosome. Repeats of **TTAGGG** in humans. Kept long by telomerase.
+Metacentric, submetacentric, acrocentric :: Centromere in the middle, off center, or near one end. The acrocentric human chromosomes are 13, 14, 15, 21 and 22.
+Band names such as 17q21 :: Chromosome 17, long arm, region 2, band 1.
+Karyotype :: A picture of all chromosomes from a dividing cell. Finds large changes, over about 5 to 10 Mb.
+## Repeats you will use at the bench
+- **Microsatellites (STRs):** repeat units of 1 to 6 bp or so. Used in identity testing, chimerism and microsatellite instability.
+- **Minisatellites (VNTRs):** longer repeat units, about 10 to 100 bp.
+- **SNPs:** single base differences, on average about 1 in every 1,000 bases between two people.
+- **LINEs and SINEs:** repeats spread through the genome. *Alu* is the best-known SINE.
+## Extrachromosomal DNA
+[sort] Where does it belong?
+Human mitochondrial DNA: Inherited from the mother | Hundreds to thousands of copies per cell | Few or no introns
+Bacterial plasmid: Can carry antibiotic resistance genes | Used as a cloning vector | Passed between bacteria by conjugation
+: Both are usually circular and both replicate apart from the main chromosome.
+**Heteroplasmy** means that a person has a mixture of normal and mutant mitochondrial DNA. The proportion can differ between tissues.
+## When chromosomes go wrong
+- **Aneuploidy:** wrong number, such as trisomy 21. Usually caused by **nondisjunction**.
+- **Translocation:** pieces exchanged between chromosomes. Balanced if nothing is lost.
+- **Deletion, duplication, inversion:** loss, gain or reversal of a segment.
+?q About how many copies of a single-copy gene are in 10 ng of human genomic DNA?
+= 3,000
+* 300
+* 30,000
+* 10
+: One haploid genome weighs about 3.3 pg, so 1 ng holds about 300 copies and 10 ng about 3,000. This number sets the limit for how rare a variant you can detect.
+
+# repl | DNA replication and repair
+> How a cell copies its DNA. PCR is a stripped-down version of the same job.
+## The rules
+- **Semiconservative:** each new helix has one old strand and one new strand.
+- DNA polymerase adds nucleotides only to a **3' OH**, so synthesis always runs **5' to 3'**. The template is read 3' to 5'.
+- DNA polymerase **cannot start by itself**. It needs a primer with a free 3' OH.
+## The crew
+[cards]
+Helicase :: Unwinds the helix by breaking hydrogen bonds. In PCR, heat does this job.
+Single-strand binding protein :: Keeps separated strands from pairing again.
+Topoisomerase (gyrase) :: Relieves the twisting ahead of the fork. Quinolone antibiotics target the bacterial version.
+Primase :: Lays down a short **RNA primer**. In PCR, you add DNA primers.
+DNA polymerase III (bacteria) :: Does most of the copying.
+DNA polymerase I (bacteria) :: Removes RNA primers with its 5' to 3' exonuclease and fills in DNA.
+DNA ligase :: Seals nicks by making the last phosphodiester bond.
+Telomerase :: Extends the ends of chromosomes using its own RNA template. It is a reverse transcriptase.
+[order] Follow events at the replication fork
+Helicase opens the double helix
+Single-strand binding proteins coat the strands
+Primase makes an RNA primer
+DNA polymerase extends from the primer
+RNA primers are removed and replaced with DNA
+Ligase seals the nicks
+: The same order applies again and again on the lagging strand.
+## Leading and lagging strands
+The **leading strand** is made in one piece, toward the fork. The **lagging strand** is made in short **Okazaki fragments**, away from the fork, and then joined by ligase.
+## Fidelity
+**Proofreading** is **3' to 5' exonuclease** activity. It removes a wrong base just after it has been added. *Taq* polymerase lacks it. *Pfu* has it, so *Pfu* makes far fewer errors.
+! Keep the two exonucleases apart. **3' to 5'** is proofreading. **5' to 3'** removes primers, and it is what cuts a TaqMan probe.
+## Repair systems
+[sort] Match the damage to its repair
+Mismatch repair: Wrong base left after replication | Slipped microsatellite repeat
+Nucleotide excision repair: Thymine dimer from ultraviolet light | Bulky chemical adduct
+Base excision repair: Uracil from deaminated cytosine | Oxidized single base
+Homologous recombination: Double-strand break repaired from a sister chromatid
+: Loss of mismatch repair causes **microsatellite instability** and Lynch syndrome. *BRCA1* and *BRCA2* work in homologous recombination. Xeroderma pigmentosum is a defect in nucleotide excision repair.
+## The cell cycle
+**G1** (growth), **S** (DNA synthesis), **G2** (check), **M** (mitosis). **p53** can stop the cycle at the G1 checkpoint when DNA is damaged.
+?q Why does DNA polymerase need a primer?
+= It can add nucleotides only to an existing 3' OH
+* It can read only RNA templates
+* It needs energy from the primer
+* It cannot bind to single-stranded DNA without a phosphate at the 5' end
+: The enzyme forms a bond between an existing 3' OH and an incoming nucleotide. With no 3' OH there is nothing to extend, which is also how dideoxynucleotides stop Sanger reactions.
+
+# trans | Transcription and RNA processing
+> From gene to mature message, with the signals that control it.
+## Making RNA
+**RNA polymerase** reads the **template (antisense)** strand 3' to 5' and builds RNA 5' to 3'. The RNA has the same sequence as the **coding (sense)** strand, with U in place of T. RNA polymerase does **not** need a primer.
+| Eukaryotic polymerase | Makes |
+| RNA polymerase I | Most ribosomal RNA (28S, 18S, 5.8S) |
+| RNA polymerase II | **Messenger RNA**, microRNA |
+| RNA polymerase III | Transfer RNA, 5S rRNA |
+Bacteria have a single RNA polymerase. The **sigma factor** helps it find promoters. **Rifampin** blocks it by binding the beta subunit, which is coded by ***rpoB***.
+## Parts of a gene
+[widget:gene]
+[cards]
+Promoter :: Where RNA polymerase and transcription factors bind. Often contains a **TATA box** about 25 to 30 bases upstream.
+Enhancer :: Increases transcription from far away, in either direction.
+Exon :: Kept in the mature mRNA. Not always coding, since untranslated regions are also in exons.
+Intron :: Removed by splicing. Begins with **GT** and ends with **AG** in the DNA.
+UTR :: Untranslated region, at the 5' and 3' ends of the mRNA. Affects stability and translation.
+Open reading frame :: From a start codon to a stop codon, in one frame.
+## Processing in eukaryotes
+[order] Turn a primary transcript into mature mRNA
+Add a 7-methylguanosine cap to the 5' end
+Splice out the introns
+Cut and add a poly(A) tail to the 3' end
+Export to the cytoplasm
+: These steps overlap in the cell. Capping happens first, while the RNA is still being made.
+The **spliceosome** is made of **snRNPs**, which are small nuclear RNAs with proteins. **Alternative splicing** lets one gene make several proteins. A variant at a splice site can skip an exon or keep an intron.
+## Kinds of RNA
+[sort] Match the RNA to its job
+Messenger RNA: Carries the code for a protein | Has a poly(A) tail
+Transfer RNA: Brings amino acids | Has an anticodon
+Ribosomal RNA: Forms most of the ribosome | About 80 to 85% of total RNA
+MicroRNA: Silences messages after transcription
+: On a gel of good total RNA, you see two sharp bands: **28S and 18S**. The 28S band should be about twice as bright.
+## Bacterial operons
+Bacterial genes are often grouped in an **operon** under one promoter, which gives a **polycistronic** mRNA. The *lac* operon is the classic example: lactose removes the repressor, and low glucose raises transcription further. Bacteria have no nucleus, so transcription and translation happen at the same time.
+~ When you design an RT-PCR for expression, place primers on **different exons** or across an exon junction. Any contaminating genomic DNA will then give a longer product or none at all.
+?q A template strand reads 3'-TACGGA-5'. What is the mRNA?
+= 5'-AUGCCU-3'
+* 5'-UACGGA-3'
+* 5'-ATGCCT-3'
+* 3'-AUGCCU-5'
+: Pair each base with its partner and use U for A. The message runs 5' to 3', opposite to the template.
+
+# protein | Translation and proteins
+> Reading the code, three letters at a time.
+## The genetic code
+- **Triplet:** three bases make a codon. There are 64 codons for 20 amino acids and stop.
+- **Degenerate (redundant):** most amino acids have more than one codon. The third position often does not matter, which is called **wobble**.
+- **Unambiguous:** one codon never means two amino acids.
+- **Start:** **AUG**, methionine. **Stops:** **UAA, UAG, UGA**.
+- Human **mitochondria** read a few codons differently. UGA means tryptophan there.
+[widget:codon]
+## Steps of translation
+[order] Build a protein
+Small ribosomal subunit binds the mRNA
+Initiator tRNA pairs with AUG
+Large subunit joins
+Amino acids are added through the A, P and E sites
+A stop codon enters the A site
+Release factors free the protein
+: Ribosomes read mRNA 5' to 3' and build the protein from the **amino (N) terminus** to the **carboxyl (C) terminus**.
+| | Bacteria | Eukaryotes |
+| Ribosome | **70S** (50S and 30S) | **80S** (60S and 40S) |
+| rRNA used for identification | **16S** | 18S, 28S, ITS regions |
+| Finding the start | Shine-Dalgarno sequence | 5' cap, then scanning to AUG |
+| First amino acid | Formylmethionine | Methionine |
+**Aminoacyl-tRNA synthetases** attach the right amino acid to each tRNA. They are the real translators.
+## Levels of protein structure
+[sort] Which level of structure?
+Primary: Order of amino acids
+Secondary: Alpha helix | Beta sheet
+Tertiary: Full folding of one chain | Disulfide bonds within a chain
+Quaternary: Four chains in hemoglobin
+: Peptide bonds hold the primary structure. Hydrogen bonds in the backbone make the secondary structure.
+## Amino acids worth knowing
+- **Positive:** lysine, arginine, histidine. **Negative:** aspartate, glutamate.
+- **Cysteine** makes disulfide bonds. **Methionine** starts proteins. **Proline** breaks helices. **Glycine** is the smallest.
+- **Phosphorylation** happens on serine, threonine and tyrosine. **Tyrosine kinases** such as ABL1 and EGFR are drug targets.
+?q A codon changes from UAU (tyrosine) to UAA. What is the effect?
+= A nonsense variant that ends the protein early
+* A silent variant
+* A missense variant
+* A frameshift
+: UAA is a stop codon. The protein is cut short, and the mRNA is often destroyed by nonsense-mediated decay.
+
+# mut | Variants and how to name them
+> Types of variants, what they do to a protein, and the naming system on every report.
+## By effect on the sequence
+[cards]
+Transition :: Purine to purine (A and G) or pyrimidine to pyrimidine (C and T). More common.
+Transversion :: Purine to pyrimidine or the reverse.
+Silent (synonymous) :: The codon changes, but the amino acid does not. It can still affect splicing.
+Missense :: A different amino acid.
+Nonsense :: A new stop codon.
+Frameshift :: Insertion or deletion of a number of bases that is **not a multiple of three**. Changes every codon after it.
+In-frame indel :: Multiple of three. Adds or removes whole amino acids.
+Splice site :: Changes the GT or AG at the edge of an intron.
+Repeat expansion :: A repeated unit grows, as in Huntington disease.
+[sort] Name the variant
+Missense: GAG to GTG, glutamate to valine
+Nonsense: TGG to TGA, tryptophan to stop
+Silent: CTA to CTG, leucine to leucine
+Frameshift: Deletion of 1 base in an exon | Insertion of 4 bases in an exon
+In-frame deletion: Loss of 3 bases that removes one phenylalanine
+: Count the bases first. If the change is a multiple of three, the frame is kept.
+**Loss-of-function** variants reduce activity and are typical of tumor suppressors. **Gain-of-function** variants raise activity and are typical of oncogenes.
+## HGVS names
+The Human Genome Variation Society system starts with a letter that tells you which sequence is used.
+| Prefix | Reference | Example |
+| g. | Genomic DNA | g.12345A>G |
+| **c.** | **Coding DNA** | c.1521_1523del |
+| m. | Mitochondrial DNA | m.11778G>A |
+| r. | RNA | r.76a>u |
+| **p.** | **Protein** | p.(Phe508del) |
+- **>** means substitution, **del** deletion, **ins** insertion, **dup** duplication, **delins** both, **fs** frameshift, **Ter** or * stop.
+- In c. names, position 1 is the **A of the ATG** start codon.
+- **c.88+2T>G** is in the intron, 2 bases after the exon that ends at base 88. **c.89-1G>A** is 1 base before the exon that starts at base 89.
+- Parentheses, as in p.(Arg117His), mean that the protein change is **predicted** from DNA.
+Always give the **reference transcript** with its version, such as NM_000492.4.
+## Classifying inherited variants
+The 2015 ACMG and AMP guideline has five classes: **pathogenic, likely pathogenic, uncertain significance (VUS), likely benign, benign**. "Likely" means more than 90% certainty. A VUS should not be used to make medical decisions.
+Somatic variants in cancer use a different system with four tiers. **Tier I** has strong clinical significance and **Tier IV** is benign or likely benign.
+?q What does c.1521_1523del mean?
+= Three bases of the coding sequence are deleted
+* Two bases of genomic DNA are deleted
+* Amino acids 1521 to 1523 are deleted
+* A deletion inside an intron
+: The c. prefix means coding DNA, and positions 1521 through 1523 are three bases. In *CFTR* this removes phenylalanine 508.
+~ Many clinicians still use older names, such as deltaF508, G551D or factor V Leiden. Reports should give the HGVS name first and the older name beside it.
+
+# genetics | Human genetics and inheritance
+> Patterns of inheritance, risk calculations and population genetics.
+## Words to know
+[cards]
+Allele :: One version of a gene or marker.
+Genotype and phenotype :: The alleles a person has, and what can be observed.
+Homozygous, heterozygous, hemizygous :: Two of the same allele, two different alleles, or only one copy present (such as X genes in males).
+Compound heterozygous :: Two different pathogenic variants, one on each copy of the gene.
+Cis and trans :: Two variants on the same chromosome copy, or on opposite copies.
+Penetrance :: The share of people with the genotype who show the condition.
+Expressivity :: How severe or variable the condition is among those who show it.
+Anticipation :: A condition gets worse or starts earlier in each generation. Typical of repeat expansions.
+Mosaicism :: Two or more genetically different cell lines that come from one zygote.
+Linkage :: Genes close together tend to be inherited together.
+## Patterns of inheritance
+| Pattern | Clues in a pedigree | Examples |
+| **Autosomal dominant** | Every generation, both sexes, father to son possible, 50% risk | Huntington disease, Lynch syndrome |
+| **Autosomal recessive** | Skips generations, siblings affected, parents are carriers, 25% risk | Cystic fibrosis, sickle cell disease, Gaucher disease |
+| **X-linked recessive** | Mostly males, **no father-to-son transmission**, carrier mothers | Duchenne muscular dystrophy, hemophilia A |
+| **X-linked dominant** | An affected father passes it to all daughters and no sons | Fragile X (reduced penetrance) |
+| **Mitochondrial** | Passed only by the **mother**, to all of her children | Leber hereditary optic neuropathy, MELAS |
+[widget:pedigree]
+## Punnett thinking
+Two carriers of a recessive condition have a **1 in 4** chance of an affected child, **1 in 2** for a carrier, and 1 in 4 for a child without the variant. A healthy sibling of an affected child has a **2 in 3** chance of being a carrier.
+## Hardy-Weinberg
+**p + q = 1** and **p^2 + 2pq + q^2 = 1**. Here q^2 is the frequency of affected people in a recessive condition, and 2pq is the frequency of carriers.
+Example: a recessive condition affects 1 in 2,500. q = 1/50 = 0.02. Carriers: 2 x 0.98 x 0.02 = about 0.04, or **1 in 25**.
+The rule assumes a large population, random mating, and no mutation, migration or selection.
+[widget:hw]
+## Special mechanisms
+- **Imprinting:** only the copy from one parent is active. See Prader-Willi and Angelman.
+- **Uniparental disomy:** both copies come from the same parent.
+- **X inactivation (lyonization):** one X in each female cell is silenced at random.
+?q An affected man has three affected daughters and two unaffected sons. His wife is unaffected. Which pattern fits best?
+= X-linked dominant
+* Autosomal recessive
+* Mitochondrial
+* X-linked recessive
+: Every daughter receives his X, and no son does. A mitochondrial condition would not pass from a father at all.
+
+# microbe | Microbial genetics
+> How bacteria and viruses carry, trade and change their genes, and what your assays aim at.
+## Bacteria in brief
+- One circular chromosome, no nucleus, and genes grouped in operons.
+- **Plasmids** often carry resistance genes.
+- **16S rRNA** has conserved regions, where universal primers bind, and variable regions, which identify the species. For fungi, use **ITS** or 28S (D1/D2).
+## Sharing genes
+[sort] How did the gene move?
+Transformation: Free DNA is taken up from the surroundings
+Transduction: A bacteriophage carries the DNA
+Conjugation: A plasmid passes through a pilus
+Transposition: A jumping gene moves between a plasmid and the chromosome
+: Transposons and integrons collect resistance genes. This is how multidrug resistance spreads.
+## Resistance genes to know
+| Gene | Resistance | Found in |
+| ***mecA*** (also *mecC*) | Methicillin, oxacillin | *Staphylococcus aureus* (MRSA) |
+| ***vanA, vanB*** | Vancomycin | Enterococci (VRE) |
+| ***blaKPC, NDM, VIM, IMP, OXA-48*** | **Carbapenems** | Enterobacterales and others |
+| *blaCTX-M* | Extended-spectrum cephalosporins | *E. coli, Klebsiella* |
+| ***rpoB*** mutations | Rifampin | *Mycobacterium tuberculosis* |
+| *katG, inhA* | Isoniazid | *M. tuberculosis* |
+| *mcr-1* | Colistin | Enterobacterales |
+*mecA* codes for **PBP2a**, a penicillin-binding protein that beta-lactams bind poorly.
+## Viruses
+| Virus | Genome | Notes |
+| HIV-1 | Two copies of single-stranded RNA | Reverse transcriptase, integrates into host DNA |
+| Hepatitis C | Positive single-stranded RNA | Genotypes 1 to 6 and beyond, curable |
+| Hepatitis B | Partly double-stranded DNA | Uses reverse transcription |
+| Influenza | Negative single-stranded RNA in **segments** (8 for A and B) | Reassortment causes antigenic **shift** |
+| SARS-CoV-2 | Positive single-stranded RNA, about 30 kb | Targets include N, E, S and ORF1ab |
+| HPV | Double-stranded DNA, circular | E6 and E7 are the oncogenes |
+| CMV, EBV, HSV | Double-stranded DNA | Stay latent for life |
+RNA viruses mutate quickly because their polymerases **do not proofread well**. Primer and probe sites must be conserved, and assays often use two targets in case one changes.
+- **Antigenic drift** is gradual point mutation. **Antigenic shift** is a sudden swap of segments.
+~ An assay that suddenly loses one of its two targets, while the other stays strong, may have met a variant and not a failure. The S-gene dropout of the Alpha variant of SARS-CoV-2 is the famous case. Follow your procedure and tell the medical director.
+?q A nucleic acid test for a virus needs a reverse transcription step. Which virus could it be?
+= Influenza A
+* Cytomegalovirus
+* Human papillomavirus
+* Herpes simplex virus
+: Influenza has an RNA genome, so RNA has to be copied into DNA before PCR. The others are DNA viruses.
