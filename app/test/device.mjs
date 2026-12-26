@@ -5,7 +5,7 @@ const PKG = 'io.github.planter50.primermb.test', ACT = `${PKG}/io.github.planter
 mkdirSync(out, { recursive: true });
 const sh = c => execSync(c, { encoding: 'utf8', maxBuffer: 5e7 }).trim(), adb = c => sh('adb ' + c), wait = ms => new Promise(r => setTimeout(r, ms));
 let bad = 0; const check = (n, ok, info = '') => { console.log(ok ? 'PASS' : 'FAIL', n, info); if (!ok) bad++; };
-const shot = n => writeFileSync(`${out}/${n}.png`, execSync('adb exec-out screencap -p', { maxBuffer: 5e7 }));
+const shot = n => { sh('sleep 3'); writeFileSync(`${out}/${n}.png`, execSync('adb exec-out screencap -p', { maxBuffer: 5e7 })); };
 let ws, id = 0; const wait4 = {}, errors = [];
 async function connect() {
   let pid = ''; for (let i = 0; i < 60 && !pid; i++) { try { pid = adb(`shell pidof ${PKG}`); } catch { } await wait(500); }

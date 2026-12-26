@@ -296,11 +296,11 @@ Makes a fusion protein: t(9;22) BCR::ABL1 | t(15;17) PML::RARA | t(2;5) NPM1::AL
 - **Tumor suppressors** are lost, usually with **both** copies hit. Examples: *TP53, RB1, APC, BRCA1, PTEN*.
 ## Breast
 ***ERBB2* (HER2)** on chromosome 17 is amplified in about 15 to 20%. Drug: **trastuzumab**.
-[order] Test for HER2
-Immunohistochemistry first
-Score 0 or 1+ is negative
-Score 3+ is positive
-Score 2+ is unclear and goes to in situ hybridization
+Immunohistochemistry comes first and gives a score from 0 to 3+. An unclear score goes on to in situ hybridization, which counts gene copies.
+[sort] What does the HER2 stain mean?
+Negative: Score 0 | Score 1+
+Unclear, count genes by FISH: Score 2+
+Positive: Score 3+
 : By dual-probe FISH, a ***HER2/CEP17* ratio of 2.0 or more with an average *HER2* copy number of 4.0 or more** is positive.
 [widget:her2]
 Also: *PIK3CA* (alpelisib and others), ***ESR1*** mutations after hormone therapy, *BRCA1/2* (PARP inhibitors), and expression panels such as the 21-gene score, which help to decide on chemotherapy.
